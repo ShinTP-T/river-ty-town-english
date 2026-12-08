@@ -1,0 +1,361 @@
+id,en,jp_sha1,notes
+Z100.1,Whitespotted Char,5d474239bc67,FishBase name (Salvelinus leucomaenis)
+B100.1,Whitespotted Char,5d474239bc67,same as Z100.1
+Z100.3,"Length 25-30 cm. It usually has small white spots on the upper sides and somewhat larger orange or yellow spots on the lower sides, but coloring varies greatly by region.",44e8b03b95c6,
+Z100.4,"Lives in mountain streams from Hokkaido to central Honshu. Of all freshwater fish, it lives at the highest elevations, and it is absent where summer water temperatures exceed 15 degrees C. Active in the early morning and evening, it hides under stones and rocks by day. It feeds voraciously on small fish, drifting aquatic insects, and land insects that fall into the water.",d4ef7b9ea4ba,
+Z100.5,"From late September to early November, it gathers on the gravel beds of narrow, slow-flowing tributaries and spawns in nests 20-30 cm across.",c312baf03deb,
+Z101.1,Rainbow Trout,196400fafa0e,
+B101.1,Rainbow Trout,196400fafa0e,same as Z101.1
+Z101.3,Length 50 cm. A broad reddish-purple band runs along the middle of each side. Many black spots dot the back.,2de6bb21fbd7,
+Z101.4,"Lives in rivers and lakes throughout Japan. Fairly tolerant of warm water and easy to breed and raise, it has been imported and farmed in Japan since 1877. Those found in the wild have escaped from fish farms or been released deliberately. It eats drifting aquatic insects, land insects that fall into the water, small fish, zooplankton, and shellfish.",52b8200de84d,
+Z101.5,"Spawns on shallow gravel beds, from December to March in Honshu and from May to June in Hokkaido.",ee900b6a4782,
+Z102.1,Yamame (Cherry Salmon),85f717d1bb71,Oncorhynchus masou (1997 file typo 'mason'); yamame = stream-resident form; FishBase: Cherry salmon
+B102.1,Yamame (Cherry Salmon),85f717d1bb71,same as Z102.1
+Z102.3,"Length 30 cm. It has 8-10 tall oval markings called ""parr marks"" along its sides, and fairly large black spots on the back.",32fea03df152,
+Z102.4,"Found in mountain rivers and lakes throughout Hokkaido, on the Sea of Japan side of Honshu and Kyushu, and on the Pacific side of Honshu from Kanto northward. It eats drifting aquatic insects and land insects that fall into the water.",e7e2880fab00,
+Z102.5,"It generally spawns from September to October, though the timing varies slightly by region.",0f1c33dbf4a3,
+Z103.1,Abura-haya Minnow,c6a10aad9d36,"Rhynchocypris lagowskii steindachneri (1997 typos 'logowskii stindachneri'); no established English name, romaji-based"
+B103.1,Abura-haya Minnow,c6a10aad9d36,same as Z103.1
+Z103.3,"Length 15 cm. Its scales are small, and its skin is very slimy. Dark brown spots are concentrated along the middle of its sides.",bdee00f920ca,
+Z103.4,"Common in mountain rivers, lakes, and ponds of Honshu from Kinki northward. It prefers pools and still backwaters. Omnivorous, it eats drifting insects, bottom-dwelling animals, algae, and more.",60cbd6d062ba,
+Z103.5,Spawns from March to June on gravel beds where the current is gentle.,87ef4df49913,
+Z104.1,Japanese Fluvial Sculpin,226f634d4ed8,FishBase name (Cottus pollux)
+B104.1,Japanese Fluvial Sculpin,226f634d4ed8,same as Z104.1
+Z104.3,"Length: amphidromous form 17 cm, river form 15 cm. Its skin has no scales. The river form is dark overall; the amphidromous form is somewhat paler, with black blotches on the rear half of the body.",258c2276c49c,
+Z104.4,"Found in most of Japan, from the plains to the mountains, preferring sandy, gravelly, and stony bottoms. It has an amphidromous form, which spends its larval stage in the sea, and a river form, which spends its whole life in the river. It feeds voraciously on aquatic insects, crustaceans, and small fish.",c3e69bb648cb,
+Z104.5,"From January to June, the male sets up a territory under a stone and lures a female there to spawn. He guards the eggs until they hatch.",8fc86df26431,
+Z105.1,Akaza Catfish,710c045b4c40,Liobagrus reinii (1997 typo 'reini'); FishBase name is 'Akaza'
+B105.1,Akaza Catfish,710c045b4c40,same as Z105.1
+Z105.3,"Length 10 cm. It has four pairs of barbels, and its tail fin is rounded at the end.",1a1f8cca5d6c,
+Z105.4,"Lives in the middle and upper reaches of rivers in Honshu south of Miyagi and Akita, in Shikoku, and in Kyushu. Nocturnal, it hides under stones in riffles. It feeds mainly on aquatic insects.",dd92031610ed,
+Z105.5,"From May to June, it lays clumps of eggs wrapped in jelly under stones and rocks in riffles.",39140894fdc3,
+Z106.1,Japanese Striped Loach,0726e8c89cb7,Cobitis biwae (GBIF/Wikipedia English name)
+B106.1,Japanese Striped Loach,0726e8c89cb7,same as Z106.1
+Z106.3,Length 10-13 cm. It has two pairs of barbels on the upper lip and one pair on the lower lip. Along the middle of its sides run 8-16 dark brown blotches.,c7def318245f,
+Z106.4,"Found throughout Honshu and in Shikoku. It prefers sandy or muddy-sand bottoms in rivers and lakes, from the upper to the lower reaches. It feeds by sucking in bottom algae and small aquatic insects together with sand and mud.",6bf096115a03,
+Z106.5,"From April to June, it moves into brooks and lays its eggs one at a time on the roots and stems of water plants.",a669e4d5c76e,
+Z107.1,Japanese Gudgeon,58ef71deddec,Pseudogobio esocinus (Wikipedia English name; genus = pike gudgeons)
+B107.1,Japanese Gudgeon,58ef71deddec,same as Z107.1
+Z107.3,Length 16-22 cm. Its round mouth has thick lips and a pair of large barbels.,7043dfaf517e,
+Z107.4,"Lives on sandy or gravelly bottoms in the middle reaches of rivers and in lakes, in Honshu south of Miyagi and Akita, in Shikoku, and in Kyushu. It sucks in small bottom-dwelling animals together with sand and spits the sand out through its gills. It spawns from May to June, burying its eggs in the sandy bottom.",efcc2e9355fb,
+Z108.1,Japanese Dace,270a336e8b15,Tribolodon (now Pseudaspius) hakonensis
+B108.1,Japanese Dace,270a336e8b15,same as Z108.1
+Z108.3,"Length 30 cm; sea-run form 50 cm. A black stripe runs along each side. In the breeding season, both sexes develop three red stripes along their sides, as well as breeding tubercles.",8951b8752383,
+Z108.4,"Lives in the upper to lower reaches of rivers and in lakes and marshes in most of Japan. Some go down to the sea; these are called the sea-run form. Omnivorous, it eats anything: aquatic insects, small fish, plankton, algae, and more.",f638ebfa7eea,
+Z108.5,"Spawns in schools on gravel beds in riffles, from March to May around Tokyo and from June to July in Hokkaido.",5221b7464844,
+Z109.1,Pale Chub,201ca662a1f1,Zacco (now Opsariichthys) platypus
+B109.1,Pale Chub,201ca662a1f1,same as Z109.1
+Z109.3,"Length 15 cm. Its sides are marked with 7-10 pale red bars. Breeding males show vivid blue-green and red nuptial colors and breeding tubercles, and their anal fin grows longer.",ef5cc5082099,
+Z109.4,"Lives in the middle and lower reaches of rivers and in lakes and marshes throughout Japan except Hokkaido. In rivers, it prefers open riffles. Omnivorous, it eats anything: aquatic insects, small fish, plankton, algae, and more.",16801092a1f6,
+Z109.5,Spawns from May to August on gravel beds near the bank where the current is gentle.,c099426733c8,
+Z110.1,Amur Catfish,ddd1c335a7c1,Silurus asotus (FishBase)
+B110.1,Amur Catfish,ddd1c335a7c1,same as Z110.1
+Z110.3,Length 50 cm. It has a pair of very long barbels on both the upper and lower jaws. Its eyes are small.,440d35666da5,
+Z110.4,"Lives in the lower reaches of rivers and in lakes and marshes throughout Japan except Hokkaido. It prefers muddy bottoms and hides among water plants, stones, and rocks. A nocturnal hunter, it preys on fish, shellfish, and crustaceans.",9bd3fe9a0cdc,
+Z110.5,"From May to July, groups of ten or more lay their eggs on water plants in brooks and rice paddies.",8f64ab0d8fb1,
+Z111.1,Chinese False Gudgeon,554376b8b340,Abbottina rivularis (FishBase)
+B111.1,Chinese False Gudgeon,554376b8b340,same as Z111.1
+Z111.3,"Length: male 6-11 cm, female 5-8 cm. The mouth points downward and opens into a round shape. The male's dorsal fin is very large and turns yellowish in the breeding season.",785d1530b7f8,
+Z111.4,"Lives on muddy-sand bottoms of rivers and canals in Honshu west of the Kanto Plain and in Kyushu. It sucks in small bottom-dwelling animals together with sand and mud, then spits only the sand and mud out through its gills.",62ca4d60130d,
+Z111.5,"From March to June, it lays large, jelly-like eggs. The male guards the eggs.",a36a8064e4f6,
+Z112.1,Japanese Eel,406692dfe3fc,
+B112.1,Japanese Eel,406692dfe3fc,same as Z112.1
+Z112.3,"Length 90 cm. Black all over, but mature eels develop a coppery metallic sheen on their sides.",be6a2f9b527c,
+Z112.4,"Lives in rivers, lakes, marshes, and rice paddies throughout Japan. It eats aquatic insects, crustaceans, small fish, and shellfish.",14a3623f8b29,
+Z112.5,"Its breeding habits are not well understood, but it is thought to spawn in the ocean south of the Ryukyu Islands.",c60fda194cb7,
+Z113.1,Hotoke Loach,81d126512266,Lefua echigonia (1997 typo 'echigonid'); GBIF/CoL English name
+B113.1,Hotoke Loach,81d126512266,same as Z113.1
+Z113.3,"Length 4-6 cm. A thick, short body with a rounded head. It has eight barbels.",b4b626e0af16,
+Z113.4,"Endemic to Japan. Found in Honshu, except Aomori Prefecture and parts of the Chugoku region, and in Shikoku. It lives in clean brooks with muddy bottoms, usually hiding under stones or fallen leaves.",a584be14cc9d,
+Z113.5,It feeds mainly on aquatic insects and other bottom-dwelling animals and sometimes eats small fish.,27302a2d7560,
+Z114.1,Shima-yoshinobori Goby,05d3bad554d7,"Rhinogobius sp. CB of 1997 (typo Ahinogobius), now R. nagoyae; no English name in FishBase; romaji-based"
+B114.1,Shima-yoshinobori Goby,05d3bad554d7,same as Z114.1
+Z114.3,"Length 8 cm. Dark brown bars mark its sides, and there are red worm-like streaks on its cheeks. Its pelvic fins form a well-developed sucker. In the spawning season, the female's belly turns a glossy blue.",da7070b662db,
+Z114.4,"Found throughout Japan except Hokkaido, living in smooth, shallow riffles in the lower reaches of rivers. Omnivorous, it eats aquatic insects, small fish, algae, and more.",ccee29ab9425,
+Z114.5,"From April to September, the male digs a hole under a stone in a riffle with his mouth and lures a female there to spawn.",0091a18b560e,
+Z115.1,Common Carp,6ad85f257af5,JP name gives the wild dark form (magoi) in parentheses
+B115.1,Common Carp,6ad85f257af5,same as Z115.1
+Z115.3,Length 100 cm. Its body is shallow but broad. It has two pairs of barbels at the mouth.,2f6951a15d5d,
+Z115.4,"Lives in pools in the middle reaches of rivers and in lakes and marshes throughout Japan. Omnivorous, it eats aquatic insects, shellfish, water plants, and more.",511a5109739b,
+Z115.5,"From April to July, it spawns in the early morning, almost riding up onto water plants to lay its eggs.",5fa8abc1c26d,
+Z116.1,Northern Snakehead,6126e6668174,Channa argus; JP name 'raigyo (kamuruchi)'
+B116.1,Northern Snakehead,6126e6668174,same as Z116.1
+Z116.3,Length 100 cm. The head is somewhat flattened. The front of the body is cylindrical and the rear is tall and narrow. The mouth is large.,f7677a24b6ba,
+Z116.4,"Lives in ponds and marshes on the plains throughout Japan except Hokkaido, preferring places with plenty of water plants. Because it can breathe air, it tolerates low oxygen and polluted water. It mainly hunts fish and frogs but sometimes attacks and eats small mammals and birds.",2a2fb9fde4d6,
+Z116.5,"From May to August, it builds a floating nest of water plants and spawns there. It guards its eggs and young.",85b48f27d785,
+Z117.1,Grass Carp,c1850444ebaf,Ctenopharyngodon idella (1997 typo 'Ctenopharhyngoden')
+B117.1,Grass Carp,c1850444ebaf,same as Z117.1
+Z117.3,Length 100 cm. Its body is cylindrical. It resembles the Common Carp but has no barbels. Its rounded head stands out.,5d4ea98b478d,
+Z117.4,"Lives in large rivers, lakes, and marshes on the plains around the Kanto region; well-known sites include the Tone River, the Edo River, and Lake Kasumigaura. A plant-eater, it feeds mainly on water plants.",9fbe1bb8e455,
+Z117.5,Spawns from June to July. The eggs hatch as they drift downstream along the riverbed.,d512fa3531af,
+Z118.1,Japanese Silver Crucian Carp,de55f3b264bc,Carassius langsdorfii (FishBase); ginbuna
+B118.1,Japanese Silver Crucian Carp,de55f3b264bc,same as Z118.1
+Z118.3,Length 30 cm. Silver with a slightly bluish tinge. The most commonly seen of the crucian carps.,807181332f62,
+Z118.4,"Lives in the middle and lower reaches of rivers, brackish waters, lakes, marshes, ponds, and canals throughout Japan, preferring muddy bottoms. Omnivorous, it eats small aquatic insects, algae, zooplankton, and more.",f6e9fd58889a,
+Z118.5,"Spawns from March to June. Nearly all of these fish are female, and their eggs develop and hatch normally even if only sperm from other kinds of fish is present.",7449803a8410,Gynogenesis: sperm of other species triggers development without true fertilization
+Z119.1,Bluegill,f3cc898f3baf,
+B119.1,Bluegill,f3cc898f3baf,same as Z119.1
+Z119.3,"Length 25 cm. A fairly deep, flattened body and a small mouth. Pale brown overall, with several dark brown bars on its sides.",3af8c23fb0d2,
+Z119.4,"Lives in lakes, marshes, and ponds from Honshu to Shikoku and is especially abundant in Lake Biwa. It hunts small fish and small crustaceans such as shrimp.",1c5db15097a6,
+Z119.5,"From June to July, the male builds a bowl-shaped nest, and a female spawns in it. He guards the eggs and fry.",c60870fd078d,
+Z120.1,Largemouth Bass,0d016285380e,JP name 'black bass (largemouth bass)'
+B120.1,Largemouth Bass,0d016285380e,same as Z120.1
+Z120.3,Length 50 cm. A long oval body with a large mouth. A black stripe runs along its sides.,51bdfef64dde,
+Z120.4,"Lives in the lower reaches of rivers and in lakes, marshes, and ponds from Kanto westward, preferring places with plenty of water plants. Mainly a fish-eater, it hunts fish and frogs and sometimes attacks and eats small mammals and wild birds.",191e46aaa844,
+Z121.1,Western Mosquitofish,ab43957bce9b,Gambusia affinis (FishBase)
+B121.1,Western Mosquitofish,ab43957bce9b,same as Z121.1
+Z121.3,"Length: male 2.5-3 cm, female 3.5-5 cm. Very similar to the Medaka, but all its fins are rounded.",814fca970e09,
+Z121.4,"Lives in the lower reaches of rivers, brackish waters, lakes, marshes, ponds, canals, and sewers throughout Japan except Hokkaido. It was brought from North America around 1913 to control mosquito larvae. Besides mosquito larvae, it eats zooplankton and the eggs and fry of other fish.",5a4f130a3bd5,
+Z121.5,"It is ovoviviparous, giving birth to 30-100 young at a time. Tolerant of polluted water, it is driving out the native Medaka.",3605a2c95d68,
+Z122.1,Rosy Bitterling,6043fe32646d,Rhodeus ocellatus ocellatus
+B122.1,Rosy Bitterling,6043fe32646d,same as Z122.1
+Z122.3,"Length 8 cm. Adults have a raised back behind the head and a deep body. In the spawning season, males show green and glossy red nuptial colors and breeding tubercles.",d2770bae0e7e,
+Z122.4,"Lives in the middle and lower reaches of rivers and in ponds and marshes throughout Japan except Hokkaido. It was brought in around 1942, along with Grass Carp and other fish, and is replacing the native Japanese Rosy Bitterling. Omnivorous, it eats mainly diatoms and the like.",64e671ff6bba,
+Z122.5,"From April to October, the female extends her ovipositor and lays about 35 eggs in the gills of freshwater mussels.",782e5e82a07b,
+Z123.1,Medaka (Japanese Rice Fish),2c16b310168b,Oryzias latipes; FishBase: Japanese rice fish
+B123.1,Medaka (Japanese Rice Fish),2c16b310168b,same as Z123.1
+Z123.3,"Length 4 cm. It resembles the Western Mosquitofish, but can be told apart by its angular fins and the deep narrowing at the base of its tail fin.",7af55984fdbc,
+Z123.4,"Lives in ponds, marshes, rice paddies, and canals in the lowlands throughout Japan except Hokkaido. Omnivorous, it eats small floating animals and zooplankton near the surface.",20bb3a06c72d,
+Z124.1,Dark Chub,99bcda35b6e2,Zacco temminckii (now Candidia temminckii; FishBase)
+B124.1,Dark Chub,99bcda35b6e2,same as Z124.1
+Z124.3,"Length 20 cm. It resembles the Pale Chub but is stouter overall. A broad dark blue stripe runs along its sides. In the breeding season, the male's lower body turns red.",0cfa463ca4a6,
+Z124.4,"Found from Kanto westward, in the upper and middle reaches of rivers and in lakes and ponds. It prefers calm pools and banks overgrown with plants. Omnivorous, it preys on insects and small animals drifting downstream.",58dead7a004c,
+Z124.5,"From May to June, males and females pair up and spawn in gravel where the current is gentle.",fa08f963a2d5,
+Z125.1,Stone Moroko,b0115e273060,Pseudorasbora parva (FishBase; also 'topmouth gudgeon')
+B125.1,Stone Moroko,b0115e273060,same as Z125.1
+Z125.3,"Length 10 cm. A black stripe runs along the middle of its sides, and its snout is thin and pointed. Breeding males turn black all over.",356349a4a9e7,
+Z125.4,"Lives in ponds, marshes, and brooks on the plains of Honshu (west of Fukushima), Shikoku, and Kyushu. It eats zooplankton and bottom-dwelling animals.",27a623a7456c,
+Z125.5,"Spawns from April to August, laying 50-60 eggs at a time on the undersides of reed and lotus leaves at the water's edge, or on stones.",2a57df9128f0,
+Z126.1,Tamoroko Gudgeon,ee9e689c3dac,"Gnathopogon elongatus; no English name in FishBase; romaji + group word (gudgeons, as B126.3)"
+B126.1,Tamoroko Gudgeon,ee9e689c3dac,same as Z126.1
+Z126.3,Length 10 cm. Its body is a little stouter than the Stone Moroko's and rounded overall. It has one pair of barbels.,658b56ddc22a,
+Z126.4,"Found in Honshu from Kanto westward, in Shikoku, and in Kyushu. It prefers river backwaters, lakes, marshes, and brooks with thick water plants. Omnivorous, it eats mainly zooplankton and bottom-dwelling animals.",a4d180002e9d,
+Z126.5,"Spawns from April to July on sandy bottoms, stones, and water plants.",fcbd748804d0,
+Z127.1,Pond Loach,a89286de44dd,Misgurnus anguillicaudatus (FishBase)
+B127.1,Pond Loach,a89286de44dd,same as Z127.1
+Z127.3,"Length 15 cm. Its body is covered in slime, and its scales are buried in the skin. It has three pairs of barbels on the upper lip and two pairs on the lower lip. Males have pointed pectoral fins.",a4b32e04f391,
+Z127.4,"Lives in rivers, lakes, marshes, ponds, canals, and rice paddies throughout Japan. It prefers muddy bottoms and often burrows into the mud. Omnivorous, it eats small animals in the mud, algae, and zooplankton. It can breathe air through its gut. It is nocturnal, and in winter it burrows deep into the mud to hibernate.",b66a2da70ad5,
+Z127.5,Spawns on water plants from April to July.,0e2a90636dc9,
+Z128.1,Musashi-tomiyo Stickleback,1b0f44a60c1a,Pungitius sp. (file gives P. pungitius); romaji-based name per brief
+B128.1,Musashi-tomiyo Stickleback,1b0f44a60c1a,same as Z128.1
+Z128.3,"Length 4-6 cm. Brown, with a spindle-shaped, slightly flattened body. Like the tomiyo, hariyo, and itoyo, it is a stickleback: some of its fins have become spines. The Musashi-tomiyo has 8-9 spines on its back and two on its belly.",2e1a1f909f7e,
+Z128.4,Found only in central-western Tokyo and a tiny part of Saitama Prefecture. It lives in small lowland streams fed by springs and eats aquatic insects and zooplankton.,71b368d9c96d,
+Z128.5,"From April to June, the male builds a nest of water plants, and a female spawns in it.",5679fcf6e0bd,
+Z200.1,Japanese River Otter,a88bce2f3740,Lutra nippon (declared extinct 2012; 1997 text kept)
+B200.1,Japanese River Otter,a88bce2f3740,same as Z200.1
+Z200.3,"Head and body 60-80 cm, tail 35-55 cm, weight 5-12 kg. Dark brown above, with dense, short, grayish-white fur below. Adapted to life in water, it has webbed toes on all four feet. The tail is thick and long, and the ears are very small.",57d9eb652b05,
+Z200.4,"Found throughout Japan until the Meiji era, it has declined ever since; today there are only a few sightings, in southern Kochi Prefecture on Shikoku. It probably once lived in the upper and middle reaches of rivers and in lakes, but some now seem to live on the coast. It eats fish and crustaceans.",a76899c81daa,
+Z200.5,"Active in the early morning and at dusk, it is said to be very curious and playful.",067715c5f678,
+Z200.6,(Photo: Eurasian Otter),28327a4f574c,
+Z201.1,Eurasian Harvest Mouse,026dcb304413,Micromys minutus (1997 typo 'Mycromys'); ASM MDD
+B201.1,Eurasian Harvest Mouse,026dcb304413,same as Z201.1
+Z201.3,"Head and body 6-7 cm, tail 7-9 cm. Reddish orange above and milky white below. Its front and hind feet are well suited to gripping, and its tail can wrap tightly around stems.",f385fd8016ec,
+Z201.4,"Found in the lowlands and low hills of Honshu (west of the Kanto Plain), Shikoku, and Kyushu. It prefers grassy thickets on riverbanks and in wetlands, and near pastures and rice paddies. Omnivorous, it eats grass, buds, seeds, insects, and many other things.",96a9883d5dc0,
+Z201.5,"Its breeding season is long, from April to December. The female weaves finely shredded plants into a nest about 8 cm across, hung on grass stems.",44bf876b1127,
+Z202.1,Japanese Grass Vole,f45862b006fc,Microtus montebelli (ASM MDD)
+B202.1,Japanese Grass Vole,f45862b006fc,same as Z202.1
+Z202.3,"Head and body 11 cm, tail 4 cm. The fur is reddish brown. It has a largish head with a rounded snout and short, round-tipped ears.",966a62210c91,
+Z202.4,"Found throughout Japan except the Chugoku region and Kyushu, in fields, open land, forests, and the banks between rice paddies, and even on mountains above the tree line.",8ff62cc2321d,
+Z202.5,"It digs a network of tunnels just below the surface. It eats large amounts of grass, seeds, roots, and bark. Besides plants, it also eats insects and the carcasses of small mammals.",0f6b0431b09e,
+Z202.6,"From March to September, the female builds a round nest of plants near a tunnel. She bears 3-7 young at a time and may breed as many as 12 times a year.",f57d5cb9dae5,
+Z203.1,Japanese Raccoon Dog,77687b2571a2,Nyctereutes (procyonoides) viverrinus; hondo tanuki
+B203.1,Japanese Raccoon Dog,77687b2571a2,same as Z203.1
+Z203.3,"Head and body 50-60 cm, shoulder height 30-40 cm, weight 3-9 kg. Blackish gray-brown above, with darker, almost black fur around the eyes and on the chest, shoulders, and legs. It has a small, round head and ears, a pointed snout, and a stocky, rounded body.",b66066622344,
+Z203.4,"Found in Honshu, Shikoku, and Kyushu. It prefers thickets with undergrowth, wetlands, and forests, but it has recently also appeared near homes. Omnivorous, it eats anything: grain, fruit, insects, small mammals, wild birds, and more. It dens in tree cracks and hollows or among rocks, and even moves into empty houses. It breeds from March to May, bearing 5-7 young.",334aeaa6d73d,
+Z300.1,Japanese Giant Salamander,25b2fdef5b2b,Andrias japonicus (file gives older 'Cryptobranchus japonicus')
+B300.1,Japanese Giant Salamander,25b2fdef5b2b,same as Z300.1
+Z300.3,"Length 50-135 cm. A large, flat head with tiny eyes. Thick folds of skin run along its sides, and its short tail ends in a fin. Usually brown, with black spots.",b2f68c34ac64,
+Z300.4,"Lives in the upper reaches of streams at 400-600 m above sea level, in Honshu west of Gifu Prefecture and in Oita Prefecture. It is sometimes seen in brooks and canals near homes. Nocturnal, it hides in burrows in the riverbank by day. At night it catches fish, frogs, freshwater crabs, and more with its large mouth.",10ab6945f7e5,
+Z300.5,"From early August to early September, it spawns in a burrow in the riverbank. The male then guards the eggs until they hatch.",06c93caab007,
+Z301.1,Tokyo Daruma Pond Frog,4dedd2e3097f,Pelophylax porosus porosus (AMNH); 'black-spotted pond frog' = tonosama-gaeru
+B301.1,Tokyo Daruma Pond Frog,4dedd2e3097f,same as Z301.1
+Z301.3,"Body length: male 5-7 cm, female 6-7 cm. It resembles the Black-spotted Pond Frog but has a very stout body and short hind legs. It is generally greenish brown above, with 10-25 distinct black spots.",f1bb3af47f16,
+Z301.4,"Found in the Kanto region, the Sendai Plain, central and southern Niigata Prefecture, and northern and central Nagano Prefecture. It lives in rice paddies, marshes, and wetlands on the plains and mainly eats aquatic and land insects.",2f1e4a2d134a,
+Z301.5,"From about May to July, it lays some 2,000 eggs in rice paddies and similar places. It is said to have arisen as a new subspecies from crosses between the Black-spotted Pond Frog and the Daruma Pond Frog.",c0cc545a4d9d,
+Z302.1,Japanese Fire-bellied Newt,062dc4e7536c,Cynops pyrrhogaster (AMNH)
+B302.1,Japanese Fire-bellied Newt,062dc4e7536c,same as Z302.1
+Z302.3,"Length: male 8-10 cm, female 10-13 cm. Blackish brown above; the belly is red or vermilion with irregular black markings. The head is flat, and behind each eye is a raised gland that secretes poison for defense. Females are larger and stockier than males.",47ef537d46a3,
+Z302.4,"Found throughout Japan except Hokkaido, including outlying islands such as Sado and Oki. It lives in clean ponds, rice paddies, and slow brooks from the lowlands to the mountains and eats small aquatic and land insects and the like.",4f3126376d7b,
+Z302.5,"Breeds from about April to July, laying its eggs one at a time on water plants.",5a79d9b95ed4,
+Z303.1,Eastern Japanese Common Toad,211b291dcd06,Bufo japonicus formosus (file: Bufo bufo formosus). 1997 text gives body length 5-6 cm (real adults ~6-18 cm); kept as-is
+B303.1,Eastern Japanese Common Toad,211b291dcd06,same as Z303.1
+Z303.3,"Body length 5-6 cm. Males are yellowish brown above and females brown, though individuals vary greatly. Its parotoid glands are well developed.",e6040bd0bf04,
+Z303.4,"Found widely from the coast to the mountains in Honshu from San'in and Kinki eastward, and around Hakodate. Outside the breeding season it stays out of the water, living in grassland, bamboo thickets, and gardens. Active at night, it eats insects, earthworms, and other small animals.",e5af7d60ee80,
+Z303.5,"Breeds from February to April in the lowlands and from April to July in the mountains. Toads move to ponds and rice paddies and crowd together to spawn. Each string-like egg mass holds 2,000-8,000 eggs.",7588d77f5bdc,
+Z400.1,Chinese Softshell Turtle,01d73f0903e2,Pelodiscus sinensis (Reptile Database); JP name 'nihon-suppon' (Japanese softshell)
+B400.1,Chinese Softshell Turtle,01d73f0903e2,same as Z400.1
+Z400.3,"Shell length 20-35 cm. The shell is a flat oval covered with soft skin, with no horny scutes. The skin has many irregular, grain-like bumps. The upper shell is gray-brown, and the lower shell is white or pale yellow. Its legs are short, with well-developed webbing.",3ff3934d69ce,
+Z400.4,"Found throughout Japan except Hokkaido. It lives in marshes, ponds, and slow streams with sandy or muddy bottoms on the plains. Carnivorous, it hunts fish, crustaceans, and aquatic insects.",2f5e1f26e47d,
+Z400.5,"From about May to August, it digs a hole in the bank and lays 15-50 eggs.",46d9be5e6d84,
+Z401.1,Japanese Pond Turtle,a878b57ea711,Mauremys japonica (Reptile Database)
+B401.1,Japanese Pond Turtle,a878b57ea711,same as Z401.1
+Z401.3,"Shell length 13-18 cm. The upper shell is fairly flat, with a jagged edge, and each scute is slightly raised in the middle. The upper shell is brown and the lower shell black, with some individual variation. The head is gray-brown.",046ff3586111,
+Z401.4,"Found throughout Japan except Hokkaido. It lives in ponds, marshes, lake shallows, and slow streams on the plains. Omnivorous, it hunts fish, crustaceans, and aquatic insects and occasionally eats plant matter.",75f52a8fa06c,
+Z401.5,"From June to July, it digs into damp soil near the water and lays 4-10 white, oval eggs, burying them with its hind legs.",4701359c4317,
+Z402.1,Japanese Grass Lizard,14fc8eb2d4a9,Takydromus tachydromoides (Reptile Database)
+B402.1,Japanese Grass Lizard,14fc8eb2d4a9,same as Z402.1
+Z402.3,"Length 16-25 cm. The tail makes up two-thirds of its length. The back is covered with rough, keeled scales that form continuous rows. The sides and tail are a dull brown or dark gray-brown.",22858b1a64a9,
+Z402.4,"Found throughout Japan. It lives in grassland, thickets, riverbanks, and gardens from the lowlands to low mountains and eats small insects and spiders.",411205280099,
+Z402.5,"From May to September, it lays 1-6 clutches of 1-6 eggs each.",5d597558cc5f,
+Z403.1,Japanese Gecko,00692e1fa9b5,Gekko japonicus (Reptile Database)
+B403.1,Japanese Gecko,00692e1fa9b5,same as Z403.1
+Z403.3,"Length 10-12 cm. Gray-brown above, with irregular dark markings; both color and markings grow lighter or darker to match its surroundings. Tiny suction-cup-like pads under each toe let it run across glass and ceilings. Its tail is about as long as its head and body, and it can be shed to escape.",8cdb83e27f31,
+Z403.4,"Lives in woods and towns throughout Japan except Hokkaido and northern Honshu. It eats small insects, spiders, and the like.",9f5283c5509e,
+Z403.5,"Once or twice a year, it lays white eggs, sticking them to the walls of buildings or to trees.",142d634ca822,
+Z404.1,Japanese Rat Snake,b5484fd568dd,Elaphe climacophora (Reptile Database)
+B404.1,Japanese Rat Snake,b5484fd568dd,same as Z404.1
+Z404.3,"Length 1-3 m. Four dark brown stripes run along its body. Its snout is fairly broad, and its iris is blackish brown.",16be8717c4c7,
+Z404.4,"Lives in woods, farmland, riverbanks, houses, and storehouses from the lowlands to low mountains throughout Japan. It eats rats and other small animals, as well as wild birds and their eggs. Since ancient times it has been protected in Japan as a guardian of granaries against rats. The albino (white mutant) snakes of Iwakuni are designated a national natural monument.",4ad3b90834f6,
+Z500.1,Japanese Dobsonfly,5eb3e5213a4f,Protohermes grandis; no standard English name
+B500.1,Japanese Dobsonfly,5eb3e5213a4f,same as Z500.1
+Z500.3,"Adult wingspan 90-110 mm; larval body length 40-45 mm. The larvae are aquatic, with a tough body and a large head bearing powerful jaws.",14f1689109df,
+Z500.4,"Found in mountain streams, both slow and fast, throughout Japan except Hokkaido. Larvae live among the stones of mountain streams. Adults eat mosquitoes, mayflies, and other small insects; larvae hunt other aquatic insects underwater.",60f1532e7135,
+Z500.5,"Eggs are laid on rocks or trees by the water. After their life in the water, larvae burrow into the soil at the water's edge to pupate. It undergoes complete metamorphosis, but much about its life is still unknown.",3cc886b5e313,
+Z501.1,Genji Firefly,d3dcc66cf94a,Luciola cruciata
+B501.1,Genji Firefly,d3dcc66cf94a,same as Z501.1
+Z501.3,"Body length 12-18 mm. Black overall, with dark hairs. The front of the thorax is pale red, with a dark stripe down the middle that widens at the center. The eyes are large and hemispherical, and there are light organs at the rear of the abdomen.",9277fe31a6e0,
+Z501.4,Lives by clear streams throughout Japan except Hokkaido. The larvae are aquatic and prey on kawanina freshwater snails and the like.,9cc2207b6d3b,
+Z501.5,"Sensitive to water pollution, it lives only by clean, clear streams. There are about 2,000 kinds of fireflies in the world, but aquatic larvae like those of Japan's fireflies are rare.",12fd535c8485,
+Z502.1,Non-biting Midge,c867ae29c21f,Chironomus dorsalis (Chironomidae); larvae = bloodworms
+B502.1,Non-biting Midge,c867ae29c21f,same as Z502.1
+Z502.3,"Body length: adult 5 mm, larva 10 mm. Adults are generally green, and males swarm on cloudy days and in the evening. The aquatic larvae are bright red because they contain a hemoglobin-like breathing pigment called erythrocruorin. This color gives them the name ""bloodworms"" (see photo).",3c537b03a633,
+Z502.4,"Found throughout Japan in lakes, marshes, channels, ditches, drains, and almost any other body of water. Larvae eat organic matter and small plankton in the water.",38d269ebc830,
+Z502.5,"It is widespread across the Northern Hemisphere. The larvae are extremely tolerant of polluted, oxygen-poor water.",80506c3fe0f7,
+Z503.1,Giant Water Bug,450f4c54f17c,Lethocerus (now Kirkaldyia) deyrollei
+B503.1,Giant Water Bug,450f4c54f17c,same as Z503.1
+Z503.3,"Body length 50-65 mm. The front legs are powerful grasping legs, each ending in a single claw. The middle and hind legs are swimming legs fringed with long hairs. The beak is short but large. At the tip of the abdomen is a short, retractable breathing tube.",6e4bd5b2edeb,
+Z503.4,"Once common in still waters such as lakes, marshes, ponds, and rice paddies throughout Japan except Hokkaido, it has declined sharply in recent years. It catches fish and crustaceans, stabs them with its beak, and sucks their body fluids.",475a1029d504,
+Z503.5,In early summer it lays egg masses on the stems of water plants. Many of the nymphs are green.,a3304ca4a9e1,
+Z600.1,Japanese Freshwater Crab,b8ef727cd723,Geothelphusa dehaani (file gives older 'Potamon dehaani'); sawagani
+B600.1,Japanese Freshwater Crab,b8ef727cd723,same as Z600.1
+Z600.3,"Shell length 20 mm, shell width 25 mm. Its color varies widely: pale blue, reddish brown, brown, red-purple, and more. The right claw is usually the larger.",1d3e9dc92e90,
+Z600.4,"Lives in rivers throughout Japan. Wherever the water is clean, it can be found at any elevation. Omnivorous, it eats small aquatic animals, including dead ones.",ed7063fd4e7f,
+Z600.5,"It is the only crab in Japan that lives entirely in fresh water. The female carries her eggs under her abdomen and protects the young for a while after hatching. Of all crabs, it lays the largest and the fewest eggs.",5a96dfcbeee0,
+Z601.1,Oriental River Prawn,62d9654b5762,Macrobrachium nipponense
+B601.1,Oriental River Prawn,62d9654b5762,same as Z601.1
+Z601.3,Body length 9 cm. The most commonly seen freshwater shrimp in Japan. Its second pair of walking legs ends in very long claws.,7aa95c77c3bd,
+Z601.4,"Found throughout Japan in the fresh and brackish waters of lakes, marshes, and rivers. It eats small aquatic animals.",1e7a46e51be8,
+Z601.5,Lays oval eggs from May to September.,8f23d641d215,
+Z602.1,Red Swamp Crayfish,31bd8876659d,Procambarus clarkii (1997 typo 'clarki')
+B602.1,Red Swamp Crayfish,31bd8876659d,same as Z602.1
+Z602.3,Body length 10 cm. Its first pair of legs forms powerful claws.,1daeeea52504,
+Z602.4,"Found throughout Japan except Hokkaido, Aomori, Oita, and Kagoshima. It is common in lakes, marshes, rice paddies, and the middle and lower reaches of rivers. Omnivorous, it eats small animals, including dead ones, and even young rice leaves.",4a685452b62e,
+Z602.5,It was brought from its native Gulf of Mexico coast in the late Taisho era (1920s) as food for bullfrogs. The female carries her eggs under her abdomen and protects the young for a while after hatching.,87fdd9eb8633,
+Z603.1,Lake Prawn,6668fbf84eca,Palaemon paucidens; SeaLifeBase/FAO English name Lake prawn (JP suji-ebi)
+B603.1,Lake Prawn,6668fbf84eca,same as Z603.1
+Z603.3,"Body length 6 cm. Its body is pale brown, and parts of its antennae shine white.",28c22cbdec8e,
+Z603.4,"Found throughout Japan, in lakes, marshes, ponds, and the middle and lower reaches of rivers. Omnivorous, it eats zooplankton, algae, and organic matter.",e38c50aafaea,
+Z603.5,"From spring to summer, it lays oval eggs 1.5 mm long and 1.2 mm wide.",236ce08fa575,
+Z604.1,Numa Shrimp,edca4f12563c,"Paratya compressa; romaji-based. FAO/CoL ""Nuka shrimp"" derives from nuka-ebi (now P. improvisa), so not used"
+B604.1,Numa Shrimp,edca4f12563c,same as Z604.1
+Z604.3,Body length 25 mm. Pale blackish brown. Its first and second pairs of walking legs end in claws tipped with tufts of bristles.,fe4e1293f76d,
+Z604.4,"Found throughout Japan except Hokkaido, in lowland lakes, marshes, and ponds and in the upper and lower reaches of rivers.",acd85923044c,
+Z604.5,Spawns from spring to summer.,57af4f8d0e48,
+Z605.1,Sludge Worm (Tubifex),6af45402a944,Tubifex tubifex
+B605.1,Sludge Worm (Tubifex),6af45402a944,same as Z605.1
+Z605.3,Body length 50 mm. Pale reddish brown. It buries its head in the mud and waves its gilled tail to breathe. It is extremely tolerant of water pollution.,01ff03419335,
+Z605.4,"Found throughout Japan in the lower reaches of rivers, lowland ponds, and ditches.",1f5cf8934364,
+B100.2,Salmonids,e757379c99e4,Salmoniformes/Salmonidae (one key serves order and family)
+B100.3,Salmonids,e757379c99e4,same as B100.2
+B101.2,Salmonids,e757379c99e4,same as B100.2
+B101.3,Salmonids,e757379c99e4,same as B100.2
+B102.2,Salmonids,e757379c99e4,same as B100.2
+B102.3,Salmonids,e757379c99e4,same as B100.2
+B103.2,Carps,a7cd422f52f9,Cypriniformes/Cyprinidae (one key serves order and family)
+B103.3,Carps,a7cd422f52f9,same as B103.2
+B106.2,Carps,a7cd422f52f9,same as B103.2
+B107.2,Carps,a7cd422f52f9,same as B103.2
+B108.2,Carps,a7cd422f52f9,same as B103.2
+B109.2,Carps,a7cd422f52f9,same as B103.2
+B111.2,Carps,a7cd422f52f9,same as B103.2
+B113.2,Carps,a7cd422f52f9,same as B103.2
+B115.2,Carps,a7cd422f52f9,same as B103.2
+B115.3,Carps,a7cd422f52f9,same as B103.2
+B117.2,Carps,a7cd422f52f9,same as B103.2
+B117.3,Carps,a7cd422f52f9,same as B103.2
+B118.2,Carps,a7cd422f52f9,same as B103.2
+B122.2,Carps,a7cd422f52f9,same as B103.2
+B124.2,Carps,a7cd422f52f9,same as B103.2
+B124.3,Carps,a7cd422f52f9,same as B103.2
+B125.2,Carps,a7cd422f52f9,same as B103.2
+B126.2,Carps,a7cd422f52f9,same as B103.2
+B127.2,Carps,a7cd422f52f9,same as B103.2
+B104.2,Scorpionfishes,35524dfddf51,Scorpaeniformes
+B104.3,Sculpins,a69ea13af682,Cottidae
+B105.2,Catfishes,bfa1f12a8bd6,Siluriformes/Siluridae (shared key)
+B110.2,Catfishes,bfa1f12a8bd6,same as B105.2
+B110.3,Catfishes,bfa1f12a8bd6,same as B105.2
+B105.3,Bagrids,8988632f95af,Bagridae (1997 placement of Liobagrus)
+B106.3,Loaches,8a363a9ea2f7,Cobitidae
+B113.3,Loaches,8a363a9ea2f7,same as B106.3
+B127.3,Loaches,8a363a9ea2f7,same as B106.3
+B107.3,Gudgeons,4ccaae086d41,Cyprinidae subfamily Gobioninae
+B111.3,Gudgeons,4ccaae086d41,same as B107.3
+B108.3,Daces,55783ac84487,Cyprinidae subfamily Leuciscinae
+B109.3,Danios,12f228469c3c,Cyprinidae subfamily Danioninae
+B112.2,Eels,b349dcab8010,Anguilliformes/Anguillidae (shared key)
+B112.3,Eels,b349dcab8010,same as B112.2
+B114.2,Perch-like fish,8097c70fbc60,Perciformes
+B119.2,Perch-like fish,8097c70fbc60,same as B114.2
+B120.2,Perch-like fish,8097c70fbc60,same as B114.2
+B114.3,Gobies,182cacfe0ca5,Gobiidae subfamily Gobiinae
+B116.2,Snakeheads,4a09f4021665,Channiformes/Channidae (shared key)
+B116.3,Snakeheads,4a09f4021665,same as B116.2
+B118.3,True carps,6e95f75bce05,Cyprinidae subfamily Cyprininae
+B119.3,Sunfishes,6d14642873f9,Centrarchidae
+B120.3,Sunfishes,6d14642873f9,same as B119.3
+B121.2,Ricefishes,38e330052a8e,"1997 'medaka order', shared with medaka family (Oryziidae); also mosquitofish order"
+B123.2,Ricefishes,38e330052a8e,same as B121.2
+B123.3,Ricefishes,38e330052a8e,same as B121.2
+B121.3,Livebearers,1e66300afa00,Poeciliidae
+B122.3,Bitterlings,f8ecc3b9347f,Cyprinidae subfamily Acheilognathinae
+B125.3,Moroko gudgeons,a7081ffd2be3,Cyprinidae subfamily Sarcocheilichthyinae (higai group); descriptive name
+B126.3,Moroko gudgeons,a7081ffd2be3,same as B125.3
+B128.2,Sticklebacks,62296d62f3f0,Gasterosteiformes/Gasterosteidae (shared key)
+B128.3,Sticklebacks,62296d62f3f0,same as B128.2
+B200.2,Carnivores,feb3e68a20b1,Carnivora
+B203.2,Carnivores,feb3e68a20b1,same as B200.2
+B200.3,Weasels,c70b62547145,Mustelidae
+B201.2,Rodents,ab3e048b08f6,Rodentia
+B202.2,Rodents,ab3e048b08f6,same as B201.2
+B201.3,Mice and rats,06459ccf8bb7,Muridae
+B202.3,Voles,42257455e571,Cricetidae
+B203.3,Dogs,60faa70ec640,Canidae
+B300.2,Salamanders,bb94d59693cc,Caudata
+B302.2,Salamanders,bb94d59693cc,same as B300.2
+B300.3,Cryptobranchids,d090268c6937,Cryptobranchidae (giant salamanders and hellbenders); 'Giant salamanders' exceeds 15 bytes
+B301.2,Frogs and toads,99d4ca34a0b0,Anura
+B303.2,Frogs and toads,99d4ca34a0b0,same as B301.2
+B301.3,True frogs,b69e0335f4b1,Ranidae
+B302.3,Newts,0d3dfccbb2ae,Salamandridae
+B303.3,Toads,eb2f6346e49b,Bufonidae
+B400.2,Turtles,591add7c2045,Testudines
+B401.2,Turtles,591add7c2045,same as B400.2
+B400.3,Softshells,4b6effc8663c,Trionychidae (softshell turtles)
+B401.3,Pond turtles,dba457b01418,Geoemydidae (Emydidae in 1997)
+B402.2,Lizards,e7b5dffdff95,Sauria
+B403.2,Lizards,e7b5dffdff95,same as B402.2
+B402.3,Wall lizards,5f1464ebaf4b,Lacertidae
+B403.3,Geckos,964a39e839a4,Gekkonidae
+B404.2,Snakes,21426f8ea754,Serpentes
+B404.3,Colubrids,c19f30210d78,Colubridae
+B500.2,Megalopterans,532aabbc21c6,Megaloptera (alderflies and dobsonflies)
+B500.3,Dobsonflies,363b4cdd22fb,Corydalidae
+B501.2,Beetles,a589b839d83e,Coleoptera
+B501.3,Fireflies,7bbf8f446dc0,Lampyridae
+B502.2,True flies,d8047b5e6850,Diptera
+B502.3,Midges,644793027d9e,Chironomidae (non-biting midges)
+B503.2,True bugs,d59d7f76a01c,Heteroptera (a suborder in the source)
+B503.3,Giant waterbugs,7b1b4eab9237,Belostomatidae
+B600.2,Decapods,6759f1f97565,Decapoda
+B601.2,Decapods,6759f1f97565,same as B600.2
+B602.2,Decapods,6759f1f97565,same as B600.2
+B603.2,Decapods,6759f1f97565,same as B600.2
+B604.2,Decapods,6759f1f97565,same as B600.2
+B600.3,River crabs,28be2e9a2647,Potamidae
+B601.3,River prawns,52317945b506,Palaemonidae
+B603.3,River prawns,52317945b506,same as B601.3
+B602.3,Crayfishes,8b6d5677b4b1,Cambaridae
+B604.3,Atyid shrimps,0d9ef0ff1193,Atyidae
+B605.2,Oligochaetes,54d9d5502a8f,Oligochaeta
+B605.3,Sludge worms,b30a688c3a18,Tubificidae

@@ -1,0 +1,1076 @@
+id,en,jp_sha1,notes
+M100.0,&File,3fa4f16c8bdc,
+M101.0,&File,3fa4f16c8bdc,same as M100.0
+M100.0.0,&New Game\tCtrl+N,8e8f8bf8d0c8,
+M101.0.0,&New Game\tCtrl+N,8e8f8bf8d0c8,same as M100.0.0
+M102.0.3,&New Game\tCtrl+N,8e8f8bf8d0c8,same as M100.0.0
+M100.0.1,&Open...\tCtrl+O,dfc8e2b1e2f6,
+M101.0.2,&Open...\tCtrl+O,dfc8e2b1e2f6,same as M100.0.1
+M102.0.5,&Open...\tCtrl+O,dfc8e2b1e2f6,same as M100.0.1
+M100.0.3,E&xit,f1c98f433a78,
+M101.0.6,E&xit,f1c98f433a78,same as M100.0.3
+M102.0.7,E&xit,f1c98f433a78,same as M100.0.3
+M100.1,&View,d8b77ca3e8fa,
+M101.4,&View,d8b77ca3e8fa,same as M100.1
+M100.1.0,&Info Bar,5093777eceba,
+M101.4.7,&Info Bar,5093777eceba,same as M100.1.0
+M100.1.1,&Toolbar,8b5b84dda350,
+M101.4.8,&Toolbar,8b5b84dda350,same as M100.1.1
+M100.1.2,&Status Bar,405dda12dc27,
+M101.4.9,&Status Bar,405dda12dc27,same as M100.1.2
+M100.2,&Settings,20e83f595abe,
+M101.5,&Settings,20e83f595abe,same as M100.2
+M100.2.0,&Background,410809f49a1f,
+M101.5.2,&Background,410809f49a1f,same as M100.2.0
+M100.2.0.0,None,ac4ee2ff3d9d,
+M101.5.2.0,None,ac4ee2ff3d9d,same as M100.2.0.0
+M100.2.0.1,Type A,0c5e81f5dc03,
+M101.5.2.1,Type A,0c5e81f5dc03,same as M100.2.0.1
+M100.2.0.2,Type B,c6c10f5bf12c,
+M101.5.2.2,Type B,c6c10f5bf12c,same as M100.2.0.2
+M100.2.0.3,Type C,3ade864564a7,
+M101.5.2.3,Type C,3ade864564a7,same as M100.2.0.3
+M100.2.0.4,Type D,094ef3e61699,
+M101.5.2.4,Type D,094ef3e61699,same as M100.2.0.4
+M100.3,&Help,16e3815ed0da,Also a button in the MFC New dialog
+M101.6,&Help,16e3815ed0da,same as M100.3
+D30721.4,&Help,16e3815ed0da,same as M100.3
+M100.3.0,&Help Topics,a7f59b1b5d04,
+M101.6.0,&Help Topics,a7f59b1b5d04,same as M100.3.0
+M100.3.2,&About River-ty Town...,97c7bec160bf,
+M101.6.2,&About River-ty Town...,97c7bec160bf,same as M100.3.2
+M101.0.1,&Save\tCtrl+S,8101e4451d4a,
+M102.0.4,&Save\tCtrl+S,8101e4451d4a,same as M101.0.1
+M101.0.4,Fill In &Questionnaire...,2e0cf020124c,"Opens the questionnaire form (D10525), so it takes an ellipsis"
+M101.1,&Build,afea804bfd8a,
+M101.1.0,Canal...,1a5a9125296b,Also a label in the City Info debug dialog
+D10513.4,Canal,1a5a9125296b,same as M101.1.0
+M101.1.1,Levee...,0c5f30aeccde,
+D10134.18,Levee,0c5f30aeccde,same as M101.1.1
+D10513.9,Levee,0c5f30aeccde,same as M101.1.1
+M101.1.2,Retarding Basin...,659629bd3a4b,
+D10141.8,Retarding Basin,659629bd3a4b,same as M101.1.2
+D10513.10,Retarding basin,659629bd3a4b,same as M101.1.2; Debug label; sentence case like the other labels in this dialog
+M101.1.3,Water Treatment Plant...,3025e22faa3f,
+D10513.11,Water plant,3025e22faa3f,"Debug dialog label, too narrow for the full name (differs from M101.1.3)"
+M101.1.4,Purification Facility...,bc15fa75d4a9,
+D10513.12,Purif. facility,bc15fa75d4a9,"Debug dialog label, too narrow for the full name (differs from M101.1.4)"
+M101.1.5,Sewage Treatment Plant...,8d693fa6bfc6,
+D10513.13,Sewage plant,8d693fa6bfc6,"Debug dialog label, too narrow for the full name (differs from M101.1.5)"
+M101.1.6,Nature Reserve...,65cc9fe5cd2a,
+D10218.8,Nature Reserve,65cc9fe5cd2a,same as M101.1.6
+D10513.32,Nature reserve,65cc9fe5cd2a,same as M101.1.6; Debug label; sentence case like the other labels in this dialog
+M101.1.7,Tree Planting...,6c2ee1d71b28,
+D10217.8,Tree Plantation,6c2ee1d71b28,same as M101.1.7; Caption of the facility picture; noun as in program.csv (menu keeps 'Tree Planting')
+D10513.30,Tree plantation,6c2ee1d71b28,same as M101.1.7; Debug label; facility noun as in program.csv
+M101.1.9,Floating Island...,4554bc5f6434,
+D10221.1,Floating Island,4554bc5f6434,same as M101.1.9
+M101.1.11,Upgrade...,75b2b4705c34,Also used as a button/label in upgrade dialogs
+D10222.0,Upgrade,75b2b4705c34,same as M101.1.11
+D10224.0,Upgrade,75b2b4705c34,same as M101.1.11
+D10225.0,Upgrade,75b2b4705c34,same as M101.1.11
+D10226.0,Upgrade,75b2b4705c34,same as M101.1.11
+D10504.0,Upgrade,75b2b4705c34,same as M101.1.11
+D10510.0,Upgrade,75b2b4705c34,same as M101.1.11
+D10521.0,Upgrade,75b2b4705c34,same as M101.1.11
+D10521.2,Upgrade,75b2b4705c34,same as M101.1.11
+M101.1.12,Remove...,5e2651d921ae,
+D10143.0,Remove,5e2651d921ae,same as M101.1.12
+D10143.2,Remove,5e2651d921ae,same as M101.1.12
+M101.2,&Project,09e05d706fe7,
+M101.2.0,Dam...,9552da7bc4a5,
+M101.2.1,Floodway...,290ecc5ae9e0,
+M101.3,Su&rvey,0c0bd7294ca4,R kept as in JP to avoid clash with &Settings
+M101.3.0,Wildlife...,2c7f8eb1a290,
+M101.3.1,Residents' Views...,5dff84b9e979,
+M101.4.0,Map Window,d374facd3b05,
+M101.4.1,Overview Map,4fd53a971295,
+M101.4.2,Watch Window,67f23050ff70,
+M101.4.3,Info Window,5bc5156fd072,
+M101.4.4,Budget Window,c5ebc170130b,
+M101.4.5,Wildlife Guide,b2496ba1dd08,
+D10139.t,Wildlife Guide,b2496ba1dd08,same as M101.4.5
+M101.5.0,Music,fcd91894c50d,
+M101.5.0.0,Off,5ef1d038f618,Shared by Music and Sound Effects submenus
+M101.5.1.1,Off,5ef1d038f618,same as M101.5.0.0
+M101.5.0.1,Track 1,11c66823f2f7,
+M101.5.0.2,Track 2,8d5a1d94b3e5,
+M101.5.0.3,Track 3,f4d74b292068,
+M101.5.0.4,Track 4,fd2ecb694c22,
+M101.5.1,Sound Effects,35916ffd1917,
+M101.5.1.0,On,316c80e6bb88,
+M102.0.0,Place Watch Pin Here,5cf700199a79,
+M102.0.0.0,Pin 1,4cfeb25f4214,
+M102.0.1.0,Pin 1,4cfeb25f4214,same as M102.0.0.0
+M102.0.0.1,Pin 2,c90d5efd8765,
+M102.0.1.1,Pin 2,c90d5efd8765,same as M102.0.0.1
+M102.0.0.2,Pin 3,7dd5bcc6a013,
+M102.0.1.2,Pin 3,7dd5bcc6a013,same as M102.0.0.2
+M102.0.0.3,Pin 4,f8fe3e7e9561,
+M102.0.1.3,Pin 4,f8fe3e7e9561,same as M102.0.0.3
+M102.0.1,Center on Watch Pin,91d595846beb,
+D227.0,"---,---,---,--- yen",02e6b3445842,Runtime placeholder (overwritten by code)
+D10506.42,"---,---,---,--- yen",02e6b3445842,same as D227.0
+D10518.8,"---,---,---,--- yen",02e6b3445842,same as D227.0
+D10518.10,"---,---,---,--- yen",02e6b3445842,same as D227.0
+D227.1,----/--/--,c512fca19922,Runtime placeholder (overwritten by code); date
+D10133.19,----/--/--,c512fca19922,same as D227.1
+D10133.20,----/--/--,c512fca19922,same as D227.1
+D10139.9,----/--/--,c512fca19922,same as D227.1
+D10505.19,----/--/--,c512fca19922,same as D227.1
+D10505.20,----/--/--,c512fca19922,same as D227.1
+D10518.15,----/--/--,c512fca19922,same as D227.1
+D10518.19,----/--/--,c512fca19922,same as D227.1
+D10518.23,----/--/--,c512fca19922,same as D227.1
+D10518.27,----/--/--,c512fca19922,same as D227.1
+D10518.31,----/--/--,c512fca19922,same as D227.1
+D10519.7,----/--/--,c512fca19922,same as D227.1
+D10520.12,----/--/--,c512fca19922,same as D227.1
+D10520.13,----/--/--,c512fca19922,same as D227.1
+D227.3,Weather,950dcdd38aad,Weather label (status bar); box widened by dlgfit OVERRIDES
+D228.t,Startup,b7b762403206,
+D228.0,New Game,139d2193bcc2,
+D10512.t,New Game,139d2193bcc2,same as D228.0
+D228.1,Load Game,b4bbf0073d13,
+D228.2,Cancel,3138d950aa97,
+D10175.1,Cancel,3138d950aa97,same as D228.2
+D10525.19,Cancel,3138d950aa97,same as D228.2
+D30721.3,Cancel,3138d950aa97,same as D228.2
+D30722.6,Cancel,3138d950aa97,same as D228.2
+D228.3,Show this window next time,bd5457160286,
+D228.4," If this is your first time playing, choose this.",665dd40044f2,
+D228.5," To continue a saved game, choose this.",de3a77d6bc50,
+D444.t,Game Status,aabd3866deee,Also the button in the questionnaire form referred to by D10525.21
+D10525.17,Game Status,aabd3866deee,same as D444.t
+D444.13,Map No.,ef222ff42f1d,
+D444.14,Time (Y/M/D),1282348e088d,Lit. number of years (months/days) of development
+D444.15,Satisfaction,163a63fd96ba,
+D444.16,Pollution,053df21c34b5,Lit. water pollution level; 40 dlu
+D444.17,Remaining nature,0202e97a2edd,Lit. degree to which natural elements remain; Same wording as the status report (program.csv X4C2D04)
+D444.18,Leisure facilities,c116bbf1cd37,Same wording as the status report (program.csv X4C2CD8)
+D444.19,Droughts,f56606840278,
+D444.20,Floods,ea9a6e513ba3,
+D444.21,Population,258f526ba9ab,
+D10508.2,Population,258f526ba9ab,same as D444.21
+D10513.3,Population,258f526ba9ab,same as D444.21
+D444.22,Buildings,fb81653a3611,
+D444.23,Facilities,2929dd14f914,
+D444.24,Species and numbers,c0aee3d8676c,Lit. number and kinds of wildlife
+D10100.t,Choose Advisor,d7452f92d249,
+D10100.0,Select,b9fa67abcaf9,
+D10100.1,Next >,e572295bb224,
+D10139.1,Next >,e572295bb224,same as D10100.1
+D10100.2,< Back,60a1005be6a8,
+D10139.2,< Back,60a1005be6a8,same as D10100.2
+D10130.t,Overview Map,b0ed946f2bbc,"JP says ""satellite view""; named as in the View menu (Overview Map) so the player sees one name"
+D10130.0,Normal,bd3455e23b6e,
+D10130.1,Development,875fd4a99e45,
+D10130.2,Pollution,c86c2de36b8a,
+D10130.3,Flooding,3ed1392dab49,Lit. flood areas; parallel with S32504 'Show Flooding'
+D10130.4,Close,3da5c1855151,
+D10133.0,Close,3da5c1855151,same as D10130.4
+D10139.0,Close,3da5c1855151,same as D10130.4
+D10140.2,Close,3da5c1855151,same as D10130.4
+D10506.0,Close,3da5c1855151,same as D10130.4
+D10509.0,Close,3da5c1855151,same as D10130.4
+D10513.0,Close,3da5c1855151,same as D10130.4
+D10519.0,Close,3da5c1855151,same as D10130.4
+D10520.0,Close,3da5c1855151,same as D10130.4
+D10522.0,Close,3da5c1855151,same as D10130.4
+D10523.0,Close,3da5c1855151,same as D10130.4
+D10131.t,Build Canal,10385466e5f5,
+D10131.0,Build,40cc54c3d243,
+D10133.1,Build,40cc54c3d243,same as D10131.0
+D10134.0,Build,40cc54c3d243,same as D10131.0
+D10141.9,Build,40cc54c3d243,same as D10131.0
+D10214.0,Build,40cc54c3d243,same as D10131.0
+D10215.5,Build,40cc54c3d243,same as D10131.0
+D10216.13,Build,40cc54c3d243,same as D10131.0
+D10217.9,Build,40cc54c3d243,same as D10131.0
+D10218.9,Build,40cc54c3d243,same as D10131.0
+D10221.2,Build,40cc54c3d243,same as D10131.0
+D10223.0,Build,40cc54c3d243,same as D10131.0
+D10520.1,Build,40cc54c3d243,same as D10131.0
+D10131.1,Cancel,826c3e22fd10,
+D10134.1,Cancel,826c3e22fd10,same as D10131.1
+D10141.10,Cancel,826c3e22fd10,same as D10131.1
+D10143.1,Cancel,826c3e22fd10,same as D10131.1
+D10213.1,Cancel,826c3e22fd10,same as D10131.1
+D10214.1,Cancel,826c3e22fd10,same as D10131.1
+D10215.6,Cancel,826c3e22fd10,same as D10131.1
+D10216.14,Cancel,826c3e22fd10,same as D10131.1
+D10217.10,Cancel,826c3e22fd10,same as D10131.1
+D10218.10,Cancel,826c3e22fd10,same as D10131.1
+D10219.3,Cancel,826c3e22fd10,same as D10131.1
+D10221.3,Cancel,826c3e22fd10,same as D10131.1
+D10222.1,Cancel,826c3e22fd10,same as D10131.1
+D10223.22,Cancel,826c3e22fd10,same as D10131.1
+D10224.1,Cancel,826c3e22fd10,same as D10131.1
+D10225.1,Cancel,826c3e22fd10,same as D10131.1
+D10226.1,Cancel,826c3e22fd10,same as D10131.1
+D10227.20,Cancel,826c3e22fd10,same as D10131.1
+D10502.0,Cancel,826c3e22fd10,same as D10131.1
+D10504.23,Cancel,826c3e22fd10,same as D10131.1
+D10507.3,Cancel,826c3e22fd10,same as D10131.1
+D10508.1,Cancel,826c3e22fd10,same as D10131.1
+D10510.1,Cancel,826c3e22fd10,same as D10131.1
+D10511.1,Cancel,826c3e22fd10,same as D10131.1
+D10512.1,Cancel,826c3e22fd10,same as D10131.1
+D10518.1,Cancel,826c3e22fd10,same as D10131.1
+D10521.1,Cancel,826c3e22fd10,same as D10131.1
+D10131.2,Annual budget,b35dae807f44,
+D10134.5,Annual budget,b35dae807f44,same as D10131.2
+D10141.0,Annual budget,b35dae807f44,same as D10131.2
+D10214.2,Annual budget,b35dae807f44,same as D10131.2
+D10215.2,Annual budget,b35dae807f44,same as D10131.2
+D10216.2,Annual budget,b35dae807f44,same as D10131.2
+D10217.0,Annual budget,b35dae807f44,same as D10131.2
+D10218.0,Annual budget,b35dae807f44,same as D10131.2
+D10221.4,Annual budget,b35dae807f44,same as D10131.2
+D10222.13,Annual budget,b35dae807f44,same as D10131.2
+D10223.9,Annual budget,b35dae807f44,same as D10131.2
+D10224.9,Annual budget,b35dae807f44,same as D10131.2
+D10225.9,Annual budget,b35dae807f44,same as D10131.2
+D10226.9,Annual budget,b35dae807f44,same as D10131.2
+D10227.10,Annual budget,b35dae807f44,same as D10131.2
+D10504.14,Annual budget,b35dae807f44,same as D10131.2
+D10508.5,Annual budget,b35dae807f44,same as D10131.2
+D10510.7,Annual budget,b35dae807f44,same as D10131.2
+D10511.4,Annual budget,b35dae807f44,same as D10131.2
+D10131.3,yen,c257210e5fc3,"Unit after amounts; static is only 8 dlu wide, needs widening to ~14 dlu or 'yen' clips"
+D10131.6,yen,c257210e5fc3,same as D10131.3
+D10134.15,yen,c257210e5fc3,same as D10131.3
+D10134.17,yen,c257210e5fc3,same as D10131.3
+D10141.1,yen,c257210e5fc3,same as D10131.3
+D10141.4,yen,c257210e5fc3,same as D10131.3
+D10214.3,yen,c257210e5fc3,same as D10131.3
+D10214.6,yen,c257210e5fc3,same as D10131.3
+D10215.10,yen,c257210e5fc3,same as D10131.3
+D10215.11,yen,c257210e5fc3,same as D10131.3
+D10216.11,yen,c257210e5fc3,same as D10131.3
+D10216.12,yen,c257210e5fc3,same as D10131.3
+D10217.1,yen,c257210e5fc3,same as D10131.3
+D10217.4,yen,c257210e5fc3,same as D10131.3
+D10218.1,yen,c257210e5fc3,same as D10131.3
+D10218.4,yen,c257210e5fc3,same as D10131.3
+D10221.5,yen,c257210e5fc3,same as D10131.3
+D10221.8,yen,c257210e5fc3,same as D10131.3
+D10222.14,yen,c257210e5fc3,same as D10131.3
+D10222.17,yen,c257210e5fc3,same as D10131.3
+D10223.8,yen,c257210e5fc3,same as D10131.3
+D10223.10,yen,c257210e5fc3,same as D10131.3
+D10224.10,yen,c257210e5fc3,same as D10131.3
+D10224.13,yen,c257210e5fc3,same as D10131.3
+D10225.10,yen,c257210e5fc3,same as D10131.3
+D10225.13,yen,c257210e5fc3,same as D10131.3
+D10226.10,yen,c257210e5fc3,same as D10131.3
+D10226.13,yen,c257210e5fc3,same as D10131.3
+D10227.11,yen,c257210e5fc3,same as D10131.3
+D10227.14,yen,c257210e5fc3,same as D10131.3
+D10504.16,yen,c257210e5fc3,same as D10131.3
+D10504.19,yen,c257210e5fc3,same as D10131.3
+D10507.8,yen,c257210e5fc3,same as D10131.3
+D10508.10,yen,c257210e5fc3,same as D10131.3
+D10508.11,yen,c257210e5fc3,same as D10131.3
+D10510.10,yen,c257210e5fc3,same as D10131.3
+D10510.12,yen,c257210e5fc3,same as D10131.3
+D10511.5,yen,c257210e5fc3,same as D10131.3
+D10511.8,yen,c257210e5fc3,same as D10131.3
+D10513.28,yen,c257210e5fc3,same as D10131.3
+D10514.3,yen,c257210e5fc3,same as D10131.3
+D10515.7,yen,c257210e5fc3,same as D10131.3
+D10515.8,yen,c257210e5fc3,same as D10131.3
+D10516.7,yen,c257210e5fc3,same as D10131.3
+D10516.8,yen,c257210e5fc3,same as D10131.3
+D10517.7,yen,c257210e5fc3,same as D10131.3
+D10517.8,yen,c257210e5fc3,same as D10131.3
+D10131.4,"xxx,xxx,xxx,xxx",ab2a40c71eac,Runtime placeholder (overwritten by code)
+D10131.7,"xxx,xxx,xxx,xxx",ab2a40c71eac,same as D10131.4
+D10134.7,"xxx,xxx,xxx,xxx",ab2a40c71eac,same as D10131.4
+D10134.8,"xxx,xxx,xxx,xxx",ab2a40c71eac,same as D10131.4
+D10141.2,"xxx,xxx,xxx,xxx",ab2a40c71eac,same as D10131.4
+D10141.5,"xxx,xxx,xxx,xxx",ab2a40c71eac,same as D10131.4
+D10214.4,"xxx,xxx,xxx,xxx",ab2a40c71eac,same as D10131.4
+D10214.7,"xxx,xxx,xxx,xxx",ab2a40c71eac,same as D10131.4
+D10215.7,"xxx,xxx,xxx,xxx",ab2a40c71eac,same as D10131.4
+D10215.8,"xxx,xxx,xxx,xxx",ab2a40c71eac,same as D10131.4
+D10216.8,"xxx,xxx,xxx,xxx",ab2a40c71eac,same as D10131.4
+D10216.9,"xxx,xxx,xxx,xxx",ab2a40c71eac,same as D10131.4
+D10217.2,"xxx,xxx,xxx,xxx",ab2a40c71eac,same as D10131.4
+D10217.5,"xxx,xxx,xxx,xxx",ab2a40c71eac,same as D10131.4
+D10218.2,"xxx,xxx,xxx,xxx",ab2a40c71eac,same as D10131.4
+D10218.5,"xxx,xxx,xxx,xxx",ab2a40c71eac,same as D10131.4
+D10221.6,"xxx,xxx,xxx,xxx",ab2a40c71eac,same as D10131.4
+D10221.9,"xxx,xxx,xxx,xxx",ab2a40c71eac,same as D10131.4
+D10222.15,"xxx,xxx,xxx,xxx",ab2a40c71eac,same as D10131.4
+D10222.18,"xxx,xxx,xxx,xxx",ab2a40c71eac,same as D10131.4
+D10223.11,"xxx,xxx,xxx,xxx",ab2a40c71eac,same as D10131.4
+D10223.13,"xxx,xxx,xxx,xxx",ab2a40c71eac,same as D10131.4
+D10224.11,"xxx,xxx,xxx,xxx",ab2a40c71eac,same as D10131.4
+D10224.14,"xxx,xxx,xxx,xxx",ab2a40c71eac,same as D10131.4
+D10225.11,"xxx,xxx,xxx,xxx",ab2a40c71eac,same as D10131.4
+D10225.14,"xxx,xxx,xxx,xxx",ab2a40c71eac,same as D10131.4
+D10226.11,"xxx,xxx,xxx,xxx",ab2a40c71eac,same as D10131.4
+D10226.14,"xxx,xxx,xxx,xxx",ab2a40c71eac,same as D10131.4
+D10227.12,"xxx,xxx,xxx,xxx",ab2a40c71eac,same as D10131.4
+D10227.15,"xxx,xxx,xxx,xxx",ab2a40c71eac,same as D10131.4
+D10504.15,"xxx,xxx,xxx,xxx",ab2a40c71eac,same as D10131.4
+D10504.18,"xxx,xxx,xxx,xxx",ab2a40c71eac,same as D10131.4
+D10508.3,"xxx,xxx,xxx,xxx",ab2a40c71eac,same as D10131.4
+D10508.8,"xxx,xxx,xxx,xxx",ab2a40c71eac,same as D10131.4
+D10508.9,"xxx,xxx,xxx,xxx",ab2a40c71eac,same as D10131.4
+D10510.11,"xxx,xxx,xxx,xxx",ab2a40c71eac,same as D10131.4
+D10510.13,"xxx,xxx,xxx,xxx",ab2a40c71eac,same as D10131.4
+D10513.27,"xxx,xxx,xxx,xxx",ab2a40c71eac,same as D10131.4
+D10514.2,"xxx,xxx,xxx,xxx",ab2a40c71eac,same as D10131.4
+D10515.5,"xxx,xxx,xxx,xxx",ab2a40c71eac,same as D10131.4
+D10515.6,"xxx,xxx,xxx,xxx",ab2a40c71eac,same as D10131.4
+D10516.5,"xxx,xxx,xxx,xxx",ab2a40c71eac,same as D10131.4
+D10516.6,"xxx,xxx,xxx,xxx",ab2a40c71eac,same as D10131.4
+D10517.5,"xxx,xxx,xxx,xxx",ab2a40c71eac,same as D10131.4
+D10517.6,"xxx,xxx,xxx,xxx",ab2a40c71eac,same as D10131.4
+D10131.5,Build cost,b323575e8bed,
+D10133.14,Build cost,b323575e8bed,same as D10131.5
+D10134.6,Build cost,b323575e8bed,same as D10131.5
+D10141.3,Build cost,b323575e8bed,same as D10131.5
+D10214.5,Build cost,b323575e8bed,same as D10131.5
+D10215.3,Build cost,b323575e8bed,same as D10131.5
+D10216.7,Build cost,b323575e8bed,same as D10131.5
+D10217.3,Build cost,b323575e8bed,same as D10131.5
+D10218.3,Build cost,b323575e8bed,same as D10131.5
+D10221.7,Build cost,b323575e8bed,same as D10131.5
+D10223.12,Build cost,b323575e8bed,same as D10131.5
+D10505.10,Build cost,b323575e8bed,same as D10131.5
+D10506.39,Build cost,b323575e8bed,same as D10131.5
+D10520.7,Build cost,b323575e8bed,same as D10131.5
+D10131.8,Canal Type,1ebc93ed4620,
+D10131.9,Efficiency,aab19ae30d70,Build widens the 25-dlu control
+D10222.5,Efficiency,aab19ae30d70,same as D10131.9
+D10222.9,Efficiency,aab19ae30d70,same as D10131.9
+D10131.10,Env. damage,eb3d7209b08e,Environmental damage level
+D10134.4,Env. damage,eb3d7209b08e,same as D10131.10
+D10222.6,Env. damage,eb3d7209b08e,same as D10131.10
+D10222.10,Env. damage,eb3d7209b08e,same as D10131.10
+D10223.7,Env. damage,eb3d7209b08e,same as D10131.10
+D10227.6,Env. damage,eb3d7209b08e,same as D10131.10
+D10504.8,Env. damage,eb3d7209b08e,same as D10131.10
+D10131.11,Construction Info,d57b47912658,
+D10134.16,Construction Info,d57b47912658,same as D10131.11
+D10141.6,Construction Info,d57b47912658,same as D10131.11
+D10214.10,Construction Info,d57b47912658,same as D10131.11
+D10215.4,Construction Info,d57b47912658,same as D10131.11
+D10216.6,Construction Info,d57b47912658,same as D10131.11
+D10217.6,Construction Info,d57b47912658,same as D10131.11
+D10218.6,Construction Info,d57b47912658,same as D10131.11
+D10221.10,Construction Info,d57b47912658,same as D10131.11
+D10222.19,Construction Info,d57b47912658,same as D10131.11
+D10223.14,Construction Info,d57b47912658,same as D10131.11
+D10224.15,Construction Info,d57b47912658,same as D10131.11
+D10225.15,Construction Info,d57b47912658,same as D10131.11
+D10226.15,Construction Info,d57b47912658,same as D10131.11
+D10227.16,Construction Info,d57b47912658,same as D10131.11
+D10504.13,Construction Info,d57b47912658,same as D10131.11
+D10510.9,Construction Info,d57b47912658,same as D10131.11
+D10511.10,Construction Info,d57b47912658,same as D10131.11
+D10514.t,Construction Info,d57b47912658,same as D10131.11
+D10131.12,%,f334fd130c15,
+D10131.13,Medium,b9ee259b7f6c,Runtime value display (code overwrites with Low/Medium/High etc.); widest value used so the build widens the control enough. HYPOTHESIS: code always sets it before showing
+D10134.14,Medium,b9ee259b7f6c,Runtime value display (code overwrites with Low/Medium/High etc.); widest value used so the build widens the control enough. HYPOTHESIS: code always sets it before showing
+D10215.9,Medium,b9ee259b7f6c,Runtime value display (code overwrites with Low/Medium/High etc.); widest value used so the build widens the control enough. HYPOTHESIS: code always sets it before showing
+D10216.10,Medium,b9ee259b7f6c,Runtime value display (code overwrites with Low/Medium/High etc.); widest value used so the build widens the control enough. HYPOTHESIS: code always sets it before showing
+D10222.8,Low,b9ee259b7f6c,Fixed value: current canal env. damage is low; build widens the 8-dlu control
+D10223.17,Medium,b9ee259b7f6c,Runtime value display (code overwrites with Low/Medium/High etc.); widest value used so the build widens the control enough. HYPOTHESIS: code always sets it before showing
+D10225.6,Low,b9ee259b7f6c,Fixed value (capacity); same as D10222.8
+D10226.6,Low,b9ee259b7f6c,Fixed value (capacity); same as D10222.8
+D10131.15,Canal 1,e8fcc8e806a9,
+D10131.16,Canal 2,7534b5509fa7,
+D10133.t,Build Dam,7ea2deeb1a17,
+D10133.2,Resume Work,01d3fbfd6cb2,
+D10520.2,Resume Work,01d3fbfd6cb2,same as D10133.2
+D10133.3,Stop Work,5414fe68b63e,
+D10520.3,Stop Work,5414fe68b63e,same as D10133.3
+D10133.4,5-year plan,4ff38657b3ab,
+D10133.5,7-year plan,ddefbf1a1435,
+D10133.6,10-year plan,aaa687fe0489,
+D10133.7,Yes,fe9ebebc803d,Radio under group 'Add Fish Ladder'/'Add Floating Mat' (lit. install)
+D10223.4,Yes,fe9ebebc803d,same as D10133.7
+D10504.21,Yes,fe9ebebc803d,same as D10133.7
+D10510.4,Yes,fe9ebebc803d,same as D10133.7
+D10133.8,No,22fa3297c90b,Lit. do not install
+D10223.5,No,22fa3297c90b,same as D10133.8
+D10504.22,No,22fa3297c90b,same as D10133.8
+D10510.5,No,22fa3297c90b,same as D10133.8
+D10133.9,Dam Info,ae3b0231bf9c,
+D10506.35,Dam Info,ae3b0231bf9c,same as D10133.9
+D10133.10,Add Fish Ladder,fb21c5bd4f7c,
+D10223.3,Add Fish Ladder,fb21c5bd4f7c,same as D10133.10
+D10504.20,Add Fish Ladder,fb21c5bd4f7c,same as D10133.10
+D10506.37,Add Fish Ladder,fb21c5bd4f7c,same as D10133.10
+D10511.0,Add Fish Ladder,fb21c5bd4f7c,same as D10133.10
+D10133.12,Budget,176f656223c5,
+D10505.8,Budget,176f656223c5,same as D10133.12
+D10518.5,Budget,176f656223c5,same as D10133.12
+D10520.6,Budget,176f656223c5,same as D10133.12
+D10133.13,"Every day,",44f6fa0b7905,"Sentence split over 3 statics: 'Every day, [amount] is paid from budget'"
+D10520.20,"Every day,",44f6fa0b7905,same as D10133.13
+D10133.15,"xxx,xxx,xxx yen",770b77b4e825,Runtime placeholder (overwritten by code)
+D10133.18,"xxx,xxx,xxx yen",770b77b4e825,same as D10133.15
+D10133.29,"xxx,xxx,xxx yen",770b77b4e825,same as D10133.15
+D10505.9,"xxx,xxx,xxx yen",770b77b4e825,same as D10133.15
+D10505.11,"xxx,xxx,xxx yen",770b77b4e825,same as D10133.15
+D10505.21,"xxx,xxx,xxx yen",770b77b4e825,same as D10133.15
+D10505.22,"xxx,xxx,xxx yen",770b77b4e825,same as D10133.15
+D10520.8,"xxx,xxx,xxx yen",770b77b4e825,same as D10133.15
+D10520.11,"xxx,xxx,xxx yen",770b77b4e825,same as D10133.15
+D10520.16,"xxx,xxx,xxx yen",770b77b4e825,same as D10133.15
+D10133.16,Start date,e2ce1f0c757d,
+D10505.12,Start date,e2ce1f0c757d,same as D10133.16
+D10520.9,Start date,e2ce1f0c757d,same as D10133.16
+D10133.17,Finish date,5cb171c0735f,Planned completion date; pairs with Start date
+D10505.13,Finish date,5cb171c0735f,same as D10133.17
+D10520.10,Finish date,5cb171c0735f,same as D10133.17
+D10133.21,is deducted from the budget.,f9f2c5737603,"Sentence: 'Every day/April, [amount] is deducted from the budget.' (lit. debited)"
+D10505.16,is deducted from the budget.,f9f2c5737603,same as D10133.21
+D10520.21,is deducted from the budget.,f9f2c5737603,same as D10133.21
+D10133.22,"999,999,999 yen",6c0abd2acfc4,Runtime placeholder (overwritten by code)
+D10520.22,"999,999,999 yen",6c0abd2acfc4,same as D10133.22
+D10133.23,Construction Plan,4251bc121b15,Lit. construction course (5/7/10 years)
+D10505.7,Construction Plan,4251bc121b15,same as D10133.23
+D10133.24,Artist's concept,83c9b7e7aa57,Lit. artist's impression of the finished dam; Caption over the picture
+D10520.17,Artist's concept,83c9b7e7aa57,same as D10133.24; Caption over the picture
+D10133.25,Status,3c474e845035,
+D10520.18,Status,3c474e845035,same as D10133.25
+D10133.26,Planning,bb26cd250593,Status before work starts; pairs with Building / Built (program.csv)
+D10520.19,Planning,bb26cd250593,same as D10133.26; Status before work starts; pairs with Building / Built (program.csv)
+D10133.27,Total spent so far is,00c3af9b34f6,"Sentence runs on into the amount and the '.' control: 'Total spent so far is 1,234 yen.'"
+D10520.14,Total spent so far is,00c3af9b34f6,"same as D10133.27; Sentence runs on into the amount and the '.' control: 'Total spent so far is 1,234 yen.'"
+D10133.28,.,b76f99438b35,Sentence-final 'desu'; only punctuation needed in English
+D10505.17,.,b76f99438b35,same as D10133.28
+D10520.15,.,b76f99438b35,same as D10133.28
+D10134.t,Build Levee,c0bedc766080,
+D10134.2,Levee Type,a5fb45b41bc1,
+D10134.3,Strength,0d542bef3497,
+D10223.2,Strength,0d542bef3497,same as D10134.3
+D10227.8,Strength,0d542bef3497,same as D10134.3
+D10504.4,Strength,0d542bef3497,same as D10134.3
+D10134.9,Revetment Type,0ee2aa4f61ca,
+D10227.5,Revetment Type,0ee2aa4f61ca,same as D10134.9
+D10134.10,Concrete,29e2717fe11c,Concrete revetment (group title says Revetment)
+D10134.11,Eco-friendly,310b848d71de,Environment-friendly revetment
+D10227.4,Eco-friendly,310b848d71de,same as D10134.11
+D10134.12,None,f0caafacb328,
+D10134.13,Medium,d47963399cdd,Runtime value display (code overwrites with Low/Medium/High etc.); widest value used so the build widens the control enough. HYPOTHESIS: code always sets it before showing
+D10223.16,Medium,d47963399cdd,Runtime value display (code overwrites with Low/Medium/High etc.); widest value used so the build widens the control enough. HYPOTHESIS: code always sets it before showing
+D10227.9,Low,d47963399cdd,Fixed value (strength); High/Low like X4C2500/X4C250C; build widens the control
+D10134.19,Super Levee,986224ac82f2,Caption over the type picture; Title Case like D10134.18 'Levee'
+D10139.3,Open List,d1681ccb0897,
+D10139.6,Category,cab611135208,"Lit. type of creature (birds, fish...)"
+D10139.7,Count,f2af88c4379f,Number living
+D10139.8,Date found,f5c03e793b40,
+D10139.12,Sort by,5b276e6d9504,
+D10139.14,Order,51aa2f522aa9,
+D10139.15,Family,c9fef322ed1b,
+D10140.t,Wildlife List,35012637d25f,
+D10140.1,Name                           Count   Prev. count   Found          Last seen,e4a40d19335b,Column header; words placed at the same byte columns as the JP
+D10141.t,Build Retarding Basin,f6037a44da71,
+D10143.t,Remove Facilities,ecf6b0e6f639,
+D10143.3,Canal,799807eee7bd,
+D10143.4,Water plant,3db4bc52c4a9,
+D10143.5,Sewage plant,2194df2d73a6,
+D10143.6,Retarding basin,cf7a625b1aee,
+D10143.7,Purification facility,20b05deab8f2,
+D10143.8,Tree plantation,3749f51c29d4,The facility as a thing (program.csv: Tree Plantation)
+D10143.9,Levee,1eead1db3edc,
+D10175.t,Game Speed,3f28a79c20ee,
+D10175.3,Slow,4b97e5b867e3,
+D10175.4,Fast,aeb26253096f,
+D10213.t,Load Game,f14b4d4003dd,
+D10213.0,OK,0f8e5b4de960,Lit. 'decide'; also OK in Save and Upgrade Levee
+D10219.2,OK,0f8e5b4de960,same as D10213.0
+D10227.0,OK,0f8e5b4de960,same as D10213.0
+D10213.5,001:  Sample City  Year 2 Spring    96/10/03  13:11:15,6e32c677e774,Runtime placeholder (overwritten by code); sample save-slot line
+D10213.6,Folder,d0b175738099,
+D10219.6,Folder,d0b175738099,same as D10213.6
+D10213.7,Saved Games,8314ed5fa4e9,
+D10219.7,Saved Games,8314ed5fa4e9,same as D10213.7
+D10214.t,Build Water Treatment Plant,daf2b5685b3e,
+D10214.8,Plant Type,fded3cb5279c,
+D10214.9,Coverage,419ecc3f45bc,Supply area
+D10224.5,Coverage,419ecc3f45bc,same as D10214.9
+D10224.7,Coverage,419ecc3f45bc,same as D10214.9
+D10214.11,Narrow,e1b0a6d60dce,Runtime value display (coverage: Narrow/Wide); build widens the control
+D10224.6,Small,e1b0a6d60dce,"Fixed value (coverage); same source text as X4C2588 (Small), as in Build Water Treatment Plant; build widens the control"
+D10214.12,Plant 1,1e0a79fa685e,
+D10214.13,Plant 2,7ed068a9b585,
+D10215.t,Build Purification Facility,9e8f66028f7f,
+D10215.0,Facility Type,2b55791f635f,
+D10215.1,Capacity,eb9789e983a9,Purification capacity
+D10225.5,Capacity,eb9789e983a9,same as D10215.1
+D10225.7,Capacity,eb9789e983a9,same as D10215.1
+D10215.12,Facility 1,f4bd2d49d565,
+D10215.13,Facility 2,f04eca6481fb,
+D10216.0,Sewage Plant Type,759822118f01,
+D10216.1,Capacity,56e0aa8148f2,Sewage treatment capacity
+D10226.5,Capacity,56e0aa8148f2,same as D10216.1
+D10226.7,Capacity,56e0aa8148f2,same as D10216.1
+D10216.3,Orientation,c7e457e70d76,Lit. building layout
+D10216.4,V,1b6a4b9010a6,Vertical; radio only 20 dlu wide
+D10216.5,H,a7d20fd2ebd6,Horizontal; radio only 20 dlu wide
+D10216.15,Sewage Plant 1,d5c5d8cd8301,"Picture caption; Title Case like 'Plant 1', 'Weir 1'"
+D10216.16,Sewage Plant 2,fd17519e1687,"Picture caption; Title Case like 'Plant 1', 'Weir 1'"
+D10217.t,Plant Trees,c565c6bf4ebd,
+D10218.t,Create Nature Reserve,9c3b87ac167d,
+D10219.t,Save Game,80b297742432,
+D10221.t,Build Floating Island,50b901c58b33,
+D10222.t,Upgrade Canal,e9bbfbff2917,
+D10521.3,Canal,e9bbfbff2917,Radio inside the 'Upgrade' group; short form like the Demolish dialog (differs from D10222.t)
+D10222.2,Structure Info,de81a083b00b,
+D10224.2,Structure Info,de81a083b00b,same as D10222.2
+D10225.2,Structure Info,de81a083b00b,same as D10222.2
+D10226.2,Structure Info,de81a083b00b,same as D10222.2
+D10227.1,Structure Info,de81a083b00b,same as D10222.2
+D10504.1,Structure Info,de81a083b00b,same as D10222.2
+D10510.2,Structure Info,de81a083b00b,same as D10222.2
+D10511.2,Structure Info,de81a083b00b,same as D10222.2
+D10513.34,Structure Info,de81a083b00b,same as D10222.2
+D10222.3,Current canal,c973e6fb7867,
+D10222.4,Upgraded canal,13e6f7817a11,
+D10222.7,50%,0387b42e1f2f,
+D10222.11,100%,53835740f7f2,
+D10222.12,High,b096b3f5acd6,Fixed value: upgraded canal env. damage is high; build widens the 8-dlu control
+D10225.8,High,b096b3f5acd6,Fixed value (capacity); same as D10222.12
+D10226.8,High,b096b3f5acd6,Fixed value (capacity); same as D10222.12
+D10227.7,High,b096b3f5acd6,Fixed value (env. damage); same as D10222.12
+D10504.9,High,b096b3f5acd6,Fixed value (env. damage); same as D10222.12
+D10222.16,Upgrade cost,221a82cf86c6,Upgrade cost; 33 dlu; Parallels 'Build cost'
+D10224.12,Upgrade cost,221a82cf86c6,same as D10222.16; Parallels 'Build cost'
+D10225.12,Upgrade cost,221a82cf86c6,same as D10222.16; Parallels 'Build cost'
+D10226.12,Upgrade cost,221a82cf86c6,same as D10222.16; Parallels 'Build cost'
+D10227.13,Upgrade cost,221a82cf86c6,same as D10222.16; Parallels 'Build cost'
+D10504.17,Upgrade cost,221a82cf86c6,same as D10222.16; Parallels 'Build cost'
+D10510.8,Upgrade cost,221a82cf86c6,same as D10222.16; Parallels 'Build cost'
+D10511.7,Upgrade cost,221a82cf86c6,same as D10222.16; Parallels 'Build cost'
+D10223.t,Build Intake Weir,b547d7947522,
+D10223.1,Weir Type,a525d183d01b,
+D10223.6,Intake,3373e0d5a75d,Amount of water taken in
+D10504.6,Intake,3373e0d5a75d,same as D10223.6
+D10223.15,Medium,fa495b65bd80,Runtime value display (code overwrites with Low/Medium/High etc.); widest value used so the build widens the control enough. HYPOTHESIS: code always sets it before showing
+D10223.18,Weir 1,3c020f7c5815,
+D10223.19,Weir 2,ef2defd6da08,
+D10504.2,Weir 2,ef2defd6da08,same as D10223.19
+D10224.t,Upgrade Water Treatment Plant,d1bf8df3352f,
+D10521.4,Water plant,d1bf8df3352f,Radio inside the 'Upgrade' group; short form (differs from D10224.t)
+D10224.3,Current plant,cc4f120f98b6,
+D10224.4,Upgraded plant,7e693e402349,
+D10224.8,Large,99e01cb784c0,Fixed value (coverage); same source text as X4C2584 (Large); build widens the control
+D10225.t,Upgrade Purification Facility,1bd60364ff2a,
+D10521.6,Purification facility,1bd60364ff2a,Radio inside the 'Upgrade' group; short form (differs from D10225.t)
+D10225.3,Current facility,066d8be02961,
+D10225.4,Upgraded facility,808fc3c36208,
+D10226.t,Upgrade Sewage Treatment Plant,efabc9fcdbc9,
+D10521.5,Sewage plant,efabc9fcdbc9,Radio inside the 'Upgrade' group; short form (differs from D10226.t)
+D10226.3,Current sewage plant,c80a734b8c55,
+D10226.4,Upgraded sewage plant,02f6079d5e94,
+D10227.t,Upgrade Levee,5029c7e7ab4f,
+D10521.7,Levee,5029c7e7ab4f,Radio inside the 'Upgrade' group; short form (differs from D10227.t)
+D10227.2,Current levee,c1487b331c49,
+D10227.3,Concrete,bcafe2e3e45c,
+D10227.17,Env. damage change,480371a4bc49,Lit. environmental damage modification; value next to it is 'Increase'
+D10227.18,Increase,35f151757821,Value for D10227.17; build widens the control
+D10500.t,About River-ty Town,4214676b4d7d,
+D10501.t,Confirm,74b4488e1ff0,Title Case title; the question itself is the dialog's content
+D10501.0,Yes,c92b4cda8bdf,
+D10502.2,Yes,c92b4cda8bdf,same as D10501.0
+D10515.0,Yes,c92b4cda8bdf,same as D10501.0
+D10516.0,Yes,c92b4cda8bdf,same as D10501.0
+D10517.0,Yes,c92b4cda8bdf,same as D10501.0
+D10524.0,Yes,c92b4cda8bdf,same as D10501.0
+D10501.1,No,f901585367d6,
+D10502.1,No,f901585367d6,same as D10501.1
+D10515.1,No,f901585367d6,same as D10501.1
+D10516.1,No,f901585367d6,same as D10501.1
+D10517.1,No,f901585367d6,same as D10501.1
+D10524.1,No,f901585367d6,same as D10501.1
+D10502.t,Confirm Save,7ca8bdf081f1,
+D10502.3,Save the current game?,4df19ed1b625,
+D10504.t,Upgrade Intake Weir,42b2d631b6cb,
+D10504.10,Upgrade Intake Weir,42b2d631b6cb,same as D10504.t
+D10504.5,High,bac299bce17a,Fixed value (strength); High/Low like X4C2500/X4C250C; build widens the control
+D10504.7,High,451b1366afa6,"Fixed value (intake amount, lit. 'much'); build widens the control"
+D10504.11,Upgrade,5f26ba49345d,
+D10504.12,No upgrade,17ad027799ca,
+D10505.t,Change Construction Plan,805d0b211b8a,
+D10505.0,Stop Dam Work,46db4b8a792a,
+D10505.1,Resume Dam Work,12129d68c24c,
+D10505.2,Current Dam Info,2f82cc515c39,
+D10505.3,Building,2c2b7f3d073e,Under construction (status); Default dam status; same status words as program.csv (Building / Built / Not built)
+D10505.4,5-year plan,7f21bb1331ab,
+D10505.5,7-year plan,ff1ae76d8f3b,
+D10505.6,10-year plan,4a8106e00ade,
+D10505.14,"Every April,",b305c3bd93a6,"Sentence: 'Every April, [amount] is paid from budget'"
+D10505.15,Total spent on the dam is,d37f79f87166,Sentence runs on into the amount and the '.' control
+D10506.t,Water Volume Control,01edad91684e,
+D10506.1,Save Levels,65d3e007e03a,Lit. register water levels
+D10506.2,Default Levels,a70133ead8e7,
+D10506.18,(%),6828c13cde7f,
+D10506.19,Water Level Control,14587d661e80,
+D10506.20,1,b9f5f623206d,
+D10506.21,2,ff37499c9f18,
+D10506.22,3,ab8e882150a9,
+D10506.23,4,ba79c2253845,
+D10506.24,5,e2d4a395cfd4,
+D10506.25,6,9747eb479804,
+D10506.26,7,10c259449949,
+D10506.27,8,15ab43c27b58,
+D10506.28,9,fb09c015ac21,
+D10506.31,12 (mo.),a0861fa43d2b,Month axis label
+D10506.33,Now,a3eaf7162647,Group box 29 dlu wide: 'current'
+D10506.36,"Controlling the dam's water level helps protect against floods, droughts, and other natural disasters.",702e6d697581,
+D10506.38,Fish Ladder,cdd38a0c54f2,
+D10506.40,Status,74785537a079,Build widens the control
+D10506.41,Not built,28ab361b367c,Not installed; Fish ladder status; same word as program.csv X4C2950
+D10507.t,Wildlife Survey,7a65057253f2,
+D10507.0,Clear Selected Area,8db96c90ad63,Lit. reset the designated area
+D10507.1,Clear Previous Areas,327d08468fc1,
+D10507.2,Start Survey,386784e68e31,
+D10508.0,Start Survey,386784e68e31,same as D10507.2
+D10518.0,Start Survey,386784e68e31,same as D10507.2
+D10507.4,Also survey previous areas,b72c571fde28,
+D10507.5,Survey cost,73acd4acbe86,
+D10518.6,Survey cost,73acd4acbe86,same as D10507.5
+D10507.6,Duration,443ee6fa66b4,Survey days
+D10507.7,"---,---,---,---",8299f7ea28b1,Runtime placeholder (overwritten by code)
+D10507.10,days,15917f3b3261,"Unit 'days'; static 8 dlu wide, needs ~16 dlu"
+D10508.14,days,15917f3b3261,same as D10507.10
+D10507.11,Survey Info,aec90299d144,
+D10518.2,Survey Info,aec90299d144,same as D10507.11
+D10508.t,Questionnaire Survey,a4c192e7c05b,
+D10508.4,ppl,4912771a4216,"Unit 'people'; static 8 dlu wide, needs widening"
+D10513.6,ppl,4912771a4216,same as D10508.4
+D10508.6,Survey cost,8cf501191d8f,Questionnaire cost; Same label as the other survey dialogs
+D10508.7,Questionnaire Info,82d1d1479e1e,
+D10508.12,Duration,56d30bdc8a1c,Survey period; Survey duration in days; same label as D10507.6
+D10518.4,Duration,56d30bdc8a1c,same as D10508.12; Survey duration in days; same label as D10507.6
+D10508.15,City Info,78ac806f8f57,
+D10513.29,City Info,78ac806f8f57,same as D10508.15
+D10509.t,Questionnaire Results,46d9ccc25e44,
+D10509.1,Results,bf835b208c8a,
+D10509.2,#1,08767cd25ebd,
+D10509.3,#2,7be0c20f808e,
+D10509.4,#3,659941346524,
+D10509.5,#4,5062b54a1296,
+D10509.6,#5,410ac619f643,
+D10509.7,#6,8234c1a47b18,
+D10509.8,#7,03dfe0be7262,
+D10509.9,#8,7c724e6db222,
+D10509.10,#9,69b7ee76a425,
+D10509.11,#10,bd2fe1ef2895,
+D10510.t,Upgrade Floating Island,91c9c6903f7c,
+D10521.9,Floating island,91c9c6903f7c,Radio inside the 'Upgrade' group; short form (differs from D10510.t)
+D10510.3,Current island,94959598fa41,
+D10510.6,Add Floating Mat,af105e96cde0,
+D10511.t,Upgrade Dam,955782e7b36c,
+D10521.8,Dam,955782e7b36c,Radio inside the 'Upgrade' group; short form (differs from D10511.t)
+D10511.3,Current dam,1326460904e5,
+D10511.6,"xxx,xxx,xxx",8afffe9ca2de,Runtime placeholder (overwritten by code)
+D10511.9,"xxx,xxx,xxx",8afffe9ca2de,same as D10511.6
+D10511.12,A fish ladder helps prevent,d41d81c51239,Sentence split over two statics
+D10511.13,a decline in migratory fish.,51504aa7a09d,
+D10512.0,Start,a95bf2fed6e3,
+D10512.2,Choose Map,a81ca6922acf,
+D10512.3,Development,bc4ce79b4f2e,Map 1 title
+D10512.4,Unspoiled Town,97f520e099cb,Map 2 title (lit. 'a town where nature remains'); 15-byte limit
+X4C2990,Unspoiled Town,97f520e099cb,same as D10512.4
+D10512.5,Disaster Ready,fe59293abcba,Map 3 title; glossary 'Disaster Prevention' exceeds 15 bytes
+X4C29A0,Disaster Ready,fe59293abcba,same as D10512.5
+D10512.6,Clear Stream,c899221afb3e,Map 4 title; glossary 'Restore the Clear Stream' exceeds 15 bytes
+X4C29B0,Clear Stream,c899221afb3e,same as D10512.6
+D10513.t,City Info (temp),ecd6a299c01e,
+D10513.1,Name,e16b9d437fb6,City name; 22 dlu
+D10513.2,Type,3fc53d516938,
+D10513.5,xxxxxxxx,7062224e001f,Runtime placeholder (overwritten by code)
+D10513.7,Small city,19ecf05ef4d4,
+D10513.8,Tokyo-3,62fd0f2e1ff8,Sample city name placeholder (lit. 'the 3rd New Tokyo')
+D10513.14,Weir,864d089be00c,
+D10513.15,Dam,7271fdbbc397,
+D10513.16,Bypass,3423620ba914,
+D10513.26,Funds,aee66d2cd31c,
+D10513.35,Population Trend,b9eaf88e3faa,
+D10513.36,Histogram,57cdca78cc2c,
+D10514.0,Build XXX,16eae5179905,Runtime placeholder (overwritten by code)
+D10514.1,Annual budget,a2ef9bb4af36,Same label as the build/upgrade dialogs; house style: field labels take no colon
+D10515.3,Annual budget,a2ef9bb4af36,same as D10514.1; Same label as the build/upgrade dialogs; house style: field labels take no colon
+D10516.3,Annual budget,a2ef9bb4af36,same as D10514.1; Same label as the build/upgrade dialogs; house style: field labels take no colon
+D10517.3,Annual budget,a2ef9bb4af36,same as D10514.1; Same label as the build/upgrade dialogs; house style: field labels take no colon
+D10514.4,xxxxx used for generic messages xxxxx,4448eff2e697,Runtime placeholder (overwritten by code)
+D10515.t,Confirm Construction,b791d8df43ee,
+D10515.2,Build this?,9d7fa2db967d,
+D10515.4,Build cost,f334800ae70a,Construction cost; 41 dlu; Matches 'Build cost' in the build dialogs
+D10516.t,Confirm Upgrade,69bce2bae616,
+D10516.2,Upgrade this?,a3cb69828512,
+D10516.4,Upgrade cost,2562149b4899,Upgrade cost; Matches the upgrade dialogs
+D10517.t,Confirm Removal,02f6cd786ccc,
+D10517.2,Remove this?,3c31813f3ca5,
+D10517.4,Removal cost,810cf1df7493,Lit. removal cost; matches the Budget window column
+D10518.t,Residents' Views Survey,5692f0066044,
+D10518.3,Population,46160b7edf5d,Total population; build widens the control
+D10518.7,--------- ppl,ff5c144fa9c0,Runtime placeholder (overwritten by code)
+D10518.9,---- days,a2693bd69074,Runtime placeholder (overwritten by code)
+D10518.11,Past Results,bce3ba8d08e0,
+D10518.12,Date,d2aee2e6d770,
+D10518.16,Date,d2aee2e6d770,same as D10518.12
+D10518.20,Date,d2aee2e6d770,same as D10518.12
+D10518.24,Date,d2aee2e6d770,same as D10518.12
+D10518.28,Date,d2aee2e6d770,same as D10518.12
+D10519.4,Date,d2aee2e6d770,same as D10518.12
+D10518.13,Total,b7e9886552b1,Total number of responses
+D10518.17,Total,b7e9886552b1,same as D10518.13
+D10518.21,Total,b7e9886552b1,same as D10518.13
+D10518.25,Total,b7e9886552b1,same as D10518.13
+D10518.29,Total,b7e9886552b1,same as D10518.13
+D10519.5,Total,b7e9886552b1,same as D10518.13
+D10518.14,---------,7969b8a7aaa3,Runtime placeholder (overwritten by code)
+D10518.18,---------,7969b8a7aaa3,same as D10518.14
+D10518.22,---------,7969b8a7aaa3,same as D10518.14
+D10518.26,---------,7969b8a7aaa3,same as D10518.14
+D10518.30,---------,7969b8a7aaa3,same as D10518.14
+D10519.6,---------,7969b8a7aaa3,same as D10518.14
+D10519.t,Residents' Views Survey Results,079ba153bdbb,Parallels D10518.t; avoids the spaced hyphen
+D10519.2,Opinion,a18d39bb05c6,
+D10519.3,Count,18101da5e219,
+D10520.t,Build Floodway,0c86dc41a038,
+D10520.4,Floodway Info,22caa94198ff,
+D10521.t,Upgrade Structure (temp window),126fbddb6e19,
+D10522.t,Registered Object List (debug),5c9bb01a49cb,
+D10523.t,Wildlife Found,26e1acb7ab15,
+D10523.2,Name                           Found     Status,f8e5d86aacad,Column header aligned to JP byte columns
+D10524.t,Confirm End Point,530b43f17de9,Confirms the end point of the levee being drawn
+D10524.2,End the levee here?,69900a6878f6,
+D10525.t,Fill In Questionnaire,2ba285275b6f,
+D10525.7,M,51625d909cf3,Male; radio 23 dlu
+D10525.8,F,26bc84961cad,Female; radio 23 dlu
+D10525.9,Office worker,882ee4ace23f,Company employee (clerical)
+D10525.10,Engineer,9ae018f73966,Company employee (technical)
+D10525.11,Self-employed,93e97d422140,Self-employed; 35 dlu radio
+D10525.12,Student,b76783d38c00,
+D10525.13,Gov't clerk,fe331be14e69,Public servant (clerical)
+D10525.14,Gov't engineer,47e863c18748,Public servant (technical)
+D10525.15,Other,7c2281ce7193,
+D10525.18,Done,1cae18a9a401,
+D10525.20,"Fill in the items below and click ""Done"".",d27c09b7e806,
+D10525.21,"To check how your game is going, click ""Game Status"".",95015905700d,
+D10525.22,Postal code,b48009534697,Build widens the control
+D10525.24,Serial number,f218fc117a18,
+D10525.26,Address,fb69b1ae94ab,
+D10525.27,Name,2fddf0dcafab,
+D10525.28,Age,1910bd12dfde,
+D10525.29,Sex,736c0a248028,
+D10525.30,Occupation,af620971a1ba,
+D10525.31,Comments (feel free to write about the town and the river),971f74de44b9,
+D30721.t,New,7c26abe56cce,
+D30721.0,&New ,449580e76ed1,
+D30722.0,Printing,9341592fd632,
+D30722.2,on the,eba95ba0c666,MFC print-progress dialog connector
+D30723.0,&Print...,2fd15f0314c4,
+D30723.1,&Next Page,da3c46f44f7e,
+D30723.2,Pre&v Page,3042ff34a1c6,
+D30723.4,Zoom &In,8f5763b2395d,
+D30723.5,Zoom &Out,ab1efc5c0065,
+D30723.6,&Close,586ee4436bf1,
+S1078,Shows the current weather\nWeather,3200d53a5689,
+S1079,Shows the remaining budget\nBudget,32d02ae21612,
+S1080,Shows the current date\nDate,c1bbfa952049,
+S32100,Fill in the player questionnaire\nQuestionnaire,477200573a76,"JP says 'conduct a questionnaire survey' (copy of S32115); this ID is the Fill In Questionnaire command, so worded for that"
+S32101,Build a canal\nBuild canal,4783bd3a2439,
+S32102,Build a water treatment plant\nBuild water treatment plant,633aba86d45e,
+S32103,Build a purification facility\nBuild purification facility,602fa3fa2996,
+S32104,Build a sewage treatment plant\nBuild sewage treatment plant,52eb96a4bd52,
+S32105,Build a levee\nBuild levee,ba28c5b07674,
+S32106,Designate a retarding basin\nDesignate retarding basin,ea98ca1e92e7,
+S32107,Designate a nature reserve\nDesignate nature reserve,7f1328b56e13,
+S32108,Plant trees\nPlant trees,a57e1517fa10,
+S32109,Build a floating island\nBuild floating island,685c77b8c18b,
+S32110,Upgrade a facility\nUpgrade facility,a069cd90bfea,
+S32111,Remove a facility\nRemove facility,a3c219a523c8,
+S32112,Build and control a dam\nBuild and control dam,09a95c945789,
+S32113,Build a floodway\nBuild floodway,9b9ab9fe7d2c,
+S32114,Survey the wildlife living in a chosen area\nWildlife survey,2b53bec6b737,
+S32115,Survey local residents with a questionnaire\nResidents' Views Survey,c476a354064e,Tooltip names the dialog it opens (D10518.t)
+S32116,Upgrade a canal\nUpgrade canal,ff18a04a18fc,
+S32117,Upgrade an intake weir\nUpgrade intake weir,425bec1aabc6,
+S32118,Upgrade a water treatment plant\nUpgrade water treatment plant,074d0f046888,
+S32119,Upgrade a purification facility\nUpgrade purification facility,f61b46368504,JP has a typo for 'purification facility'
+S32120,Upgrade a sewage treatment plant\nUpgrade sewage treatment plant,1857527e2699,
+S32121,Upgrade a floating island\nUpgrade floating island,a3f63cad3fe8,
+S32122,Upgrade a levee\nUpgrade levee,98c1822f042d,
+S32123,Upgrade a dam\nUpgrade dam,d2150c2dfeb0,
+S32124,Build an intake weir\nBuild intake weir,fcdf3caa7419,
+S32201,Open the map window\nMap window,77f6b9e56d26,
+S32206,Open the Overview Map\nOverview Map,40b143aaf8c6,
+S32207,Open the Watch Window\nWatch Window,9aa26540237c,
+S32212,Open the info window\nInfo window,6dd13047b20d,
+S32213,Open the budget window\nBudget window,c26e68f11914,
+S32214,Open the Wildlife Guide\nWildlife Guide,8b67fd7328be,
+S32301,Set how fast the game runs\nGame speed,205ebfc61ac5,
+S32302,Turn the music off\nMusic off,4d585eeb4c5b,
+S32303,Play the selected track\nSelect track,1616a83a3dc0,
+S32304,Play the selected track\nSelect track,1616a83a3dc0,same as S32303
+S32305,Play the selected track\nSelect track,1616a83a3dc0,same as S32303
+S32306,Play the selected track\nSelect track,1616a83a3dc0,same as S32303
+S32307,Turn sound effects on\nSound effects on,d05dfc2d0a9a,
+S32308,Turn sound effects off\nSound effects off,e328626cb59c,
+S32309,Hide the background\nHide background,0429c86ec768,
+S32310,Show the background\nShow background,7bdb5d3e4548,
+S32311,Show the background\nShow background,7bdb5d3e4548,same as S32310
+S32312,Show the background\nShow background,7bdb5d3e4548,same as S32310
+S32313,Show the background\nShow background,7bdb5d3e4548,same as S32310
+S32401,Link the Overview Map to the Map Window\nLink to Overview Map,0a992463ce34,
+S32402,Place or remove pin 1\nPlace or remove pin 1,78f55de74fe1,
+S32403,Place or remove pin 2\nPlace or remove pin 2,61cef4ac827a,
+S32404,Place or remove pin 3\nPlace or remove pin 3,200199b8d25c,
+S32405,Place or remove pin 4\nPlace or remove pin 4,d0af6afe421a,
+S32406,Center the view on pin 1\nCenter on pin 1,d7b1e79d08a8,
+S32407,Center the view on pin 2\nCenter on pin 2,a6d07aa2e4c0,
+S32408,Center the view on pin 3\nCenter on pin 3,bf4bdbf6fbfd,
+S32409,Center the view on pin 4\nCenter on pin 4,4f56627efb55,
+S32410,Zoom in on the map\nZoom in,846ea65f2d7f,
+S32411,Zoom out on the map\nZoom out,7644703bcc9d,
+S32423,Place pin 1 here\nPlace pin 1,1e2bb0af46e4,
+S32424,Place pin 2 here\nPlace pin 2,1fc1b5da306c,
+S32425,Place pin 3 here\nPlace pin 3,8e71f4af707d,
+S32426,Place pin 4 here\nPlace pin 4,cee3b251c124,
+S32501,Show areas under development\nShow development,91baf3d16a1c,
+S32502,Show the water supply area\nShow water supply,79d54a6f6905,
+S32503,Show polluted areas\nShow pollution,08ed3430f290,
+S32504,Show flooded areas\nShow flooding,1f5dcb203eef,
+S32605,Watch the location of pin 1\nWatch pin 1,f37e40a6fd03,
+S32606,Watch the location of pin 2\nWatch pin 2,d705011477ea,
+S32607,Watch the location of pin 3\nWatch pin 3,ac85f1fe0173,
+S32608,Watch the location of pin 4\nWatch pin 4,3785a4c6d627,
+S50000,Could not allocate enough memory.,924d548f946c,
+S50001,Failed to read the file.,93e29a441608,
+S50002,Failed to write the file.,3ba0d31e7ede,
+S57345,"For Help, press F1",30be5e5e3d86,
+S57346,Select an object on which to get Help,4af81c6a8019,
+S57600,Start a new game\nNew game,7921a4c21639,
+S57601,Load a saved game from a file\nOpen,28f351e213f0,
+S57602,Close the active document\nClose,526a226b1e15,
+S57603,Save the current game to a file\nSave,818d8ac5a726,
+S57604,Save the current game under a new name\nSave as,aaf84cfd7613,
+S57605,Change the printing options\nPage setup,70ba6a3e99a1,
+S57606,Change the printer and printing options\nPrint setup,b7ff1c1b824e,
+S57607,Print the active document\nPrint,431228e98e56,
+S57609,Display full pages\nPrint preview,39f7f2c47b84,
+S57616,Open this document,3d78807b01a6,
+S57617,Open this document,3d78807b01a6,same as S57616
+S57618,Open this document,3d78807b01a6,same as S57616
+S57619,Open this document,3d78807b01a6,same as S57616
+S57620,Open this document,3d78807b01a6,same as S57616
+S57621,Open this document,3d78807b01a6,same as S57616
+S57622,Open this document,3d78807b01a6,same as S57616
+S57623,Open this document,3d78807b01a6,same as S57616
+S57624,Open this document,3d78807b01a6,same as S57616
+S57625,Open this document,3d78807b01a6,same as S57616
+S57626,Open this document,3d78807b01a6,same as S57616
+S57627,Open this document,3d78807b01a6,same as S57616
+S57628,Open this document,3d78807b01a6,same as S57616
+S57629,Open this document,3d78807b01a6,same as S57616
+S57630,Open this document,3d78807b01a6,same as S57616
+S57631,Open this document,3d78807b01a6,same as S57616
+S57632,Erase the selection\nErase,9df49109227d,
+S57633,Erase everything\nErase all,1301b1e9740c,
+S57634,Copy the selection and put it on the Clipboard\nCopy,43bedb0e6aa1,
+S57635,Cut the selection and put it on the Clipboard\nCut,557a18b5162d,
+S57636,Find the specified text\nFind,b9068edee04c,
+S57637,Insert Clipboard contents\nPaste,301b6482c590,
+S57640,Repeat the last action\nRepeat,2f5101d9055c,
+S57641,Replace specific text with different text\nReplace,197ef59823f4,
+S57642,Select the entire document\nSelect all,268dd4a234ca,
+S57643,Undo the last action\nUndo,2d5224b9e548,
+S57644,Redo the previously undone action\nRedo,fb919b2427b9,
+S57648,Open another window for the active document\nNew window,1c48239a7314,
+S57649,Arrange icons at the bottom of the window\nArrange icons,1c0d3b6d41d2,
+S57650,Arrange windows so they overlap\nCascade windows,81adcb00c2f1,
+S57651,Arrange windows one above the other\nTile horizontally,1b8da23864c9,JP: windows top/bottom
+S57652,Arrange windows side by side\nTile vertically,3f7d1a10bc1b,JP: windows left/right
+S57653,Split the active window into panes\nSplit,6131ad3f37ef,
+S57664,"Display program information, version number, and copyright\nAbout",21ec08d6cddf,
+S57665,Quit the game\nExit,92f73fad0057,
+S57666,List Help topics\nHelp index,058062e15cb3,
+S57667,Search Help topics\nHelp topics,465a02fbc389,
+S57668,Display instructions about how to use help\nHelp,3a476e7c7972,
+S57669,"Display help for clicked buttons, menus, and windows\nHelp",b1dfbeb7a0ca,
+S57670,Display help for the current task or command\nHelp,308addc04b44,
+S57680,Switch to the next window pane\nNext pane,1193d3bccbf4,
+S57681,Switch back to the previous window pane\nPrevious pane,31d12857d55b,
+S59140,OVR,1614201ed39e,
+S59141,REC,fe7cf6418c2e,
+S59142,KANA,c025b2f3bda3,
+S59392,Show or hide the toolbar\nToggle toolbar,3c83f0dbe554,
+S59393,Show or hide the status bar\nToggle status bar,a45e910eaccd,
+S59401,Show or hide the info bar\nToggle info bar,1f07f3362c7e,
+S61184,Change the window size,07003c59bd3a,
+S61185,Change the window position,201942db88d2,
+S61186,Reduce the window to an icon,12184ebaf95b,
+S61187,Enlarge the window to full size,5957432d098c,
+S61188,Switch to the next window,abb980850e73,
+S61189,Switch to the previous window,38f38afcdcda,
+S61190,Close the active window and prompt to save changed files,6df307b9ee3d,
+S61202,Restore the window to normal size,b4ecfb40e615,
+S61203,Activate Task List,eaebf2715797,
+S61215,Activate this window,19fe32d45e22,
+S61440,Open,119daf93eeb9,
+S61441,Save As,3a7f031624c3,
+S61442,All Files (*.*),1a215ad12c2c,
+S61445,Close print preview mode\nCancel preview,3b98bee64a85,
+S61446,Untitled,056de9523a52,
+S61472,No error message is available.,677b822c8271,
+S61473,An unsupported operation was attempted.,a0f00561b763,
+S61474,A required resource was unavailable.,0a6078f1f6b7,
+S61475,Out of memory.,327ddb8154f8,
+S61504,Printing to %1,2e6a84404f8e,
+S61505,&One Page,db5ee792d91d,
+S61506,&Two Page,59e63174e671,
+S61507,Page %u,35d1176752e3,
+S61508,Page %u\nPages %u-%u\n,166aad2b834d,
+S61511,Printer Files (*.prn)|*.prn|All Files (*.*)|*.*||,a4ea884a472a,
+S61512,Print to File,1912cb005922,
+S61513,to %1,870c7b4adfaa,
+S61696,Invalid filename.,ea8a85221487,
+S61697,Failed to open document.,e17c3e6e1488,
+S61698,Failed to save document.,dcfe3eccfede,
+S61699,Save changes to %1?,db5aecb2b528,
+S61700,Failed to create empty document.,bee004db85b7,
+S61701,The file is too large to open.,43b3bdadca39,
+S61702,Could not start print job.,b5cdf0ca4e51,
+S61703,Failed to launch help.,62551529cf6e,
+S61704,Internal application error.,96ba91d9ba46,
+S61705,Command failed.,44e604f694bf,
+S61706,Insufficient memory to perform operation.,6444e9f8c745,
+S61712,Please enter an integer.,3fde18282d50,
+S61713,Please enter a number.,8d371cb431fc,
+S61714,Please enter an integer between %1 and %2.,295be7134313,
+S61715,Please enter a number between %1 and %2.,50540fb666e8,
+S61716,Please enter no more than %1 characters.,8945ba8c212c,
+S61717,Please select a button.,deb9bae24ec3,
+S61718,Please enter an integer between 0 and 255.,2687d967a3db,
+S61719,Please enter a positive integer.,ebabd9565148,
+S61720,Please enter a date and/or time.,cbc4bf7d4b00,
+S61721,Please enter a currency.,c769ad2b4510,
+S61728,Unexpected file format.,9125399a7d69,
+S61729,%1\nCannot find this file.\nPlease verify that the correct path and file name are given.,d58de883f13e,
+S61730,Destination disk drive is full.,af8ed91a74bb,
+S61731,Unable to read from %1 because it is open in another application.,ad211295c239,
+S61732,Unable to write to %1 because it is open in another application.,a196cff69b91,
+S61733,An unexpected error occurred while reading %1.,6b4bba6e85ff,
+S61734,An unexpected error occurred while writing %1.,bc3f6686c5f2,
+S61836,Attempted to read a write-only property.,3099da7538b8,
+S61837,Attempted to write a read-only property.,9dd5f56827a6,
+S61840,Unable to load mail system support.,d71da67d48a8,
+S61841,Mail system DLL is invalid.,dc6c33464fa2,
+S61842,Send Mail failed to send message.,7b264088d930,
+S61856,No error occurred.,cb8a8552de71,
+S61872,No error occurred.,cb8a8552de71,same as S61856
+S61857,An unexpected error occurred while accessing %1.,12fdeb48b8c4,
+S61873,An unexpected error occurred while accessing %1.,12fdeb48b8c4,same as S61857
+S61858,%1 was not found.,b49dc0f2cef7,
+S61859,%1 contains an invalid path.,f31973451548,
+S61860,%1 could not be opened because there are too many open files.,a5ec0bd7aa04,
+S61861,Access to %1 was denied.,322fdce7bed5,
+S61862,An invalid file handle was associated with %1.,bf52a5a1aaac,
+S61863,%1 could not be removed because it is the current directory.,9ca1455bb558,
+S61864,%1 could not be created because the directory is full.,a196f21c9ebc,
+S61865,Seek failed on %1,dad06b4c9fb8,
+S61866,A hardware I/O error was reported while accessing %1.,a0ab73d212b0,
+S61867,A sharing violation occurred while accessing %1.,3ddd86edf503,
+S61868,A locking violation occurred while accessing %1.,16ab4084f633,
+S61869,Disk full while accessing %1.,5cbe7ebc081d,
+S61870,Reached the end of file %1.,de977f0f98b3,
+S61875,Reached the end of file %1.,de977f0f98b3,same as S61870
+S61874,Tried to write to %1 while reading it.,9f1cca0ee4f3,
+S61876,Tried to read from %1 while writing it.,843d11410ac0,
+S61877,%1 has a bad format.,b8717d1d9778,
+S61878,%1 contained an unexpected object.,09a93ef01ede,
+S61879,%1 contains an incorrect schema.,0691ae70245d,
+S61888,pixels,84318695a2b2,
+X4C2FA0,The site includes unsuitable ground.,3c0d261c30cf,
+X4C2FCC,Can't remove: there are facilities on the super levee.,acd024d3a263,
+X4C3008,The intake weir can't supply enough water to connect this canal.,ed2c79c0b76f,JP: not enough weir points; weirs differ in water supply capacity (help H028.p10). HYPOTHESIS: points = the weir's remaining supply capacity
+X4C3040,Retarding basins must border the river.,dd36304630fc,
+X4C306C,No more levees can be built.,087409656828,JP is garbled ('draw-make'); meaning clear
+X4C3090,Residents refused to sell the land.,35ab14815722,
+X4C30C4,Sewage treatment plants must be next to a canal carrying river water.,5ade36c9354d,
+X4C310C,Water treatment plants must be by a canal carrying river water.,b9410b76bda6,
+X4C3150,Purification facilities must be next to the river or a flowing canal.,970d5fc42135,Lit. must be next to the river or a canal with flowing water
+X4C3198,Can't upgrade this canal.,36ec35c55804,
+X4C31B4,This structure can't be upgraded further.,ed2013bcaec6,
+X4C31E4,Can't join a canal from another weir.,9c1e58889578,
+X4C320C,Can't branch off a canal not linked to a weir.,7d3d4c0a2a28,Lit. can't draw (a canal) from a canal not connected to an intake weir
+X4C323C,An intake weir can't be built here.,c55c0f5f2682,
+X4C3268,Canals can't run upstream.,fdc38f2317e1,
+X4C3294,Canals can't run from low to high ground.,351e784ce90a,
+X4C32C0,Canals can't cross each other.,dd7683c2ff99,
+X4C32E4,Can't join a different type of canal.,3de5a2306056,
+X4C330C,No more canals can be built.,672196a1c8aa,
+X4C3334,A canal must end at the river or at a canal from the same intake weir.,e9a2a6098aa0,Help H028.p16-18: a canal may end at the river (downstream of its weir) or join a canal fed by the same intake weir
+X4C3368,Canals must start from the river.,9e5639591ec0,Padded with trailing spaces like the JP
+X4C338C,Not enough funds to remove this.  ,48a84b32c6ee,JP misspells demolish; padded like JP
+X4C33B0,Wrong structure to remove.       ,2f33bc932fcb,
+X4C33D4,Nothing to remove here.          ,e71dc4969e9b,
+X4C33F8,Not enough funds to upgrade.    ,fe013ed77716,
+X4C341C,Wrong structure to upgrade.      ,9dc78dda580b,
+X4C3440,Nothing to upgrade here.         ,616f2fe440cc,
+X4C3464,No more branches from this canal.,7f7b867fa94f,Lit. can't draw (more water) from this canal any more
+X4C348C,Not enough funds to build.      ,1b0a856439ea,
+X4C34B0,Can't build on flooded land.,148787cd1623,
+X4C34D4,You can't build here.,8769dbd97a62,
+X4C37D0,Droughts in many areas.,a3adb9e57ce7,
+X4C3834,A typhoon has formed.,74a949568ac4,
+X4C3898,Heavy snowfall.,5532d0fa3201,
+X4C38FC,A landslide occurred!,041dc3bf14cc,
+X4C3960,Grown into a town.,240ddfb53b5f,
+X4C39C4,Grown into a city.,49ddb8bee30a,
+X4C3A28,Residents rate you very highly.,da8c9e9cde4f,
+X4C3A8C,Residents rate you very poorly.,1b31a29ddc0c,
+X4C3AF0,Named a Model River Environment City.,e03bf062818c,
+X4C3B54,Dam complete!,9a6dcd680097,
+X4C3BB8,Floodway complete!,dca0207cde9d,
+X4E2C90,New discovery,44c49dd911c3,
+X4E2CA0,Seen again,e4fdcbc9bc68,
+X4E2F90,It's always so clean around here. I love it.,904acfb52844,
+X4E2FD0,"It's quiet and comfortable here, and sunny too. So nice.",54ff4c3b5c1e,
+X4E3010,The air is so fresh here.,2ddeb77be8fc,
+X4E3050,"Lots of nature, nice and peaceful. Feels great.",80bed7468426,
+X4E3090,It's lovely having so much nature around.,1af076fc1beb,
+X4E30D0,Lots of places to play. It's fun!,6b9db1ccc008,
+X4E3110,There's never a shortage of places to have fun.,919cd9be8909,
+X4E3150,It's a convenient place to live.,4e1289dc2ef7,
+X4E3190,"Everything I need is close by, so life is easy.",fd304c207405,
+X4E31D0,There's litter all over the place. It's filthy.,aa011a43d3f1,
+X4E3210,The water tastes bad. Can't something be done?,3119aa13833b,
+X4E3250,"It's bleak around here, and we don't get much sun.",c2c393a235c0,
+X4E3290,So much litter lately. It's just disgusting.,aedddc73fde4,
+X4E32D0,I wish there were more places to get close to nature.,7c73956f9dc8,
+X4E3310,I hardly ever get to enjoy nature anymore.,f3edc2a3805f,
+X4E3350,Nowhere to have fun. It's boring.,b81a35598200,
+X4E3390,It's no fun at all. There's nowhere to enjoy yourself.,a29ddada2d34,
+X4E33D0,Life here is really inconvenient.,fe2bb823b05c,
+X4E3410,It's such a hassle to buy the things I need.,7e34432555bf,
+X4E3450,The taps are dry! Can't you get us some water soon?,cfab51d0dc96,
+X4E3490,This is a problem. We can't live without water!,ff92dc4784d3,
+X4E34D0,I hope we don't get a flood around here...,3758f75f46c0,
+X4E3510,Floods worry me. I hope we don't get hit...,4f3c9e67f6c9,
+X4E3550,I've had enough of floods.,bfc629eac1a5,
+X4E3590,I wish they'd hurry up and build some flood defenses.,39e1270bb7a0,
+X4E35D0,"Nothing beats a place where you feel safe, whatever happens.",eb1d1a4b7ce5,
+X4E3610,"Even if disaster strikes, I feel safe here.",39117a786665,
+X4E36D0,No real complaints.,69e934c38f4b,
+X4E3710,"No complaints, really.",e7796cbe3bd8,
+X4E3C18,My advice is always\r\non the mark. I'm sure\r\nyou'll be pleased.,867521edfd8b,
+X4E3D18,"When it comes to\r\nrivers, you can count\r\non me!",af6752f00c96,
+X4E3E18,My long experience\r\nand knowledge are\r\nat your service.,16331e4343dd,
+P210.17,Nagaru City,a545fda0a2b6,
+P210.49,Ranran River,9eb24dbbb6bc,
+P310.17,Motoseiryu City,35289f95d576,
+P310.49,Motoseiryu River,a0e267947a3c,
+D10216.t,Build Sewage Treatment Plant,,added: the original dialog has an empty title (matches the other Build dialogs)

@@ -1,0 +1,567 @@
+id,en,jp_sha1,notes
+X4C10E4,Dam Project,249959de2e54,
+X4C1120,Index :%5d  Object: %-s,5eecb01aca38,
+X4C113C,-------- Unregistered --------,283385adc259,
+X4C116C,Newly added object?,15d0414b7fd3,
+X4C1188,Female student,ea5b3a8abe26,
+X4C1194,Male student,4d8bd4638922,
+X4C11A0,Drowning person,c11e204ec85a,
+X4C11AC,Angler,a211be03569f,
+X4C11B4,"Angler (still, holding rod)",964807718191,
+X4C11D0,Farm woman B,b4eb5452b723,
+X4C11DC,"Farm woman B (still, sweeping)",7e4cf4ef2f27,
+X4C11FC,Farm woman A,5f66f64e1ebe,
+X4C1208,"Farm woman A (still, planting)",e46408b20b82,
+X4C1228,Birdwatcher,de9598e96a4d,
+X4C1234,"Birdwatcher (still, binoculars)",d3e528bd598f,
+X4C1254,Farm man B,e65eb7194314,
+X4C1260,"Farm man B (still, sowing)",afb074245729,
+X4C1278,Farm man A,3ff329f08431,
+X4C1284,"Farm man A (still, hoeing)",6c9eeb98911d,
+X4C12A4,Woman B (civilian),b956dcd10245,
+X4C12B0,Office worker,7de046e7da3e,
+X4C12C0,Woman A (civilian),860b319b98b2,
+X4C12CC,Man (civilian),c57787f424fc,
+X4C12E8,Flood event mgr Obj,2fad658e9615,
+X4C1300,Planned road Obj,68005bcbe3b9,
+X4C1314,Bypass Obj,101a2a70f745,
+X4C1324,Dam Obj,5d7b193e7852,
+X4C1330,Nature reserve Obj,f05b648f16a5,
+X4C1344,Ret. basin Obj,e0341c380029,
+X4C1354,Super levee Obj,0a984cbaab32,
+X4C1368,Levee Obj,791aaa45f183,
+X4C1374,River mgr Obj,197a12cd1c6c,
+X4C1384,City mgr Obj,8b6fd22ab5a7,
+X4C1394,Soccer stand Obj,24b015ef502d,
+X4C13B0,Baseball stand Obj,9dcfbfe3dc5f,
+X4C13C8,Sign Obj,2c482c104108,
+X4C13D4,Cow Obj,acf7022cc5b2,
+X4C13E0,Steam Obj,b5529fb93f1f,
+X4C13EC,Builder man Obj,223120c1839c,
+X4C1400,Works Obj,7ac1c5458faa,
+X4C1410,Plant 10,04be976c1e99,
+X4C141C,Plant 9,8d2e0c0b95f7,
+X4C1424,Plant 8,8db73a6e07db,
+X4C142C,Plant 7,b8c1706f1940,
+X4C1434,Plant 6,46409e9eb4a9,
+X4C143C,Plant 5,b497218889fb,
+X4C1444,Plant 4,67fd11709049,
+X4C144C,Plant 3,84176fb583ab,
+X4C1454,Plant 2,99ae2b247dc9,
+X4C145C,Plant 1,3c62bb30da69,
+X4C1464,Park (mid) B (top-R),6a559c1a440b,
+X4C1480,Park (mid) B (bot-L),5df7704b8228,
+X4C149C,Park (mid) A (bot-R),374c2e2ca770,
+X4C14B8,Park (mid) A (bot-L),3edfd5f900fa,
+X4C14D4,Park (small) B,e3e968606040,
+X4C14E8,Park (small) A,ce8a4f0ff9b0,
+X4C14FC,Track field B (top-R),9bea70042e62,JP has a typo (athletics field).
+X4C1514,Track field B (bot-L),da270d38a951,
+X4C152C,Track field A (bot-R),6488d73bc659,
+X4C1544,Track field A (top-L),34a1a1c68899,
+X4C155C,Tennis court,4308f523c357,
+X4C156C,Weir B(<>/)thin,e6b93e3fc988,
+X4C157C,WeirB(<>\)thick,64e3cd1171f2,
+X4C158C,"Weir B ([]up) ("")",8d0249f99c5f,
+X4C15A4,"Weir B (|)     ("")",edcc33f97be3,
+X4C15BC,Weir B ([]down)(thin),e9ccb17ab5c7,
+X4C15D4,Weir B([]-)thin,81d8710d3628,
+X4C15E4,"Weir B(-[]) ("")",4e02f7a42a71,
+X4C15F4,"Weir B (-)  ("")",de19a625302e,
+X4C1604,WeirB([]-)thick,6907c728ee80,
+X4C1614,Weir B([]up)thick,1d5b331e8cc2,
+X4C1628,Weir B (|),d24870e8e23e,
+X4C1638,Weir B ([]down),e623e41832f2,
+X4C1648,"Weir B(\<>) ("")",3cd4cfb32dda,
+X4C1658,"Weir B (\)  ("")",b299b3e78cb1,
+X4C1668,Weir B(<>\)thin,7d95b27f4e66,
+X4C1678,"Weir B(/<>) ("")",3b7aedaabf18,
+X4C1688,"Weir B (/)  ("")",0ba1b383d2b0,
+X4C1698,WeirB(<>/)thick,d86f968f67b0,
+X4C16A8,"Weir (/<>) ("")",56234d524c93,
+X4C16B8,"Weir (/)  ("")",6ac0a08c7d06,
+X4C16C8,Weir (<>/) thin,8a27ae391478,
+X4C16D8,"Weir (\<>) ("")",36e63c7c453f,
+X4C16E8,"Weir (\)  ("")",766bedc21591,
+X4C16F8,Weir (<>\)thick,db7510580a82,
+X4C1708,Weir ([]up),1ea22f46d585,
+X4C1718,Weir (|)   (thick),2eb5432faa81,
+X4C172C,Weir ([]down) thick,632157ee3852,
+X4C1740,Weir ([]-) thin,bf2de53ac8c9,
+X4C1750,"Weir (-[]) ("")",38efb5d4ed47,
+X4C1760,"Weir (-)  ("")",b8306ecb4344,
+X4C1770,Weir ([]-)thick,c214ab4d2cbb,
+X4C1780,Weir (|),0184ebf74f73,
+X4C178C,Weir ([]),63c6caefbd89,
+X4C1798,Weir (\<>),17372cc2ec4c,
+X4C17A4,Weir (\),d6e9da0e8a05,
+X4C17B0,Weir (<>\),b362f71a81a0,
+X4C17BC,Weir (<>/),1d6082192735,
+X4C17C8,Weir (/),be3d8efe0c05,
+X4C17D4,Weir (/<>),9b91c8099554,
+X4C17E0,Fence (\\),8a8287ba72e0,
+X4C17EC,Fence (//),2dd704506a79,
+X4C17F8,Fence (U: bot-R),c356349922b2,
+X4C180C,Fence (U: top-L),82a576e25585,
+X4C1820,Fence (U: bot-L),f49635171387,
+X4C1834,Fence (U: top-R),f83fc7f2f43a,
+X4C1848,Fence (<>),319f062ef3af,
+X4C1854,Fence (^),0230c5114713,
+X4C1860,Fence (>),64b04faea429,
+X4C186C,Fence (<),55fcd7b144d3,
+X4C1878,Fence (v),4d38c4d6e665,
+X4C1884,Fence (/ upper),4654069fd25b,
+X4C1894,Fence (\ upper),04562aced5b7,
+X4C18A4,Fence (/ lower),dc99fc790a4d,
+X4C18B4,Fence (\ lower),7220e6922cb5,
+X4C18C4,Bridge (top-L) (\o),17814be6884d,
+X4C18DC,Bridge (middle)  ( \ ),c5a81c5f1c07,
+X4C18F4,Bridge (bot-R) (o\),a158b13dd0e4,
+X4C190C,Bridge (bot-L) (/o),4f365987cbda,
+X4C1924,Bridge (middle)  ( / ),17408f2187a2,
+X4C193C,Bridge (top-R) (o/),7c176e206136,
+X4C1954,Canal head (strong)(bot-L),09743f4aaba4,
+X4C1974,"Canal head ( "" )(top-L)",013b444cbda4,
+X4C1994,"Canal head ( "" )(bot-R)",0addb9bae9ce,
+X4C19B4,"Canal head ( "" )(top-R)",e2443fc5e603,
+X4C19D4,Canal head (normal)(bot-L),00fcc180f3fc,
+X4C19F4,Building: canal cross,4cd8f6396444,
+X4C1A0C,Building: canal T-jct (315 deg),cc75e46aa113,
+X4C1A30,Building: canal T-jct (225 deg),2c5106f74642,
+X4C1A54,Building: canal T-jct (135 deg),a3f9dc91cb1c,
+X4C1A78,Building: canal T-jct (45 deg),a543a811e676,
+X4C1A98,Building: canal joint (v),1f48eebde6c2,
+X4C1AB8,Building: canal joint (>),66281236e4b7,
+X4C1AD8,Building: canal joint (<),bfcb555b10d3,
+X4C1AF8,Building: canal joint (^),580307f0c203,
+X4C1B18,Building: canal (\),12499c5cbe2d,
+X4C1B30,Building: canal (/),d010d111dab6,
+X4C1B48,Revetted canal cross,ccfede6cf05f,
+X4C1B60,Revetted canal T-jct (315 deg),0d2a8d50f9a5,
+X4C1B84,Revetted canal T-jct (225 deg),9e02d74b98c0,
+X4C1BA8,Revetted canal T-jct (135 deg),a72740ef5380,
+X4C1BCC,Revetted canal T-jct (45 deg),85ea1cb3d91e,
+X4C1BEC,Revetted canal joint (v),698f41a70bf6,
+X4C1C0C,Revetted canal joint (>),e179c2db4b00,
+X4C1C2C,Revetted canal joint (<),f412ad0861e5,
+X4C1C4C,Revetted canal joint (^),4defae81ec9e,
+X4C1C6C,Revetted canal (/),3f8e4b3ba2b2,
+X4C1C84,Revetted canal (\),b70ff8964394,
+X4C1C9C,Canal cross,973ec3bb30bb,
+X4C1CAC,Canal T-jct (315 deg),56a17e05baae,
+X4C1CC8,Canal T-jct (225 deg),05ada049072c,
+X4C1CE4,Canal T-jct (135 deg),7d3e80da1f4b,
+X4C1D00,Canal T-jct (45 deg),4105ca69684c,
+X4C1D18,Canal joint (^),a50fa1300e71,
+X4C1D30,Canal joint (>),56fc1a865d02,
+X4C1D48,Canal joint (<),0b0683cdea27,
+X4C1D60,Canal joint (v),e9893e866572,
+X4C1D78,Canal (/),8b05a1242f1e,
+X4C1D88,Canal (\),74acbbd14b66,
+X4C1D98,Road cross,050f0ec93b94,
+X4C1DA4,Road T-jct (315 deg),d27381b1feda,
+X4C1DBC,Road T-jct (225 deg),596b8d6b5617,
+X4C1DD4,Road T-jct (135 deg),9c3022828513,
+X4C1DEC,Road T-jct (45 deg),c9a0eb5121c7,
+X4C1E04,Road joint (v),87bf02c73bc5,
+X4C1E1C,Road joint (>),161b63046e51,
+X4C1E34,Road joint (<),dd7bb55970ae,
+X4C1E4C,Road joint (^),09611dcbd5a7,
+X4C1E64,Road (\),638bf6d2c6db,
+X4C1E70,Road (/),ec3a4a40c658,
+X4C1E7C,Upg sewage plnt D top-R,b95ed508cc93,
+X4C1E94,Upg sewage plnt D bot-L,945e747ba1e4,
+X4C1EAC,Upg sewage plnt C bot-R,7bb493557b47,
+X4C1EC4,Upg sewage plnt C top-L,2038e4dd0502,
+X4C1EDC,Sewage plnt B top-R,97f7378e73bc,
+X4C1EF0,Sewage plnt B bot-L,6a5ca6e961c7,
+X4C1F04,Sewage plnt A bot-R,b8b2b8c558a5,
+X4C1F18,Sewage plnt A top-L,f5cd947309f0,
+X4C1F2C,Conifer E Obj,20fa95fa9a88,
+X4C1F3C,Conifer D Obj,90d3979dde9b,
+X4C1F4C,Conifer C Obj,f288757dc944,
+X4C1F5C,Conifer B Obj,5db3f72ee865,
+X4C1F6C,Conifer A Obj,1614f1994617,
+X4C1F7C,Broadleaf E Obj,55822cd47a0c,
+X4C1F8C,Broadleaf D Obj,88decb85ccad,
+X4C1F9C,Broadleaf C Obj,5dfacdbf330c,
+X4C1FAC,Broadleaf B Obj,d0fc0ea08617,
+X4C1FBC,Broadleaf A Obj,be3a0852e5fa,
+X4C1FCC,Purif. fac. (upg) Obj,0526406ce5ed,
+X4C1FE4,Purif. fac. (std) Obj,00a161cd5171,
+X4C1FFC,Water plnt(upg) Obj,56f2d98d0ee5,
+X4C2010,Water plnt(std) Obj,cc783bd21a65,
+X4C2024,Planned leisure site Obj,253ba5e2434a,
+X4C2044,Large Hide Obj,e000b32e1938,
+X4C2058,Soccer field Obj-D,e14f45909b4d,
+X4C206C,Soccer field Obj-C,96e574a5a089,
+X4C2080,Soccer field Obj-B,f866c720a98a,
+X4C2094,Soccer field Obj-A,cec4cd9adec9,
+X4C20A8,Ballpark Obj-D,6b395e9b58dd,
+X4C20B8,Ballpark Obj-C,c873e1c0092b,
+X4C20C8,Ballpark Obj-B,2536852752d6,
+X4C20D8,Ballpark Obj-A,1ad7d1435000,
+X4C20E8,Pond B,6427596b40de,
+X4C20F0,Pond A,e31d7833d385,
+X4C20F8,Park Obj,240562c5dc65,
+X4C2104,Lg factory Obj,c496360444ab,
+X4C2114,Md factory Obj,97b2e49bdc0f,
+X4C2124,Lg office bldg Obj,7dc58d85f2be,
+X4C2138,Md office bldg Obj,f821b26bd7d0,
+X4C214C,Sm office bldg Obj,b7fbe40765f9,
+X4C2160,Symbol tower Obj,3e261a3a24e8,
+X4C2178,Dept. store Obj,aec8047968af,
+X4C2188,Hotel Obj,5a1a50fed841,
+X4C2198,Gift shop Obj,afa9eee90f14,
+X4C21A8,Mansion Obj,7ac1af4c8988,
+X4C21B8,Guesthouse Obj,99881eff2726,
+X4C21CC,Villa Obj,be9f3c6b0d59,
+X4C21D8,Open-air bath Obj\t,0347acae00c7,Trailing tab kept as in source.
+X4C21E8,Open-air bath Obj,23a360d7c0d5,
+X4C21F8,Spa inn Obj,fb5797b615a4,
+X4C2208,Campsite Obj,b02b4536a2b7,
+X4C221C,Hospital Obj,fae07fce7e90,
+X4C2228,Univ. Obj,6d8ecb8a7503,
+X4C2234,School Obj,957a8b6ce60f,
+X4C2240,Gymnasium Obj,700c1e118c9a,
+X4C2250,Family restaurant Obj,2df20f93675d,
+X4C226C,Convenience store Obj,ed62e77c5e8c,
+X4C2288,Large condo Obj,d0e280a73e3f,
+X4C22A0,Mid condo Obj,bdc34f21194b,
+X4C22B8,Apartments Obj,03cc30ea67e9,
+X4C22C8,House Obj,8f1352a8c8f3,
+X4C22D8,Field Obj,552659fb7cce,
+X4C22E4,Field Obj,8f918eca9b25,
+X4C22F0,Paddy Obj,aa791114b025,
+X4C22FC,Pasture Obj,c8a0ce5ace1f,
+X4C2308,Farm Obj,998559c4b7d5,
+X4C2314,Flat (green),ae4965e9827f,
+X4C2370,Overview Map,4fd53a971295,Overview Map child window title (0x404F8A); 'Overview Map Window' was cut off in the title bar (VERIFIED in play screenshots 2026-12-07). Same name as the View menu and D10130.t
+X4C2380,Overview Tools,dd8708b66cd2,"Overview Map toolbar title, shown only when floated (4 buttons, ~90 px); JP says ""satellite toolbar""; see D10130.t"
+X4C24F8,High,b096b3f5acd6,
+X4C24FC,High,451b1366afa6,"Intake amount level (Build Intake Weir, control 1060 next to 'Intake'); High/Low to match the UI level words."
+X4C2500,High,bac299bce17a,"Strength value; the same source word is used for strength and env. damage, so High/Low (not Strong/Weak) reads right in both rows"
+X4C2504,Low,b9ee259b7f6c,
+X4C2508,Low,fa495b65bd80,Intake amount level; pairs with X4C24FC.
+X4C250C,Low,d47963399cdd,Strength and env. damage value (same source word for both rows); was Weak
+X4C2534,Suspended,24e68ec092c2,
+X4C2540,Status,dd950f93fbed,
+X4C254C,In progress,8bab6a1491c9,
+X4C2558,----/--/--,c512fca19922,
+X4C2568,%4d/%02d/%02d,ffa7c3d22330,"Y/M/D; JP %2d changed to %02d (zero-padded, deliberate)."
+X4C2584,Large,99e01cb784c0,Coverage value (e.g. Water Treatment Plant); with Medium (X4E3860) and Small
+X4C2588,Small,e1b0a6d60dce,
+X4C264C,Info Window,5bc5156fd072,
+X4C2658,Large city,647e823c7982,
+X4C2664,Medium city,f294906935c6,
+X4C2670,Small city,19ecf05ef4d4,
+X4C267C,Town,b72d6f67e831,
+X4C2680,Village,4211adc5ccc6,
+X4C2684, people,4912771a4216,Counter appended to a number; leading space assumed.
+X4C2688, yen,c257210e5fc3,Counter appended to a number; leading space assumed (JP adds none). Drop it if code inserts one.
+X4C26D4,This software does not run on Windows NT.,c1f2ecf0b3d8,
+X4C2724,The game could not be saved.,a034a738e07b,
+X4C27F8,Budget Window,c5ebc170130b,
+X4C281C,Close,3da5c1855151,
+X4C28E0,ten-thousand,0d3bc6b0dd4e,JP number unit 10^4 (man); money formatter to be replaced by code.
+X4C28E4,hundred-million,8ceff4b88cbd,JP number unit 10^8 (oku); money formatter to be replaced by code.
+X4C28E8,trillion,866c0252d072,JP number unit 10^12 (cho); money formatter to be replaced by code.
+X4C2948,Building,2c2b7f3d073e,"Kept short: same string goes to the fish-ladder State field (control 1114, 25x8 dlu, ~37 px, Water Volume Control) and the dam status caption (control 1061, 59 dlu). 'Under construction' (78 px) fits 1061 but not 1114."
+X4C2950,Not built,28ab361b367c,
+X4C2958,----------- yen,02e6b3445842,
+X4C2968,Built,59a361e70731,
+X4C2980,Development,bc4ce79b4f2e,Probably the Map 1 title (glossary).
+X4C29D8,"20. Comments\r\n   ""%s""\r\n",ce2c511ab215,
+X4C29F0,     Wildlife         %3d percent\r\n,ca4db6675dff,Full-width percent sign in JP is literal text; written as the word percent to avoid a bare % in a wsprintf format.
+X4C2A08,     Water quality    %3d percent\r\n,3fc0df94d6b6,
+X4C2A20,     Approval rating  %3d percent\r\n,799c94339f3e,
+X4C2A38,     Growth           %3d percent\r\n,5463c0557cc4,
+X4C2A50,     Flood safety     %3d percent\r\n,ebe93aa5a4d9,
+X4C2A68,     Population       %3d percent\r\n,e7d685b26f38,
+X4C2A80,19. Rating chart values\r\n,b12c30f428e5,
+X4C2A94,18. Development period  1997/4/1 - %d/%d/%d\r\n,ca76361e3f37,
+X4C2AC0,     Floodways                %6d\r\n,6e79027203a7,
+X4C2AD8,     Dams                     %6d\r\n,668de475dde4,
+X4C2AF0,     Floating islands         %6d\r\n,ce79d092fff3,
+X4C2B08,     Tree planting            %6d (blocks)\r\n,f0222e122530,
+X4C2B2C,     Nature reserves          %6d (blocks)\r\n,c6a9d8fb0a6e,
+X4C2B50,     Retarding basins         %6d (blocks)\r\n,c49c5e1d8bba,
+X4C2B74,     Levees                   %6d (blocks)\r\n,be5d79ccbb47,
+X4C2B98,     Sewage treatment plants  %6d\r\n,7def58e3b80e,
+X4C2BB0,     Purification facilities  %6d\r\n,7c39b17c91f3,
+X4C2BC8,     Water treatment plants   %6d\r\n,f6cf42163733,
+X4C2BE0,     Intake weirs             %6d\r\n,1eb986bb9712,
+X4C2BF8,     Canals                   %6d (blocks)\r\n,4b214c6149f2,
+X4C2C1C,"17. Facilities built, by type\r\n",779232b93dc2,
+X4C2C50,"16. Wildlife, by type\r\n",8d4c3d8a0855,
+X4C2C64,15. Population  %d\r\n,6e194735fb3a,
+X4C2C74,14. Number of floods  %d\r\n,292fff737040,
+X4C2C90,13. Number of droughts  %d\r\n,c363d905bda4,
+X4C2CAC,"12. Convenience stores, office buildings, department stores, etc.  %d\r\n",ea3ef7c0090b,
+X4C2CD8,11. Leisure facilities                %d\r\n,7c838e10f4e6,
+X4C2D04,10. Remaining nature   %3d percent\r\n,3e7a842b2df0,
+X4C2D24,"     Pollution ""very dirty""  %3d blocks\r\n",2f8e9209cef5,
+X4C2D48,"     Pollution ""dirty""       %3d blocks\r\n",947ee0e6e28d,
+X4C2D6C,"     Pollution ""average""     %3d blocks\r\n",7ac4419ae7ed,
+X4C2D90,"     Pollution ""clean""       %3d blocks\r\n",ec5b3a7efca3,
+X4C2DB4, 9. Polluted water area (overall)  %3d percent\r\n,6b3f2875dc28,
+X4C2DE4," 8. Map used  ""%s"" (Map %d)\r\n",642b298c2714,
+X4C2E0C, 7. Serial number  %s - %s\r\n,c71857478cb2,
+X4C2E2C, 6. Occupation  %s\r\n,24d69787be36,
+X4C2E3C, 5. Sex  %s\r\n,5df13924a6b0,
+X4C2E4C, 4. Age  %s\r\n,a2cd3fddbc50,
+X4C2E5C, 3. Address  %s\r\n,50edb80574c9,
+X4C2E6C, 2. Postal code  %s - %s\r\n,709735d8a52e,
+X4C2E84, 1. Name  %s\r\n,509d43992d56,
+X4C2E94,Other,7c2281ce7193,
+X4C2E9C,Civil servant (technical),47e863c18748,
+X4C2EB0,Civil servant (clerical),fe331be14e69,
+X4C2EC4,Student,b76783d38c00,
+X4C2ECC,Self-employed,93e97d422140,
+X4C2ED4,Company employee (technical),9ae018f73966,
+X4C2EE8,Company employee (clerical),882ee4ace23f,
+X4C2EFC,Female,26bc84961cad,
+X4C2F00,Male,51625d909cf3,
+X4C2F04,The file could not be saved.,ab6c9a2ba60a,
+X4C2F28,Failed,a1d7783338f0,
+X4C2F7C,Residents' Views,5dff84b9e979,
+X4C3600,Nothing here to remove.,67dd52fdf947,
+X4C3620,Nothing here to upgrade.,f8d30a19e9f8,
+X4C3640,No land here to build on.,598944f2fd35,
+X4C3660,%s Nature Reserve,c234f7394307,"%s = Build/Upgrade/Remove (verb strings X4C36EC/E4/DC). Title Case: assembles into the Construction Info heading (static 120x8 dlu), e.g. Build Nature Reserve."
+X4C3674,%s Tree Plantation,d340f9843a81,"Plantation, not Planting, so that Build/Upgrade/Remove + noun is grammatical (glossary: result of tree planting = plantation/forest)."
+X4C3680,%s Retarding Basin,3555e966f1cf,
+X4C368C,%s Sewage Treatment Plant,6983daae1b51,
+X4C369C,%s Levee,299f4b7b18c1,
+X4C36A8,%s Purification Facility,f923321a06a8,
+X4C36B8,%s Water Treatment Plant,de5a325607ed,
+X4C36C4,%s Intake Weir,63f61a5ce84a,
+X4C36D0,%s Canal,b619d865020a,
+X4C36DC,Remove,b1a77d408c30,JP has a typo (wrong kanji) for demolish.
+X4C36E4,Upgrade,75b2b4705c34,
+X4C36EC,Build,40cc54c3d243,
+X4C36FC,Canal blocks left        --\n,8d398db2fae1,Construction Info: canal blocks this weir has left (main canal and branches share it; 15 on a new Weir 1). VERIFIED in play 2026-12-07
+X4C371C,Canal blocks left        %2d\n,99e4e2cb637c,same as X4C36FC
+X4C376C,A flood has occurred!,19dd49200bd3,
+X4C3CC0, has disappeared.,4aec327cbeab,Appended after a creature name.
+X4C3CD8,A rare creature (,9563e182cb8f,"Followed by creature name, then X4C3CE8."
+X4C3CE8,) has been found.,0f94bf6365e2,
+X4C3D58,"This area has a lot of flat land and a gentle river, so it should be easy to develop. Why not put your skills to work and make the town grow and prosper?",3e787fce353f,
+X4C4158,"This area has a lot of flat land and a gentle river, so it should be easy to develop. Why not put your skills to work and make the town grow and prosper?",3e787fce353f,same as X4C3D58
+X4C4558,"This area has a lot of flat land and a gentle river, so it should be easy to develop. Why not put your skills to work and make the town grow and prosper?",3e787fce353f,same as X4C3D58
+X4C4958,"This area has a lot of flat land and a gentle river, so it should be easy to develop. Why not put your skills to work and make the town grow and prosper?",3e787fce353f,same as X4C3D58
+X4C4D60,This area still has plenty of nature. Let's develop the town while making the most of its environment.,60ec85141660,
+X4C5160,This area still has plenty of nature. Let's develop the town while making the most of its environment.,60ec85141660,same as X4C4D60
+X4C5560,This area still has plenty of nature. Let's develop the town while making the most of its environment.,60ec85141660,same as X4C4D60
+X4C5960,This area still has plenty of nature. Let's develop the town while making the most of its environment.,60ec85141660,same as X4C4D60
+X4C5D68,This area seems to have suffered frequent floods in recent years. Let's put flood defenses in place.,e9004f9be23f,
+X4C6168,This area seems to have suffered frequent floods in recent years. Let's put flood defenses in place.,e9004f9be23f,same as X4C5D68
+X4C6568,This area seems to have suffered frequent floods in recent years. Let's put flood defenses in place.,e9004f9be23f,same as X4C5D68
+X4C6968,This area seems to have suffered frequent floods in recent years. Let's put flood defenses in place.,e9004f9be23f,same as X4C5D68
+X4C6D70,"Growing cities upstream have polluted the river, holding back development downstream. Let's make the river run clear again.",290d638a96f1,
+X4C7170,"Growing cities upstream have polluted the river, holding back development downstream. Let's make the river run clear again.",290d638a96f1,same as X4C6D70
+X4C7570,"Growing cities upstream have polluted the river, holding back development downstream. Let's make the river run clear again.",290d638a96f1,same as X4C6D70
+X4C7970,"Growing cities upstream have polluted the river, holding back development downstream. Let's make the river run clear again.",290d638a96f1,same as X4C6D70
+X4C7D78,"Canals carry water from the river. Running a canal to where people live gives them a steady water supply, which helps the area develop. Because canals rely on the slope of the land to move water, they cannot run from low ground to higher ground. Each canal starts at an intake weir, which lets in water from the river. Its other end always rejoins the river downstream of that weir. When you branch a canal, the branch can also be joined to another canal fed from the same intake weir.",9d116f51a747,
+X4C8178,"Canals carry water from the river. Running a canal to where people live gives them a steady water supply, which helps the area develop. Because canals rely on the slope of the land to move water, they cannot run from low ground to higher ground. Each canal starts at an intake weir, which lets in water from the river. Its other end always rejoins the river downstream of that weir. When you branch a canal, the branch can also be joined to another canal fed from the same intake weir.",9d116f51a747,same as X4C7D78
+X4C8578,"Canals carry water from the river. Running a canal to where people live gives them a steady water supply, which helps the area develop. Because canals rely on the slope of the land to move water, they cannot run from low ground to higher ground. Each canal starts at an intake weir, which lets in water from the river. Its other end always rejoins the river downstream of that weir. When you branch a canal, the branch can also be joined to another canal fed from the same intake weir.",9d116f51a747,same as X4C7D78
+X4C8978,"Canals carry water from the river. Running a canal to where people live gives them a steady water supply, which helps the area develop. Because canals rely on the slope of the land to move water, they cannot run from low ground to higher ground. Each canal starts at an intake weir, which lets in water from the river. Its other end always rejoins the river downstream of that weir. When you branch a canal, the branch can also be joined to another canal fed from the same intake weir.",9d116f51a747,same as X4C7D78
+X4C8D80,"An intake weir draws water from the river. Built across the river, it holds back the water so that the overflow runs into a canal.",c95dd772e3e8,
+X4C9180,"An intake weir draws water from the river. Built across the river, it holds back the water so that the overflow runs into a canal.",c95dd772e3e8,same as X4C8D80
+X4C9580,"An intake weir draws water from the river. Built across the river, it holds back the water so that the overflow runs into a canal.",c95dd772e3e8,same as X4C8D80
+X4C9980,"An intake weir draws water from the river. Built across the river, it holds back the water so that the overflow runs into a canal.",c95dd772e3e8,same as X4C8D80
+X4C9D88,"Levees keep river water from flowing onto the land and help prevent floods. They are mostly built by piling up earth. A levee is usually upgraded by facing the bank with concrete; this is called a ""concrete revetment."" Recently, ""eco-friendly revetments"" designed with the environment in mind have also come into use.",8bd005b86a08,
+X4CA188,"Levees keep river water from flowing onto the land and help prevent floods. They are mostly built by piling up earth. A levee is usually upgraded by facing the bank with concrete; this is called a ""concrete revetment."" Recently, ""eco-friendly revetments"" designed with the environment in mind have also come into use.",8bd005b86a08,same as X4C9D88
+X4CA588,"Levees keep river water from flowing onto the land and help prevent floods. They are mostly built by piling up earth. A levee is usually upgraded by facing the bank with concrete; this is called a ""concrete revetment."" Recently, ""eco-friendly revetments"" designed with the environment in mind have also come into use.",8bd005b86a08,same as X4C9D88
+X4CA988,"Levees keep river water from flowing onto the land and help prevent floods. They are mostly built by piling up earth. A levee is usually upgraded by facing the bank with concrete; this is called a ""concrete revetment."" Recently, ""eco-friendly revetments"" designed with the environment in mind have also come into use.",8bd005b86a08,same as X4C9D88
+X4CAD90,"During a flood, a retarding basin temporarily takes in water and reduces the river's flow, lowering the flood risk downstream. At other times, retarding basins are often used as sports grounds or for similar purposes. Rice paddies along a river fill with water naturally in a flood, so they can be thought of as natural retarding basins.",3e8f784266ef,
+X4CB190,"During a flood, a retarding basin temporarily takes in water and reduces the river's flow, lowering the flood risk downstream. At other times, retarding basins are often used as sports grounds or for similar purposes. Rice paddies along a river fill with water naturally in a flood, so they can be thought of as natural retarding basins.",3e8f784266ef,same as X4CAD90
+X4CB590,"During a flood, a retarding basin temporarily takes in water and reduces the river's flow, lowering the flood risk downstream. At other times, retarding basins are often used as sports grounds or for similar purposes. Rice paddies along a river fill with water naturally in a flood, so they can be thought of as natural retarding basins.",3e8f784266ef,same as X4CAD90
+X4CB990,"During a flood, a retarding basin temporarily takes in water and reduces the river's flow, lowering the flood risk downstream. At other times, retarding basins are often used as sports grounds or for similar purposes. Rice paddies along a river fill with water naturally in a flood, so they can be thought of as natural retarding basins.",3e8f784266ef,same as X4CAD90
+X4CBD98,"A water treatment plant purifies water brought from the river by canal and supplies it to a wide area. The water travels through underground mains to homes and industrial areas. Water treatment plants are essential to industrial growth. Using chemicals, sand, and machinery, the plant settles out suspended matter, filters the water, and finally disinfects it.",e9e3f43ae4d6,
+X4CC198,"A water treatment plant purifies water brought from the river by canal and supplies it to a wide area. The water travels through underground mains to homes and industrial areas. Water treatment plants are essential to industrial growth. Using chemicals, sand, and machinery, the plant settles out suspended matter, filters the water, and finally disinfects it.",e9e3f43ae4d6,same as X4CBD98
+X4CC598,"A water treatment plant purifies water brought from the river by canal and supplies it to a wide area. The water travels through underground mains to homes and industrial areas. Water treatment plants are essential to industrial growth. Using chemicals, sand, and machinery, the plant settles out suspended matter, filters the water, and finally disinfects it.",e9e3f43ae4d6,same as X4CBD98
+X4CC998,"A water treatment plant purifies water brought from the river by canal and supplies it to a wide area. The water travels through underground mains to homes and industrial areas. Water treatment plants are essential to industrial growth. Using chemicals, sand, and machinery, the plant settles out suspended matter, filters the water, and finally disinfects it.",e9e3f43ae4d6,same as X4CBD98
+X4CCDA0,"A purification facility removes pollutants from rivers and canals. Because rivers and canals contain microorganisms, they naturally clean themselves to some degree. Purification facilities put this natural process to work. A multilayer film containing microorganisms is built up on the riverbed to help break down, adsorb, and settle pollutants. This method is called ""contact oxidation.""",a3f26d0ec3c8,
+X4CD1A0,"A purification facility removes pollutants from rivers and canals. Because rivers and canals contain microorganisms, they naturally clean themselves to some degree. Purification facilities put this natural process to work. A multilayer film containing microorganisms is built up on the riverbed to help break down, adsorb, and settle pollutants. This method is called ""contact oxidation.""",a3f26d0ec3c8,same as X4CCDA0
+X4CD5A0,"A purification facility removes pollutants from rivers and canals. Because rivers and canals contain microorganisms, they naturally clean themselves to some degree. Purification facilities put this natural process to work. A multilayer film containing microorganisms is built up on the riverbed to help break down, adsorb, and settle pollutants. This method is called ""contact oxidation.""",a3f26d0ec3c8,same as X4CCDA0
+X4CD9A0,"A purification facility removes pollutants from rivers and canals. Because rivers and canals contain microorganisms, they naturally clean themselves to some degree. Purification facilities put this natural process to work. A multilayer film containing microorganisms is built up on the riverbed to help break down, adsorb, and settle pollutants. This method is called ""contact oxidation.""",a3f26d0ec3c8,same as X4CCDA0
+X4CDDA8,"A sewage treatment plant cleans wastewater from homes, factories, and other sources and returns it to the river. It also treats the sludge removed in the process. Treatment methods include mechanical filtration and settling sludge with chemicals; microorganisms that purify water are sometimes used as well. Most of the sludge is incinerated.",9f520d4dfa27,
+X4CE1A8,"A sewage treatment plant cleans wastewater from homes, factories, and other sources and returns it to the river. It also treats the sludge removed in the process. Treatment methods include mechanical filtration and settling sludge with chemicals; microorganisms that purify water are sometimes used as well. Most of the sludge is incinerated.",9f520d4dfa27,same as X4CDDA8
+X4CE5A8,"A sewage treatment plant cleans wastewater from homes, factories, and other sources and returns it to the river. It also treats the sludge removed in the process. Treatment methods include mechanical filtration and settling sludge with chemicals; microorganisms that purify water are sometimes used as well. Most of the sludge is incinerated.",9f520d4dfa27,same as X4CDDA8
+X4CE9A8,"A sewage treatment plant cleans wastewater from homes, factories, and other sources and returns it to the river. It also treats the sludge removed in the process. Treatment methods include mechanical filtration and settling sludge with chemicals; microorganisms that purify water are sometimes used as well. Most of the sludge is incinerated.",9f520d4dfa27,same as X4CDDA8
+X4CEDB0,"Nature reserves are designated to conserve the natural environment. They protect areas almost untouched by people, as well as rare plants, animals, and landforms. Once an area is designated a nature reserve, no development of any kind takes place within it.",a1aa56454b4e,
+X4CF1B0,"Nature reserves are designated to conserve the natural environment. They protect areas almost untouched by people, as well as rare plants, animals, and landforms. Once an area is designated a nature reserve, no development of any kind takes place within it.",a1aa56454b4e,same as X4CEDB0
+X4CF5B0,"Nature reserves are designated to conserve the natural environment. They protect areas almost untouched by people, as well as rare plants, animals, and landforms. Once an area is designated a nature reserve, no development of any kind takes place within it.",a1aa56454b4e,same as X4CEDB0
+X4CF9B0,"Nature reserves are designated to conserve the natural environment. They protect areas almost untouched by people, as well as rare plants, animals, and landforms. Once an area is designated a nature reserve, no development of any kind takes place within it.",a1aa56454b4e,same as X4CEDB0
+X4CFDB8,"Tree planting is done mainly to improve the soil's ability to hold water. Where forests have been cut down, rain runs into the river all at once, making floods more likely. Planting trees creates man-made forests that prevent this. Trees also stabilize the soil and help prevent landslides.",ce35437e20d6,
+X4D01B8,"Tree planting is done mainly to improve the soil's ability to hold water. Where forests have been cut down, rain runs into the river all at once, making floods more likely. Planting trees creates man-made forests that prevent this. Trees also stabilize the soil and help prevent landslides.",ce35437e20d6,same as X4CFDB8
+X4D05B8,"Tree planting is done mainly to improve the soil's ability to hold water. Where forests have been cut down, rain runs into the river all at once, making floods more likely. Planting trees creates man-made forests that prevent this. Trees also stabilize the soil and help prevent landslides.",ce35437e20d6,same as X4CFDB8
+X4D09B8,"Tree planting is done mainly to improve the soil's ability to hold water. Where forests have been cut down, rain runs into the river all at once, making floods more likely. Planting trees creates man-made forests that prevent this. Trees also stabilize the soil and help prevent landslides.",ce35437e20d6,same as X4CFDB8
+X4D0DC0,"A floating island is an artificial island floated on calm water, such as a dam reservoir. It has a concrete exterior and a polystyrene foam interior. Plants are usually grown on it to provide a habitat for wildlife and improve water quality. Floating islands also give an area a local attraction and bring the scenery to life.",a82885278863,
+X4D11C0,"A floating island is an artificial island floated on calm water, such as a dam reservoir. It has a concrete exterior and a polystyrene foam interior. Plants are usually grown on it to provide a habitat for wildlife and improve water quality. Floating islands also give an area a local attraction and bring the scenery to life.",a82885278863,same as X4D0DC0
+X4D15C0,"A floating island is an artificial island floated on calm water, such as a dam reservoir. It has a concrete exterior and a polystyrene foam interior. Plants are usually grown on it to provide a habitat for wildlife and improve water quality. Floating islands also give an area a local attraction and bring the scenery to life.",a82885278863,same as X4D0DC0
+X4D19C0,"A floating island is an artificial island floated on calm water, such as a dam reservoir. It has a concrete exterior and a polystyrene foam interior. Plants are usually grown on it to provide a habitat for wildlife and improve water quality. Floating islands also give an area a local attraction and bring the scenery to life.",a82885278863,same as X4D0DC0
+X4D1DC8,"A dam stores water when the river's flow is high and releases it when the flow is low, ensuring a steady water supply. Dams are usually built in the mountains upstream. Because they are large-scale facilities, they are enormously expensive and take a long time to build. Suitable sites are limited, so you cannot choose where to build one. Once a dam is completed, you can control how much water it releases.",8fe663635521,
+X4D21C8,"A dam stores water when the river's flow is high and releases it when the flow is low, ensuring a steady water supply. Dams are usually built in the mountains upstream. Because they are large-scale facilities, they are enormously expensive and take a long time to build. Suitable sites are limited, so you cannot choose where to build one. Once a dam is completed, you can control how much water it releases.",8fe663635521,same as X4D1DC8
+X4D25C8,"A dam stores water when the river's flow is high and releases it when the flow is low, ensuring a steady water supply. Dams are usually built in the mountains upstream. Because they are large-scale facilities, they are enormously expensive and take a long time to build. Suitable sites are limited, so you cannot choose where to build one. Once a dam is completed, you can control how much water it releases.",8fe663635521,same as X4D1DC8
+X4D29C8,"A dam stores water when the river's flow is high and releases it when the flow is low, ensuring a steady water supply. Dams are usually built in the mountains upstream. Because they are large-scale facilities, they are enormously expensive and take a long time to build. Suitable sites are limited, so you cannot choose where to build one. Once a dam is completed, you can control how much water it releases.",8fe663635521,same as X4D1DC8
+X4D2DD0,"A floodway is a channel that carries a river's floodwater elsewhere. If an area has developed without flood control, adding flood control facilities afterward takes enormous time and money. A floodway can lower the flood risk without large-scale redevelopment. However, the siting requirements are very strict, so there are only a few places on the map where one can be built.",848237a8e5f6,
+X4D31D0,"A floodway is a channel that carries a river's floodwater elsewhere. If an area has developed without flood control, adding flood control facilities afterward takes enormous time and money. A floodway can lower the flood risk without large-scale redevelopment. However, the siting requirements are very strict, so there are only a few places on the map where one can be built.",848237a8e5f6,same as X4D2DD0
+X4D35D0,"A floodway is a channel that carries a river's floodwater elsewhere. If an area has developed without flood control, adding flood control facilities afterward takes enormous time and money. A floodway can lower the flood risk without large-scale redevelopment. However, the siting requirements are very strict, so there are only a few places on the map where one can be built.",848237a8e5f6,same as X4D2DD0
+X4D39D0,"A floodway is a channel that carries a river's floodwater elsewhere. If an area has developed without flood control, adding flood control facilities afterward takes enormous time and money. A floodway can lower the flood risk without large-scale redevelopment. However, the siting requirements are very strict, so there are only a few places on the map where one can be built.",848237a8e5f6,same as X4D2DD0
+X4D3DD8,The cost and length of a survey depend on the size of the area you choose. The wildlife you find also depends on the location. Try a survey now and then. You may discover new wildlife.,d901409aa8fe,
+X4D41D8,The cost and length of a survey depend on the size of the area you choose. The wildlife you find also depends on the location. Try a survey now and then. You may discover new wildlife.,d901409aa8fe,same as X4D3DD8
+X4D45D8,The cost and length of a survey depend on the size of the area you choose. The wildlife you find also depends on the location. Try a survey now and then. You may discover new wildlife.,d901409aa8fe,same as X4D3DD8
+X4D49D8,The cost and length of a survey depend on the size of the area you choose. The wildlife you find also depends on the location. Try a survey now and then. You may discover new wildlife.,d901409aa8fe,same as X4D3DD8
+X4D4DE0,Surveying residents' views costs money and takes time. It lets you hear what residents think and find out how they rate you.,589e3ae79bf8,
+X4D51E0,Surveying residents' views costs money and takes time. It lets you hear what residents think and find out how they rate you.,589e3ae79bf8,same as X4D4DE0
+X4D55E0,Surveying residents' views costs money and takes time. It lets you hear what residents think and find out how they rate you.,589e3ae79bf8,same as X4D4DE0
+X4D59E0,Surveying residents' views costs money and takes time. It lets you hear what residents think and find out how they rate you.,589e3ae79bf8,same as X4D4DE0
+X4D5DE8,The Watch Window shows information about the watch pins you have placed.,aa9be36f3c98,
+X4D61E8,The Watch Window shows information about the watch pins you have placed.,aa9be36f3c98,same as X4D5DE8
+X4D65E8,The Watch Window shows information about the watch pins you have placed.,aa9be36f3c98,same as X4D5DE8
+X4D69E8,The Watch Window shows information about the watch pins you have placed.,aa9be36f3c98,same as X4D5DE8
+X4D6DF0,"Here you can see the wildlife found in this area, as well as species recorded here in the past. If none are shown, please carry out a wildlife survey.",24c14fe2e697,
+X4D71F0,"Here you can see the animals found in this area, as well as those recorded here in the past. If none are shown, please carry out a wildlife survey.",24c14fe2e697,same as X4D6DF0
+X4D75F0,"Here you can see the animals found in this area, as well as those recorded here in the past. If none are shown, please carry out a wildlife survey.",24c14fe2e697,same as X4D6DF0
+X4D79F0,"Here you can see the animals found in this area, as well as those recorded here in the past. If none are shown, please carry out a wildlife survey.",24c14fe2e697,same as X4D6DF0
+X4D7DF8,The wildlife survey is complete.,96f83e52e56d,
+X4D81F8,The wildlife survey is complete.,96f83e52e56d,same as X4D7DF8
+X4D85F8,The wildlife survey is complete.,96f83e52e56d,same as X4D7DF8
+X4D89F8,The wildlife survey is complete.,96f83e52e56d,same as X4D7DF8
+X4D8E00,"Unfortunately, no wildlife was found.",18434891a5f3,
+X4D9200,"Unfortunately, no wildlife was found.",18434891a5f3,same as X4D8E00
+X4D9600,"Unfortunately, no wildlife was found.",18434891a5f3,same as X4D8E00
+X4D9A00,"Unfortunately, no wildlife was found.",18434891a5f3,same as X4D8E00
+X4D9E08,The Residents' Views Survey is complete.,1b3a07b5c2b6,
+X4DA208,The Residents' Views Survey is complete.,1b3a07b5c2b6,same as X4D9E08
+X4DA608,The Residents' Views Survey is complete.,1b3a07b5c2b6,same as X4D9E08
+X4DAA08,The Residents' Views Survey is complete.,1b3a07b5c2b6,same as X4D9E08
+X4DAE10,Your budget has increased! It seems your work has been recognized.,8ef7dea20bfb,
+X4DB210,Your budget has increased! It seems your work has been recognized.,8ef7dea20bfb,same as X4DAE10
+X4DB610,Your budget has increased! It seems your work has been recognized.,8ef7dea20bfb,same as X4DAE10
+X4DBA10,Your budget has increased! It seems your work has been recognized.,8ef7dea20bfb,same as X4DAE10
+X4DBE18,Your budget has been cut. It seems your work isn't being well received.,f3514ad139bb,
+X4DC218,Your budget has been cut. It seems your work isn't being well received.,f3514ad139bb,same as X4DBE18
+X4DC618,Your budget has been cut. It seems your work isn't being well received.,f3514ad139bb,same as X4DBE18
+X4DCA18,Your budget has been cut. It seems your work isn't being well received.,f3514ad139bb,same as X4DBE18
+X4DCE20,No residents' views could be gathered. It seems people weren't very interested in the survey.,0a5339ac699b,
+X4DD220,No residents' views could be gathered. It seems people weren't very interested in the survey.,0a5339ac699b,same as X4DCE20
+X4DD620,No residents' views could be gathered. It seems people weren't very interested in the survey.,0a5339ac699b,same as X4DCE20
+X4DDA20,No residents' views could be gathered. It seems people weren't very interested in the survey.,0a5339ac699b,same as X4DCE20
+X4DDE28,River water will now be diverted into the retarding basin. That should prevent a flood.,a1edd3fd54a2,
+X4DE228,River water will now be diverted into the retarding basin. That should prevent a flood.,a1edd3fd54a2,same as X4DDE28
+X4DE628,River water will now be diverted into the retarding basin. That should prevent a flood.,a1edd3fd54a2,same as X4DDE28
+X4DEA28,River water will now be diverted into the retarding basin. That should prevent a flood.,a1edd3fd54a2,same as X4DDE28
+X4DEE30,The floodway has prevented a flood.,f650fe99e9e6,
+X4DF230,The floodway has prevented a flood.,f650fe99e9e6,same as X4DEE30
+X4DF630,The floodway has prevented a flood.,f650fe99e9e6,same as X4DEE30
+X4DFA30,The floodway has prevented a flood.,f650fe99e9e6,same as X4DEE30
+X4DFE38,Oh no! A levee has been breached!,f1998308c561,
+X4E0238,Oh no! A levee has been breached!,f1998308c561,same as X4DFE38
+X4E0638,Oh no! A levee has been breached!,f1998308c561,same as X4DFE38
+X4E0A38,Oh no! A levee has been breached!,f1998308c561,same as X4DFE38
+X4E2240,Accountant's Message,5c6008cfa731,
+X4E2250,Engineer's Message,425947e414f9,
+X4E2260,Resident's Message,22e3da8e2b8b,
+X4E226C,Advisor's Message,e4990141993a,
+X4E22EC,The fish ladder is complete.,ffd7552902b5,
+X4E2304,There are not enough funds to build the dam. Construction has been suspended for now.,d6e8445ca2ae,
+X4E24E0,Not enough timers are available.\nPlease close other programs.,3504fcaeb924,
+X4E251C,Sound effects couldn't be started: no working sound device was found.\nThe game will run without sound. Connect speakers or headphones and restart the game to hear it.,0f395467b409,"EN edition: reworded (no player has 'DirectX settings' today); shown when DirectSound can't start, usually no audio device"
+X4E255C,Could not load the sound effect files.,31a1a8cad601,
+X4E258C,Please insert the CD-ROM.,da49e01b2960,
+X4E25B4,Info Bar,88be3c132925,
+X4E25C4,Toolbar,728ade4352c4,
+X4E25E0,: -- Empty --,9b71355f2338,
+X4E2710,%-32s  %4d/%02d/%02d,bfbe4147f577,"Save slot line; JP %2d changed to %02d (zero-padded, deliberate)."
+X4E2738,Invalid game data format.,d37ae320c4ef,
+X4E2758,Failed to load the game data.,9a6070f5cb81,
+X4E27A0,Watch Window,67f23050ff70,
+X4E27AC,Watch Toolbar,cdad06d1cb8b,
+X4E27B8,Average,a0a0c50f53df,
+X4E27C0,Cheap,33cd91ff2688,
+X4E27C8,Very cheap,ec5061afa209,
+X4E27D4,None,1a2e920ba7c6,Used for costs and creature counts.
+X4E27DC,Crowded,07afbe3716c6,"Watch Window population value (lit. very many): None / Few / Many / Crowded. 'Abundant' overlapped the 'Population' label (row is ~96 px, see build.apply_watch_values)"
+X4E27E8,Many,dd99adc12245,
+X4E27F0,Few,83f0f64b4403,
+X4E27F8,None,d56865b62ad8,
+X4E2800,Very high,37d8e6e7b45d,
+X4E280C,High,e9d57f21b007,
+X4E2814,Low,c022ef791faa,
+X4E281C,Very low,1bfc8c902f8e,
+X4E2828,Dry,bb66c8c037d8,Watch window water level value; 'No water' overlapped the 'Water level' label (bitmap 268)
+X4E2834,Clean,2b8c515b4475,
+X4E283C,Average,3331664a4468,
+X4E2844,Dirty,78fbb51d499a,
+X4E284C,Filthy,4e853feee54d,Watch window environment value (lit. very dirty); 'Very dirty' overlapped the 'Environment' label (bitmap 268)
+X4E2B7C, responses,04d7e6fc2cc7,Counter (ken) after the questionnaire total (number of responses); formatter drops the s for 1.
+X4E2B80,%d/%02d/%02d,efdaaadd7678,Questionnaire result date; zero-padded to match the other dates.
+X4E2B90, days,15917f3b3261,Counter (days) appended to a number; leading space assumed.
+X4E2B9C,%d%% (%d),206ed2629a0d,Percent of residents (count of responses).
+X4E2BA8,Could not load the file: %s,1d1a78fce965,
+X4E2BDC,%s yen,54f5aed6dcc1,
+X4E2BE4,%4d0000,96d60cd6150b,Value is in units of 10^4; appending 0000 yields the exact number (no commas). Formatter to be replaced by code.
+X4E2BEC,%4d%04d0000,6dd42c83c722,oku + %04d man: digits concatenated + 0000 give the exact number. Formatter to be replaced by code.
+X4E2BF8,%4d%04d%04d0000,828d4ab8ef48,cho/oku/man concatenated + 0000 give the exact number. Formatter to be replaced by code.
+X4E2C80,Confirmed,1f12f1d2e9de,
+X4E2D00,Motoseiryu River,a0e267947a3c,
+X4E2D0C,Ranran River,9eb24dbbb6bc,
+X4E2D14,Daishizen River,1cef263050df,Romanized: Daishizen = great nature.
+X4E2D20,Keihin River,7d8af4b604ca,
+X4E2D28,Motoseiryu City,35289f95d576,
+X4E2D34,Nagaru City,a545fda0a2b6,
+X4E2D3C,Daishizen City,28892b260bd4,Romanized: Daishizen = great nature.
+X4E2D48,Keihin City,76e96ac20ae0,
+X4E2D88,Amphibians,cdd3cb44238e,
+X4E2D90,Reptiles,7d5ed4798158,
+X4E2D98,Fish,4f655afe950c,
+X4E2DA0,Birds,d4a400514aa6,
+X4E2DA8,Mammals,85bc47f5902e,
+X4E2DB0,Show all,f7296b27ad87,
+X4E2DBC,Last seen,c16c453aca72,
+X4E2DC8,Date found,f5c03e793b40,
+X4E2DD0,Count,f2af88c4379f,
+X4E2DD8,Name,d54d12f95c41,
+X4E2E00,%4d,c7c8c1b744f3,"Wildlife guide Count value; the label already says Count, so no counter word (avoids '1 birds')"
+X4E2E08,%4d,f8d2ee023860,Wildlife guide Count value for fish and other animals; see X4E2E00
+X4E2E70,Remove,1f9e3911589f,
+X4E2E7C,Upgrade,5f26ba49345d,
+X4E2F50,The water tastes great!,01417828d53f,
+X4E3780,There are not enough funds to build the floodway. Construction has been suspended for now.,65376f045701,
+X4E3860,Medium,0869071c92c0,
+X4E38F8,Undefined,5f21398d3d30,
+X4E3900,No real complaints,baf4af864857,
+X4E3910,Fed up with floods,9710bf94833a,
+X4E3924,Need flood control,ceac122f8b4e,
+X4E3938,Do something about floods,d86f06d66ce6,
+X4E3950,Floods worry me,638abc34d2b1,
+X4E3960,We need water,54ee9cf90ffb,
+X4E3974,No water!,eb431383710e,
+X4E3980,A hard place to live,c92320c65f83,
+X4E398C,It's inconvenient here,5a512a02c8ef,
+X4E3998,We want places to play,e16dcd1673c9,
+X4E39AC,Not enough places to play,46dd03bbadb7,
+X4E39C0,Not much nature,648351d1c5de,
+X4E39D0,We want more nature,f8b8ccdc4860,
+X4E39E4,Crowded and noisy,942fafbc503c,
+X4E39F8,Not enough sunlight,a91f6a6ee061,
+X4E3A08,The area's dirty,ecb7475eba31,
+X4E3A1C,The water's dirty,5bb9b8901c01,
+X4E3A28,Safe even if disaster strikes,b27df1017a39,
+X4E3A44,Safe to live here,3a87fed1c476,
+X4E3A54,A good place to live,9243c41de64e,
+X4E3A60,It's convenient here,6cdaf5459887,
+X4E3A6C,Nice places to play,29146c40de74,
+X4E3A84,It's fun here,4bfcc646bf26,
+X4E3A8C,Peaceful and pleasant,d15e97f42ce3,
+X4E3AA0,Plenty of nature,710406ec4382,
+X4E3AB4,Quiet and comfortable,b5b8d209b306,
+X4E3AC8,The air's fresh,4cd8f312edd0,
+X4E3AD8,The area's clean,f3064ffaa3e2,
+X4E3AF0,The water's clean,6b06cdf68ab1,
+X4E3B18,Let's build a great\r\nriver town together.\r\nNice to meet you!,2c40e6ad4e5d,
+X4E3F9C,Map Window,d374facd3b05,
+X4E3FA8,Visual Toolbar,5e5ba79c5a1a,

@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Player's guide
+    url: https://github.com/ShinTP-T/river-ty-town-english/blob/main/docs/GUIDE.md
+    about: Quick start, every window and facility explained, strategy for each map.

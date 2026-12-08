@@ -1,0 +1,31 @@
+# Game data and anything derived from it never goes in git
+work/
+build/
+dist/
+*.img
+*.bin
+*.iso
+*.cue
+*.ccd
+*.wav
+*.bmp
+*.til
+*.dat
+*.hlp
+*.exe
+*.dll
+__pycache__/
+*.pyc
+
+# disc images and game-derived outputs (never published)
+*.mdf
+*.mds
+*.nrg
+*.png
+!docs/media/*.png
+*.jpg
+*.gid
+*.cnt
+*.htm
+*.manifest
+*.ico

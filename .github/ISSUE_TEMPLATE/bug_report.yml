@@ -1,0 +1,56 @@
+name: Bug report
+description: Something in the English edition looks wrong, is untranslated, or doesn't work.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve the English edition. Before you report:
+        - **No music?** Music needs a disc image with the CD audio tracks (.img/.ccd or .bin/.cue). See **Installing** in the README.
+        - **Windows blocked Setup?** If it says "Windows protected your PC", click **More info**, then **Run anyway**. If there is no "Run anyway", Smart App Control is on: see **Troubleshooting** in the README.
+        - **The game crashed when loading or starting a new game?** If a "... has disappeared" picture message was open, that is a bug in the original 1997 game: close the message first. See [Bugs in the original game](https://github.com/ShinTP-T/river-ty-town-english/blob/main/docs/ORIGINAL_BUGS.md).
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of problem?
+      options:
+        - Untranslated, wrong or awkward text
+        - Text cut off or overlapping
+        - Picture or display problem
+        - Setup or uninstall problem
+        - No music or sound
+        - The game crashes or freezes
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Where in the game (menu, window, message) and what you saw. A screenshot helps a lot.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: input
+    id: source
+    attributes:
+      label: What did you install from?
+      placeholder: e.g. .img/.ccd disc image, .bin/.cue, .iso, CD in a drive, copied folder
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version and display scaling
+      placeholder: e.g. Windows 11, 125%
+  - type: input
+    id: version
+    attributes:
+      label: English edition version
+      placeholder: e.g. 1.0.0 (shown in Setup and in Windows Settings > Apps)
+  - type: textarea
+    id: log
+    attributes:
+      label: Setup log (for Setup problems)
+      description: Attach the newest "Setup Log ....txt" from your Temp folder (type %TEMP% in the File Explorer address bar to open it).

@@ -1,0 +1,426 @@
+id,en,jp_sha1,notes
+H001.t,Before You Play,fb0020ec421c,topic title
+H002.t,Introduction,46a7f4db6a6b,topic title; under H001.t
+H002.p0,Thank you for purchasing River-ty Town. This online help contains the information you need to enjoy the game. Refer to it whenever you need to know how to do something during play.,4397afb21e6e,
+H003.t,System Requirements,38491b2608a5,topic title; under H001.t
+H003.p0,River-ty Town is designed to run on the following system. [English edition note: The English edition runs on Windows 10 and 11; see the README on the project's GitHub page.],37f0575afa16,
+H003.p1,**Operating system**,801c865424a0,bullet item
+H003.p2,Japanese Microsoft Windows 95,7d28085dddbe,
+H003.p3,"Note: This game runs only on the Japanese version of Microsoft Windows 95. Wherever this product refers to ""Windows 95,"" it means the Japanese version of Microsoft Windows 95. [English edition note: This fan edition is patched to run on current versions of Windows.]",1bf591c3fd15,note (*); EN edition note
+H003.p4,**CPU**,520e38f98651,bullet item
+H003.p5,Pentium 100 MHz or faster (Pentium 133 MHz or faster recommended),a808fd6be3a0,
+H003.p6,**Memory**,200e801a90a6,bullet item
+H003.p7,16 MB or more (24 MB or more recommended),2bca4fd77e5f,
+H003.p8,**Hard disk**,beb07f57eb27,bullet item
+H003.p9,A hard disk drive with at least 35 MB of free space on a single partition,a61aa2525bec,
+H003.p10,"35 MB = 35,840 KB = 36,700,160 bytes",a159cbc3472f,
+H003.p11,"""Free space"" here means the free space on one partition (drive) of the hard disk, not the free space on the disk as a whole.",91a48e982478,
+H003.p12,"If your hard disk is divided into several drives, the drive you install to must have at least 35 MB free.",879ced38e27b,
+H003.p13,**Display adapter and monitor**,4a9711f6ce69,bullet item
+H003.p14,A graphics card and SVGA monitor capable of displaying 256 or more colors at a resolution of 800 x 600 or higher,0b77d4655f29,
+H003.p15,**CD-ROM drive**,fa4c5888522c,bullet item
+H003.p16,A double-speed (2x) or faster CD-ROM drive (4x or faster recommended),1d62768f957b,
+H003.p17,**Keyboard**,8c525e18658c,bullet item
+H003.p18,"The keyboard supplied with your computer, or equivalent",174c6e787eb4,
+H003.p19,**Mouse**,13ef41ecd481,bullet item
+H003.p20,A Windows 95-compatible mouse,4690f0dcf2cd,
+H003.p21,**Sound card**,da8d980722c5,bullet item
+H003.p22,A sound card compatible with the operating system above,97701fddfbf9,
+H004.t,Installation,5da1515b774c,topic title
+H005.t,Before You Install,f8145a491ee4,topic title; under H004.t
+H005.p0,"To play the game, you must install some files from the CD-ROM to your hard disk and change some Windows 95 settings. The startup program included with the game does all of this for you automatically. [English edition note: The English edition is installed by its own installer from your original disc or a disc image. The installation steps in this help describe the original Japanese release.]",a3f635b13d77,EN edition note
+H005.p1,"Before you run the startup program, be sure to check the following points. For how to check or change these settings, see your Windows 95 manual.",42fb36dc1293,
+H005.p2,- Set the screen resolution to 800 x 600 or higher.,0310014158f2,bullet item
+H005.p3,- Set the color palette to 256 colors or more.,af58a5dcfaea,bullet item
+H005.p4,- Close all running applications.,da702ee22ea4,bullet item
+H005.p5,- Turn off your screen saver.,38587aa580dd,bullet item
+H005.p6,"- In Display Properties, set the font size to ""Small Fonts.""",5d65d78c2940,bullet item
+H005.p7,"Note: If you use the installation program incorrectly or do not follow the correct steps, existing programs or data could be lost. We cannot accept responsibility for any such loss, so we recommend that you back up important files before you begin.",41b64a56f9f7,note (*)
+H006.t,How to Install,20269233d976,topic title; under H004.t
+H006.p0,"(1) Turn on your peripherals (monitor, hard disk, and so on) first, then your computer, and start Windows 95.",1ec7767a4543,numbered step
+H006.p1,(2) Insert the River-ty Town CD-ROM into the drive. The startup program starts automatically.,6c78d8f39bc8,numbered step
+H006.p2,"(3) When a window with three buttons, **Install**, **Uninstall**, and **Cancel**, appears, click **Install**.",cfaf575e7c0a,numbered step
+H006.p4,"Note: If the startup program does not start automatically, double-click **My Computer** on the desktop, then double-click the CD-ROM drive icon inside it.",e910fa79c7ef,follows a screenshot (dropped); note (*)
+H006.p5,(4) Read the message and click **OK**.,89e504176fd1,numbered step
+H006.p6,"(5) The drive and folder the game will be installed to are shown. Change them if you need to, although in most cases there is no need.",783ee743bcae,numbered step
+H006.p7,"If **Install DirectX** is checked, DirectX 3 is installed at the same time. The game cannot play sound effects unless DirectX 3 is installed. However, some computers do not support DirectX 3, and installing it on such a computer can cause problems, so make sure your computer supports it before you install it. [English edition note: The English edition does not need DirectX.]",2f13336f5db7,EN edition note
+H006.p8,Check the settings and click **OK** to begin the installation.,dc8e5ac5887b,
+H006.p10,"(6) When the installation is complete, an **Artdink** folder is created under **Programs** on the **Start** menu, containing the shortcuts **River-ty Town**, **River-ty Town UNINSTALL**, and **River-ty Town Help**.",19d1c954c155,follows a screenshot (dropped); numbered step
+H006.p12,"Once the game is installed on your hard disk, you can start it by inserting the River-ty Town CD-ROM and clicking the **Start** button in the startup program.",cbe944aeda31,follows a screenshot (dropped)
+H006.p14,Note: The River-ty Town CD-ROM must always be in the drive when you start the game. [English edition note: The English edition does not need the disc in the drive.],dd7ce3a0bd61,follows a screenshot (dropped); note (*); EN edition note
+H007.t,Uninstalling the Game,01877848e2f4,topic title; under H004.t
+H007.p0,Insert the River-ty Town CD-ROM into the drive and click the **Uninstall** button in the startup program. The installed files are deleted from your hard disk and your system settings are restored.,77395e19eb66,
+H007.p2,You can also uninstall the game by opening the **Artdink** folder under **Programs** on the **Start** menu and running **River-ty Town UNINSTALL**. [English edition note: Uninstall the English edition from Settings > Apps in Windows.],a6a7f4764ec9,follows a screenshot (dropped); EN edition note
+H008.t,About the Game,1617d5f5004f,topic title
+H009.t,Game Overview,9908edd3e3a3,topic title; under H008.t
+H009.p0,"Water and air are essential to human life, and since ancient times people have settled near rivers. We must never forget how closely the management of rivers has shaped the way communities grow. In the early stages, canals supply water for farming and everyday use; as the population grows, weirs are strengthened and water mains are laid. Once a region is developed enough, it may even need sewage treatment plants.",4252925b1635,
+H009.p1,"Yet water has also brought disaster. Retarding basins and flood control dams are built to guard against forces of nature beyond human control, such as heavy rain and drought.",d33e182697b0,
+H009.p2,"In this simulation game, you develop a region through water supply and flood control projects like these. A peaceful farming village surrounded by nature, an industrial district with complete water and sewer service, a residential area with a rich natural waterfront -- what kind of region yours becomes is up to you.",7e8ce5f47d51,
+H009.p4,(Picture: An example of a developed region),af0dff76ac01,follows a screenshot (dropped); bullet item
+H010.t,Water Supply and Flood Control,56dfe6e189f8,topic title; under H008.t
+H010.p0,One goal of the game is to improve the water environment and create a region where residents can live in safety. Water projects fall into two broad groups: water supply projects and flood control projects.,cab8c2ef859d,
+H010.p1,"Water supply projects deliver a steady supply of water for homes, farms, and industry, helping the region grow. In the game, building a canal or a water treatment plant is water supply work.",48400de33864,"jumps to H028.t, H029.t"
+H010.p3,(Picture: Building a canal for a steady water supply),bbb713c0ae7d,follows a screenshot (dropped); bullet item
+H010.p4,"Flood control projects are measures to prevent floods and other water-related disasters. Left in its natural state, a river will overflow its banks when a typhoon or other storm brings torrential rain. In the game, you will need to build levees and retarding basins to prepare for floods.",ccd335b9fae9,"jumps to H036.t, H032.t"
+H010.p6,(Picture: A levee built along the riverbank),cdbbd71c0d12,follows a screenshot (dropped); bullet item
+H011.t,New Needs as the Region Grows,2e3964ec5c77,topic title; under H008.t
+H011.p0,"Once your water supply and flood control projects are on a stable footing, the region develops and the population grows. Crowded neighborhoods and factories then begin to discharge wastewater, which flows from factories and other sources of pollution into the canals and rivers downstream. Residents near polluted areas who can no longer stand the foul smell move away to other regions. To keep the region growing, you will need to deal with this pollution too, for example by building a purification facility.",319c190a16fa,jumps to H030.t
+H011.p2,(Picture: Building a purification facility to remove water pollution),1cd40d8bfd87,follows a screenshot (dropped); bullet item
+H011.p3,"Development also damages nature, for example when forests are cut down. The loss of nature not only robs wildlife of its habitat but can also cause disasters.",2ff86fe390bb,
+H011.p4,"Forests hold a great deal of water and help prevent floods. Wetlands and rice paddies along a river can also temporarily hold water that overflows from the river during a flood, keeping the flood from spreading. In developed urban areas, these natural flood defenses no longer work.",bc35a6ae44da,
+H011.p5,A disaster in a developed area can do enormous damage and disrupt life across the region. That is why you will need measures such as retarding basins and tree planting.,1c6d99cec778,"jumps to H032.t, H034.t"
+H011.p7,(Picture: A flood strikes the city),452b3ccc264e,follows a screenshot (dropped); bullet item
+H012.t,Living with Nature,cbf7696a9395,topic title; under H008.t
+H012.p0,"To develop the region, you must build all kinds of flood control and water supply facilities. At the same time, though, these facilities destroy the rich natural environment of the waterside. If you think only of human interests, the creatures that live there may even die out. Would a region where no wildlife can survive really be a pleasant place for its residents to live? Living in harmony with nature is one of the challenges of your job. Environmental measures are expensive and bring no short-term benefits. Whether you carry them out or not is entirely up to you.",c601ddb2360d,
+H012.p2,"(Picture: As nature is destroyed, wildlife disappears)",67addcf0a38f,follows a screenshot (dropped); bullet item
+H013.t,How to Play,673f77a697d9,topic title
+H014.t,Starting a Game,be60287021b1,topic title; under H013.t
+H015.t,The Startup Screen,21bbffd4f8c2,topic title; under H013.t > H014.t
+H015.p0,"When you start the game, the **Startup** window opens. Click **New Game** to open the **New Game** window, where you choose a map and start a new game. Click **Load Game** to open the **Load Game** window, where you can resume a saved game. These work the same way as the commands on the File menu.",dac0432530de,jumps to H025.t
+H015.p1,"Note: If you click **Show this window next time** to clear its check box, the **Startup** window will no longer appear when you start the game.",a6fbd2a5ee50,note (*)
+H015.p3,(Picture: The Startup window),5eca6f8c66be,follows a screenshot (dropped); bullet item
+H016.t,Choosing a Map,1293094c4c29,topic title; under H013.t > H014.t
+H016.p0,"When you start a new game, you first choose the map you want to play. There are four maps, each with its own terrain and starting conditions.",465a6f365e88,
+H016.p2,"(Picture: Click the map you want to play, then click **Start**)",3f4b1a96c621,follows a screenshot (dropped); bullet item
+H017.t,Choosing an Advisor,bb5108e143b6,topic title; under H013.t > H014.t
+H017.p0,"Next, choose an advisor, who will give you hints as you play. There are four advisors to choose from. Click **Next >** to see the next advisor, or **< Back** to see the previous one. When you have made your choice, click **Select**.",f3414de69aee,
+H017.p2,(Picture: Choose an advisor and click **Select**),50621d171a1c,follows a screenshot (dropped); bullet item
+H018.t,The Game Screen,bcc48cb78b43,topic title; under H013.t > H014.t
+H018.p0,"When you start a new game, the game screen appears. The parts of this screen are explained below.",b87296946879,
+H018.p2,(Picture: The game screen at the start of a game),f46392ee4d45,follows a screenshot (dropped); bullet item
+H019.t,The Toolbar,bedcd77134c7,"topic title; under H013.t > H014.t > H018.t; screen-part topic; ""The"" distinguishes it from the View menu command topic"
+H019.p0,"The most frequently used menu commands are also available as buttons on the toolbar, so you can carry them out with a single click. For a list of these buttons, see Toolbar under the View menu.",19010211049a,jumps to H105.t
+H020.t,The Map Window,7400c29a13b5,"topic title; under H013.t > H014.t > H018.t; screen-part topic; ""The"" distinguishes it from the View menu command topic"
+H020.p0,The Map window shows the region you are developing. You can open up to four Map windows and look at different areas at the same time.,0a1f29b55643,
+H020.p1,"Every change in the region, such as the growth of cities and population, appears in the Map window. When you build or remove a facility, you also click in the Map window to choose the location. To move the area shown in the Map window, drag the scroll bars.",9d2abab3ad0d,
+H020.p2,"The Map window's toolbar lets you place watch pins, center the view on them, zoom in and out, and more. For details, see Map Window.",0df218fd01dc,jumps to H062.t
+H021.t,The Menu Bar,a991e2a5dbcb,topic title; under H013.t > H014.t > H018.t; screen-part topic
+H021.p0,"Click an item on the menu bar to open its menu and choose a command. You do almost everything in the game, such as building facilities, with these commands. For details, see Menu Commands.",fa6ab1300848,jumps to H023.t
+H022.t,The Info Bar,23052399dc98,"topic title; under H013.t > H014.t > H018.t; screen-part topic; ""The"" distinguishes it from the View menu command topic"
+H022.p0,"This bar shows your remaining budget, the date, and the weather. For details, see Info Bar.",a5ebf0f2383c,jumps to H123.t
+H023.t,Menu Commands,b7c19a61ee02,topic title; under H013.t
+H024.t,About Menu Commands,be3877d7bd58,topic title; under H013.t > H023.t
+H024.p0,"Click an item on the menu bar to show its menu commands. To carry out a command, click it in the menu.",16f1321a0fdc,
+H024.p1,"Note: Some commands cannot be used in certain situations. These commands are grayed out and cannot be clicked. Also, while a command's window is open, you cannot do anything else until you close it.",7e3c15a5c636,note (*)
+H024.p3,(Picture: Click a menu name to show its commands),ad6f4ba372bf,follows a screenshot (dropped); bullet item
+H025.t,File Menu,f0047e02adfb,topic title; under H013.t > H023.t
+H025.p0,**New Game**,4edd1ada9bdc,bullet item
+H025.p1,Starts a new game. The **New Game** window opens so that you can choose the map to play.,6f93ef50d258,
+H025.p2,**Save**,49f16ec5ffd9,bullet item
+H025.p3,"Opens the **Save Game** window so that you can save the current game. Save slots 00 to 15 are shown; click a slot to select it, then click **OK**. If you choose a slot that already holds a saved game, it is overwritten.",b6e12fbaf904,
+H025.p4,**Open**,01cff6103d85,bullet item
+H025.p5,"Loads a saved game so that you can continue it. Click the slot you want to load, then click **OK**. Loading a game closes the game in progress, so a message first gives you the chance to save it.",d3faed853b1a,
+H025.p6,**Fill In Questionnaire**,15f27ede2814,bullet item
+H025.p7,"This command exports your game data so that you can take part in the questionnaire survey conducted by the Foundation of River and Watershed Environment Management. Various statistics from your game (such as the number of facilities built, the number of species found, and how polluted the river is) are saved as a text file on your hard disk or a floppy disk. For how to take part, see the guidebook. [English edition note: The 1997 questionnaire campaign ended long ago.]",0351a1c378ce,EN edition note; foundation name translated literally (Kasen Kankyo Kanri Zaidan)
+H025.p8,"1. Once 10 years have passed in the game, you can choose the **Fill In Questionnaire** command on the **File** menu.",a9697a6b0aab,
+H025.p9,"2. Open the saved game you want to submit, then choose **Fill In Questionnaire** from the **File** menu.",f1a1480bc97c,
+H025.p10,"3. Insert a floppy disk into the drive. If you do not insert a floppy disk, the data is saved to your hard disk. [English edition note: Modern PCs rarely have a floppy drive; choose a folder on your hard disk.]",93fef962d96b,
+H025.p11,"4. Fill in each item of the questionnaire in the window that appears, then click **Done** to save the data.",06bd6628c470,
+H025.p12,"Note: For **Serial number**, enter the number printed on the serial number card that came with the game.",b27d3947c369,note (*)
+H025.p13,Note: You cannot click **Done** until you have filled in every item except **Comments**.,e4b8aba87bd4,note (*)
+H025.p14,**Exit**,71e72053ae5c,bullet item
+H025.p15,"Quits the game. If a game is in progress, a message first gives you the chance to save it.",1a4d456ffd59,
+H026.t,Build Menu,5f4fd0f59ee2,topic title; under H013.t > H023.t
+H027.t,About the Build Menu,73ea14fb9d00,topic title; under H013.t > H023.t > H026.t
+H027.p0,"These commands build flood control and water supply facilities. Building a facility costs money, and once it is built you must keep paying for its maintenance. Where there are already private homes, farmland, or the like, you cannot build unless the residents agree to move. You also cannot build on sloping ground between two levels of terrain.",b0e0b70521d9,
+H027.p1,**Important**,f08b55c42cfa,
+H027.p2,"With every Build command, you choose the location in the Map window, so be sure to open a Map window first (**View > Map Window**).",696ceb344b2c,jumps to H062.t
+H028.t,Canal,7565df9fcaf3,topic title; under H013.t > H023.t > H026.t
+H028.p0,"To build a canal, follow these steps.",7a8a9f89810e,
+H028.p1,**1. Choose a canal**,f674eb26935f,
+H028.p2,"There are two types of canal, which differ in strength and water supply capacity. In the **Build Canal** window, click the picture of the canal you want to build, then click **Build**.",56975c3d7f19,
+H028.p3,**2. Set the start point**,bad267e5ce4f,
+H028.p4,A canal can start at either of the following places:,fba074ba76de,
+H028.p5,- A spot next to the river where an intake weir can be built,0f166485098b,
+H028.p6,These spots are marked with white dots in the Map window.,da480cb78971,
+H028.p7,- A point on an existing canal where it can branch off,d22dd7f59f9e,
+H028.p8,These points are marked with yellow dots in the Map window.,179eb5d2ea16,
+H028.p9,**3. Build an intake weir (only when the canal starts at the river)**,c455dc513952,
+H028.p10,"Choose the intake weir to build. There are two types, which differ in water supply capacity, and you can also add a fish ladder to the weir. In the **Build Intake Weir** window, click the picture of the weir you want to build, then click **Build**.",c2d9c767197e,
+H028.p11,**4. Set waypoints**,94fb3031c02a,
+H028.p12,"Once you have built the intake weir or chosen a branch point on a canal, blue dots appear on the screen. Click a blue dot to plan the canal up to that point. New blue dots then appear beyond it, so you can extend the canal further. Keep setting waypoints this way until the planned canal is close to where you want it to end.",dcd1fcd23556,
+H028.p13,"Note: To cancel a waypoint you have set, right-click.",aef8993c4905,note (*)
+H028.p14,Note: A canal cannot run from low ground up to higher ground.,81aa40cbcc7a,note (*)
+H028.p15,**5. Set the end point and confirm**,f2a7b31e605d,
+H028.p16,A canal can end at either of the following places:,f2e66aa42658,
+H028.p17,- A spot next to the river (downstream of the intake weir only),ffc2794718da,
+H028.p18,- Another canal that it joins (only one fed by the same intake weir),5596855255e0,
+H028.p19,Places where the canal can end are marked with red dots in the Map window. Click a red dot to set the end point. The **Confirm Construction** window appears; click **Yes** to build the canal.,4813b0771044,
+H028.p20,"Note: While you are building a canal, the **Construction Info** window appears at the upper left or upper right of the Map window. It shows information such as how much farther you can extend the planned line.",8af3becfb98b,"note (*); JP ""visual window"" = the Map window view; translated as Map window"
+H028.p22,(Picture: A canal being planned),6dc53ed68ae5,follows a screenshot (dropped); bullet item
+H029.t,Water Treatment Plant,fc051ba44c9d,topic title; under H013.t > H023.t > H026.t
+H029.p0,"Builds a water treatment plant next to a canal. The plant extends the water supply area around it, which helps the surrounding land develop. Follow these steps.",30c473ac472b,
+H029.p1,**1. Choose a plant**,7299fc600b58,
+H029.p2,"In the **Build Water Treatment Plant** window, choose the type of plant to build.",662a3a37fe6d,
+H029.p3,**2. Choose the location**,ee1d337fcd65,
+H029.p4,"A water treatment plant can only be built next to a canal. White dots in the Map window mark the places where a plant can be built, and a grid under the cursor shows the space the plant needs. Move the cursor until every square of the grid contains a white dot, then click. Click **Yes** in the **Confirm Construction** window, and the plant is completed after a set construction period.",500061a6b8ba,
+H029.p6,(Picture: Position the grid so that every square contains a white dot),ac6d9db74c66,follows a screenshot (dropped); bullet item
+H030.t,Purification Facility,ed2da8bc15bd,topic title; under H013.t > H023.t > H026.t
+H030.p0,"Builds a purification facility next to the river or a canal. A purification facility removes some of the pollution from the water flowing down from upstream. There are two types, which differ in size and construction cost. To build one, follow the same steps as for a water treatment plant.",7fc10ddbb553,jumps to H029.t
+H030.p2,(Picture: A purification facility built next to the river or a canal),e6546d05d7a5,follows a screenshot (dropped); bullet item
+H031.t,Sewage Treatment Plant,dedf96f498a5,topic title; under H013.t > H023.t > H026.t
+H031.p0,"Builds a sewage treatment plant next to a canal. A sewage treatment plant collects and treats the wastewater from the homes, factories, and other buildings around it, reducing the amount of dirty water produced. It can also remove soil pollution, which a purification facility cannot do.",f96dd2be08f4,
+H031.p1,"There are two types, which differ in size and construction cost. You can place the plant vertically or horizontally to suit the site. To build one, follow the same steps as for a water treatment plant.",bd90afee6641,jumps to H029.t
+H031.p3,(Picture: A sewage treatment plant built next to a canal),3aecaa8cb270,follows a screenshot (dropped); bullet item
+H032.t,Retarding Basin,42557b40f85f,topic title; under H013.t > H023.t > H026.t
+H032.p0,"Land next to a river is always at risk of flooding. A retarding basin temporarily holds water that overflows from the river, which reduces flooding downstream of that point.",1a1ba7beadd9,
+H032.p1,"Depending on conditions, facilities that can be flooded without harm, such as sports grounds, may be built inside a retarding basin. The start point of a retarding basin must be next to the river. Apart from that, the steps are the same as in Building a Super Levee.",4215ad28076c,jumps to H039.t
+H032.p3,(Picture: A retarding basin along the river),5a6b0eee786f,follows a screenshot (dropped); bullet item
+H033.t,Nature Reserve,b25cf45103d7,topic title; under H013.t > H023.t > H026.t
+H033.p0,"No development takes place inside an area designated as a nature reserve, so you can protect places such as the habitats of rare wildlife. To designate a reserve, follow the same steps as in Building a Super Levee.",ffb920b02987,jumps to H039.t
+H033.p1,"Note: Once designated, a nature reserve can never be removed, so choose the area carefully.",7377c23f34fe,note (*)
+H033.p3,(Picture: An area designated as a nature reserve),38592bbf6ee2,follows a screenshot (dropped); bullet item
+H034.t,Tree Planting,407f61494ce3,topic title; under H013.t > H023.t > H026.t
+H034.p0,"When development clears the forests, the land holds less water and floods become more likely. Planting trees around a city lowers the chance of flooding there to some extent. The steps are the same as in Building a Super Levee. However, if the area you choose includes the river or facilities you have already built, trees are planted only on the rest of it.",eb2a04c6bc07,jumps to H039.t
+H034.p2,(Picture: An area planted with trees),b4ec4c426c0a,follows a screenshot (dropped); bullet item
+H035.t,Floating Island,7e6c91783aff,topic title; under H013.t > H023.t > H026.t
+H035.p0,Places a floating island on a dam reservoir. You cannot place a floating island until a dam has been built. A floating island helps restore wildlife habitat that was destroyed by the dam.,bd3a36f6265c,jumps to H045.t
+H035.p2,(Picture: A floating island on a dam reservoir),7867b295a039,follows a screenshot (dropped); bullet item
+H036.t,Levee,fe6dd1d4b105,topic title; under H013.t > H023.t > H026.t
+H037.t,About Levees,f79b5a678d4c,topic title; under H013.t > H023.t > H026.t > H036.t
+H037.p0,"A levee raises the ground it is built on, so the area is less likely to suffer flood damage. Levees can be built anywhere on land that is not too high, but they are usually built along riverbanks. There are two kinds, the ordinary **Levee** and the **Super Levee**. They differ slightly in how they are built and in how the land looks once they are built.",08412a4c871d,
+H037.p1,**Choosing a levee**,8b54c39cf345,
+H037.p2,"In the **Build Levee** window, click the picture of the levee you want to build.",c0286be1939c,
+H037.p3,- **Levee**: An ordinary levee that raises the ground along the riverbank.,8ef21225aba0,
+H037.p4,- **Super Levee**: A large structure that raises the ground over a wide area. Towns can even develop on top of a super levee.,b78f3bf36067,
+H037.p5,"Next, choose the revetment (bank protection) for the levee. There are three types: **Concrete**, **Eco-friendly**, and **None**. You can check the effect of each under **Construction Info**. When you have finished, click **Build**.",9d2b7d7bd2bc,
+H038.t,Building a Levee,11c0b8f3fabe,topic title; under H013.t > H023.t > H026.t > H036.t
+H038.p0,**1. Set the start point**,c535250fe870,
+H038.p1,Click a yellow dot on the riverbank in the Map window to make it the start point. The **Confirm End Point** window opens; click **No**.,d0aa49986ac8,
+H038.p2,**2. Set the end point**,f48423f361ea,
+H038.p3,"Click a blue dot on the riverbank, and a levee is planned along the river up to that point. Click **Yes** in the **Confirm Construction** window to build the levee.",0b43d9b4e4c9,
+H038.p4,"Note: If you set the start point on a white dot, or the end point on a red dot, you can set waypoints as you would for a canal and build the levee in straight lines. A straight levee can be up to 48 blocks long.",c6ef651de600,note (*); jumps to H028.t
+H038.p6,(Picture: A levee built along the riverbank),042993303938,follows a screenshot (dropped); bullet item
+H038.p8,(Picture: A levee built in straight lines using waypoints),6e828b78021f,follows a screenshot (dropped); bullet item
+H039.t,Building a Super Levee,9a0158b116e1,topic title; under H013.t > H023.t > H026.t > H036.t
+H039.p0,**1. Set the start point**,c535250fe870,
+H039.p1,"Click a white dot in the Map window to set the start point of the levee. To leave building mode, or to cancel a start point you have set, right-click.",acb75219d3a7,
+H039.p2,**2. Set the end point**,f48423f361ea,
+H039.p3,Click a red dot in the Map window. A super levee is built in the shape of a parallelogram whose diagonal runs from the start point to that point.,e5ca1e563af3,
+H039.p4,Note: You cannot build if the area includes the river or any facilities you have already built.,03785bedb24f,note (*)
+H039.p5,"Note: Towns can develop on a super levee once it is built. However, any private buildings inside the area are removed when the levee is built.",12d64122c363,note (*)
+H039.p7,(Picture: A super levee with a concrete revetment),fb5929b884d2,follows a screenshot (dropped); bullet item
+H040.t,Upgrade,b7d5ef636c22,topic title; under H013.t > H023.t > H026.t
+H041.t,About Upgrades,8fbb65f74f95,topic title; under H013.t > H023.t > H026.t > H040.t
+H041.p0,"If you chose a less effective type of facility when you built it, you can upgrade it to a more effective type.",58c069b758ee,
+H041.p1,"Seven kinds of facilities can be upgraded: intake weirs, canals, water treatment plants, sewage treatment plants, purification facilities, levees, and super levees.",500740a21812,
+H041.p2,"Note: For an intake weir, you can choose whether or not to add a fish ladder.",c4adc93794ab,note (*)
+H041.p3,"Note: For a levee or super levee, you can choose between two revetments: **Concrete** or **Eco-friendly**.",37467acc5785,note (*)
+H042.t,How to Upgrade,6b369184a0fa,topic title; under H013.t > H023.t > H026.t > H040.t
+H042.p0,"Just as when you build a super levee, set a start point and an end point for the area you want to upgrade. When you set the end point, blue panels appear on the facilities to be upgraded in the Map window, and the **Confirm Upgrade** window appears. Click **Yes** to upgrade the facilities inside the area. To leave upgrade mode, or to cancel a start point you have set, right-click.",5cfd58efd2c6,
+H042.p1,"Note: For levees and super levees, only the part inside the area is upgraded. Any other facility is upgraded as a whole if even part of it is inside the area.",b258f6cdde82,note (*)
+H042.p2,**Tip**,f08b55c42cfa,
+H042.p3,"If you right-click a facility in the Map window, a right-click menu with **Remove** and **Upgrade** appears. To upgrade one particular facility, right-click it and choose **Upgrade**. For levees and super levees, only the spot you right-clicked is upgraded; any other facility is upgraded as a whole.",fdd2a2b64863,jumps to H130.t
+H043.t,Remove,4713162eddad,topic title; under H013.t > H023.t > H026.t
+H043.p0,"You can remove facilities, for example when you want to redevelop an area that is already developed. Every facility you have placed on the map can be removed, except nature reserves. The steps are the same as in How to Upgrade: set a start point and an end point, and the facilities inside the area are removed. To remove one particular facility, right-click it and choose **Remove** from the right-click menu.",8f16ed191d9e,"jumps to H042.t, H130.t"
+H043.p1,"Note: For canals, levees, and super levees, only the part inside the area is removed. Any other facility is removed as a whole if even part of it is inside the area.",592a7876f6d3,note (*)
+H043.p2,Note: Dams and floodways built with the **Project** menu cannot be removed.,d64595499ae9,note (*)
+H043.p4,(Picture: Upgrade and Remove on the right-click menu),97c513a15691,follows a screenshot (dropped); bullet item
+H044.t,Project Menu,fa29b01885cc,topic title; under H013.t > H023.t
+H045.t,Dam,004147457450,topic title; under H013.t > H023.t > H044.t
+H045.p0,"Builds a dam on the map. A dam lets you control how much water is released into the river, so that you can deal with droughts and similar problems. Dams are built at fixed sites on the upper reaches of the river, so on maps of the middle or lower river, the dam you build may not be visible on the map.",871823e8ccb0,
+H045.p1,"You can choose a construction period of 5, 7, or 10 years. The construction cost is paid from the budget in a fixed amount every day, so the longer the period, the less you pay each day, and the more budget you have left for other projects. If your available budget runs low, you can also stop work temporarily. A dam can be fitted with a fish ladder to protect fish that swim upstream to spawn. You can also add the fish ladder after the dam is finished.",0ae95bba9040,
+H045.p2,"Once the dam is complete, the **Water Volume Control** window opens so that you can adjust how much water the dam stores. Raising the storage level before summer helps you prepare for water shortages in dry weather.",18b55877adbe,
+H045.p4,"(Picture: The Water Volume Control window, whose parts are explained above)",f0a5d39656ad,follows a screenshot (dropped); bullet item
+H046.t,Floodway,7d816e85bfb2,topic title; under H013.t > H023.t > H044.t
+H046.p0,"Builds a floodway on the river. A floodway is an artificial channel that carries excess water away from a flooding river, so building one reduces flood damage. A floodway is a very large structure, and each map has a fixed site where it can be built.",290e42ee4d22,
+H046.p2,(Picture: A floodway on the map),a8c588b77681,follows a screenshot (dropped); bullet item
+H047.t,Survey Menu,201987350a01,topic title; under H013.t > H023.t
+H048.t,Wildlife Survey,94aff7c4ce66,topic title; under H013.t > H023.t > H047.t; menu label is Wildlife...; titled after the dialog (D10507.t)
+H048.p0,Surveys the kinds and numbers of wildlife living in the region. You set the area to survey and other options in the **Wildlife Survey** window.,f41f4d5ac0af,
+H048.p1,The parts of the **Wildlife Survey** window are explained below.,acb5ee2429c8,
+H048.p3,"Creatures found in a survey are recorded in the Wildlife Guide, where you can look them up at any time.",cca8521e9f5c,follows a screenshot (dropped)
+H048.p4,"Some time after the survey begins, the results appear.",caa9da3331f3,
+H048.p6,(Picture: Wildlife found in a survey),5301b1cb3ae8,follows a screenshot (dropped); bullet item
+H049.p0,Shows a reduced view of the whole map. Drag across it to choose the area to survey. Areas you have already surveyed are shown in gray.,78518b5eac20,popup for a part of the picture in H048
+H050.p0,**Also survey previous areas**: Check this box to include the areas you surveyed before (unless you have cleared them) in this survey.,d728ae37499f,popup for a part of the picture in H048
+H051.p0,**Clear Selected Area**: Click to clear the survey area you have chosen.,d27bc513485d,popup for a part of the picture in H048
+H052.p0,**Survey Info**: Shows how long the survey will take and how much it will cost with the current settings.,fdaf0bb58f86,popup for a part of the picture in H048
+H053.p0,**Start Survey**: Click to start the survey.,a363874e2b50,popup for a part of the picture in H048
+H054.p0,**Cancel**: Click to close the window without carrying out a survey.,579a3ed51892,popup for a part of the picture in H048
+H055.p0,**Clear Previous Areas**: Click to clear the areas you surveyed before.,e7a93be83b41,popup for a part of the picture in H048
+H056.t,Residents' Views Survey,025d7a6ad766,topic title; under H013.t > H023.t > H047.t; menu label is Residents' Views...; titled after the dialog (D10518.t)
+H056.p0,Surveys residents across the whole map on what they think of how you are running the region. The parts of the **Residents' Views Survey** window are explained below.,8470a89d4e75,
+H056.p2,"Some time after the survey begins, the results appear.",caa9da3331f3,follows a screenshot (dropped)
+H056.p4,(Picture: Survey results),c83a13f64ade,follows a screenshot (dropped); bullet item
+H057.p0,"**Survey Info**: Shows the current total population, and how long the survey will take and how much it will cost.",94e29e97130f,popup for a part of the picture in H056
+H058.p0,"**Past Results**: Shows up to five past surveys, newest first. Older results are discarded. Blue shows opinions that support your policies, red shows critical ones, and green shows neutral ones.",dcb90f0c5bea,popup for a part of the picture in H056
+H059.p0,**Start Survey**: Click to start the survey.,a363874e2b50,popup for a part of the picture in H056
+H060.p0,**Cancel**: Click to close the window without carrying out a survey.,b3d48e4dc748,popup for a part of the picture in H056
+H061.t,View Menu,9e15d3da8f91,topic title; under H013.t > H023.t
+H062.t,Map Window,4fcd8b074583,topic title; under H013.t > H023.t > H061.t
+H062.p0,"Opens a Map window. You can open up to four Map windows. If four are already open, this command switches to each of them in turn.",1c6bc72a5865,"JP: with four open, the maps are switched in turn (exact behavior unverified)"
+H062.p1,The Map window's toolbar has buttons for the following functions.,188d1520d261,
+H062.p2,"**Link button**: Links the Overview Map window to this Map window. For how to use the overview map, see Overview Map.",3f95a8bcd212,follows a small button icon (picture dropped): say which button; jumps to H063.t
+H062.p3,"**Pin 1 to Pin 4 buttons**: Place or remove watch pins 1 to 4. Click a button, and the cursor in the Map window turns into a pin; click anywhere in the Map window to place the watch pin there. To remove a watch pin you have placed, click its button again. For how to use watch pins, see Watch Window.",5e3eea56e8fd,"follows a small button icon (picture dropped): say which button; jumps to H069.t; JP ""visual window"" = the Map window view; translated as Map window"
+H062.p4,"**Center buttons (pins 1 to 4)**: Center the Map window on watch pin 1, 2, 3, or 4. The buttons of pins that have not been placed are grayed out and cannot be clicked.",abcc753e68d0,follows a small button icon (picture dropped): say which button
+H062.p5,"**Zoom In and Zoom Out buttons**: Zoom the Map window in or out, in three steps.",222a07c33b2a,follows a small button icon (picture dropped): say which button
+H063.t,Overview Map,4250dd8dcfa1,topic title; under H013.t > H023.t > H061.t
+H063.p0,Opens the Overview Map window. The parts of the window are explained below.,7f3f894237eb,
+H064.p0,**Development**: Click to show the developed areas on the reduced map.,82c831d9d92b,popup for a part of the picture in H063
+H065.p0,**Normal**: Click to show the water supply area on the reduced map.,6c276cbba25b,popup for a part of the picture in H063; the Overview Map dialog buttons are Normal/Development/Pollution/Flooding (D10130); Normal's tooltip is the water supply area
+H066.p0,**Pollution**: Click to show the polluted areas on the reduced map.,4a5b9f92aeef,popup for a part of the picture in H063
+H067.p0,**Flooding**: Click to show the areas under floodwater on the reduced map.,9b3435609f8a,popup for a part of the picture in H063
+H068.p0,"Shows a reduced view of the whole map. When the overview map is linked to a Map window, the area shown in that Map window is outlined in yellow. You can move this area by clicking or dragging.",23a3562e17b8,popup for a part of the picture in H063
+H069.t,Watch Window,c3402ced63a9,topic title; under H013.t > H023.t > H061.t
+H069.p0,"Opens the Watch window, which shows conditions at the places where you have placed watch pins. The parts of the window are explained below.",315e04d900dd,
+H070.p0,Click to choose which watch pin to show. Watch pins that have not been placed cannot be clicked.,524e7020f29e,popup for a part of the picture in H069
+H071.p0,Shows a close-up of the location of the chosen watch pin.,b6d9614d7825,popup for a part of the picture in H069
+H072.p0,"Shows the environment, water level, population, land value, and approval rating at the location of the chosen watch pin.",dfe5291831a0,popup for a part of the picture in H069; watch window labels are in a picture; plain glossary words used
+H073.t,Info Window,52c126451603,topic title; under H013.t > H023.t > H061.t
+H073.p0,"The Info window shows information about the whole map, such as its population. The parts of the window are explained below.",1e21676cd9df,
+H073.p1,Note: You can change the city and river names by typing new ones on the keyboard.,46ab14345c48,note (*)
+H074.t,Budget Window,7d081c2f056b,topic title; under H013.t > H023.t > H061.t
+H074.p0,"The Budget window shows how this year's budget has been spent, among other things. In this game, the budget is renewed on April 1, the start of each fiscal year. No money is added to the budget until the next April 1, and any budget left over at the end of the year is not carried over. Think of each year's budget as separate.",d32453ce30d4,
+H074.p1,"Building facilities brings in no income as such, but if they raise the population or your approval rating, that affects the size of next year's budget.",cc128a303be2,
+H074.p2,The parts of the Budget window are explained below.,5f6ee62ee387,
+H075.p0,Shows the budgets for this year and last year.,b282933f37d5,popup for a part of the picture in H074
+H076.p0,"Shows how much has been spent so far this year on each kind of facility, divided into three kinds of expenses: construction, removal, and maintenance costs.",ef1d6530ec42,popup for a part of the picture in H074
+H077.p0,Shows the total spent on facilities.,a7e2a84445ef,popup for a part of the picture in H074
+H078.p0,Shows the total spent on surveys.,2bcd38013e17,popup for a part of the picture in H074
+H079.p0,Shows the total spent this year.,947096a92c15,popup for a part of the picture in H074
+H080.p0,Shows the budget still available.,d6dce0cbbfb0,popup for a part of the picture in H074
+H081.p0,Shows the name of the city in the region.,f5a07d5be486,popup for a part of the picture in H073
+H082.p0,Shows the name of the river that flows through the map.,c68205488982,popup for a part of the picture in H073
+H083.p0,"Shows the population of the whole map as a bar graph, week by week.",ba1d5691fa77,popup for a part of the picture in H073
+H084.p0,"Shows the rank of the whole region, such as **Village**, **Town**, or **Small city**, depending on how far it has developed.",cf2a7eac2c8e,popup for a part of the picture in H073
+H085.p0,Shows your remaining budget.,e01a06c8667f,popup for a part of the picture in H073
+H086.p0,"Shows the state of the region as a graph in six categories, labeled on the chart as **Population**, **Wildlife**, **Water** (water quality), **Approval** (approval rating), **Growth** (development), and **Safety** (flood safety).",460938306ff3,popup for a part of the picture in H073; names the six axes as labeled on the chart (bitmap 218)
+H087.t,Wildlife Guide,23e7549491c7,topic title; under H013.t > H023.t > H061.t
+H087.p0,The Wildlife Guide records information on the creatures you find with a wildlife survey (**Survey > Wildlife**). The parts of the guide are explained below.,3ce1c112c762,jumps to H048.t
+H087.p2,"Note: For creatures already found, populations are surveyed regularly around the area where they were found. If a population has dropped after some time has passed in the game, there may be a problem with the environment in that area. If nothing is done, in the worst case the creature will die out in that area.",dc65bdff5b34,follows a screenshot (dropped); note (*)
+H087.p3,"Note: For a creature that has died out in the area where it was found, **Last seen** is the date it was last confirmed living there.",03f533430ab6,note (*)
+H088.p0,Shows a photo of the creature.,f8139b0028cd,popup for a part of the picture in H087
+H089.p0,Shows a description of the creature.,1b7d436e21df,popup for a part of the picture in H087
+H090.p0,Shows its classification (**Order** and **Family**).,0842f0a3d752,popup for a part of the picture in H087
+H091.p0,Shows the date it was found and its population.,d87bb0a5c46e,popup for a part of the picture in H087
+H092.p0,"**Sort by**: Changes the order in which creatures appear in the Wildlife Guide. Click it to show four options: **Name**, **Count**, **Date found**, and **Last seen**. Click an option to sort the entries in that order.",9c75d37102d3,popup for a part of the picture in H087
+H093.p0,"**Category**: Sets which kinds of creatures are shown in the Wildlife Guide and the Wildlife List. Click it to show seven options: **Show all**, **Mammals**, **Birds**, **Fish**, **Reptiles**, **Amphibians**, and **Other**. Click an option to hide all creatures that do not belong to it. (Hidden creatures are still recorded in the guide.)",24439926dd3c,popup for a part of the picture in H087; jumps to H098.t
+H094.p0,**Next >**: Shows the next creature.,ae7c011d90a3,popup for a part of the picture in H087
+H095.p0,**< Back**: Shows the previous creature.,be361c9cb3d6,popup for a part of the picture in H087
+H096.p0,**Open List**: Opens the Wildlife List.,ebd853a98083,popup for a part of the picture in H087; jumps to H098.t
+H097.p0,**Close**: Closes the Wildlife Guide.,44ee4e0b077c,popup for a part of the picture in H087
+H098.t,Wildlife List,35012637d25f,topic title; under H013.t > H023.t > H061.t
+H098.p0,The Wildlife List lists the creatures recorded in the Wildlife Guide. Its columns are explained below.,d9002119cab0,
+H099.p0,**Name**: The creature's name.,0f432a277f0a,popup for a part of the picture in H098
+H100.p0,**Count**: Its current population.,f2af88c4379f,popup for a part of the picture in H098
+H101.p0,**Prev. count**: Its population at the time of the previous survey.,94e92111a297,popup for a part of the picture in H098
+H102.p0,**Found**: The date it was first found.,2d03c704fec1,popup for a part of the picture in H098
+H103.p0,"**Last seen**: For a creature that has died out in the region, the date it was last seen.",34bc88b98b4d,popup for a part of the picture in H098
+H104.p0,**Close**: Closes the Wildlife List.,359040fcb1eb,popup for a part of the picture in H098
+H105.t,Toolbar,cfb2475b9a15,topic title; under H013.t > H023.t > H061.t
+H105.p0,"Shows or hides the toolbar of the application window. When the menu item has a check mark, the toolbar is shown. Each toolbar button carries out a menu command, so you can run the command with one click, without opening a menu. The toolbar buttons are explained below.",8ec4d8b8ee12,
+H106.p0,Opens a Map window.,2471f079684a,popup for a part of the picture in H105; jumps to H062.t
+H107.p0,Opens the Overview Map window.,22cadb2adb41,popup for a part of the picture in H105; jumps to H063.t
+H108.p0,Opens the Watch window.,4ea48e4dbd6f,popup for a part of the picture in H105; jumps to H069.t
+H109.p0,Opens the Info window.,f95cb5a6dd1e,popup for a part of the picture in H105; jumps to H073.t
+H110.p0,Opens the Budget window.,432e1e4e815d,popup for a part of the picture in H105; jumps to H074.t
+H111.p0,Opens the Wildlife Guide.,caa6b8bddd6d,popup for a part of the picture in H105; jumps to H087.t
+H112.p0,Builds a canal.,5975707ed08e,popup for a part of the picture in H105; jumps to H028.t
+H113.p0,Builds a levee.,f25e5c15a561,popup for a part of the picture in H105; jumps to H036.t
+H114.p0,Builds a retarding basin.,f498b60a0205,popup for a part of the picture in H105; jumps to H032.t
+H115.p0,Builds a water treatment plant.,6240a8b64091,popup for a part of the picture in H105; jumps to H029.t
+H116.p0,Builds a purification facility.,a84fd6d4495d,popup for a part of the picture in H105; jumps to H030.t
+H117.p0,Builds a sewage treatment plant.,9ca730c2a70a,popup for a part of the picture in H105; jumps to H031.t
+H118.p0,Designates a nature reserve.,3ad8382eada4,popup for a part of the picture in H105; jumps to H033.t
+H119.p0,Plants trees.,ca72d7d82c47,popup for a part of the picture in H105; jumps to H034.t
+H120.p0,Upgrades a facility.,be20f182cc44,popup for a part of the picture in H105; jumps to H040.t
+H121.p0,Removes a facility.,bb43f5ad946c,popup for a part of the picture in H105; jumps to H043.t
+H122.p0,Opens this help (the same as **Help Topics** on the Help menu).,257f173b3d5b,popup for a part of the picture in H105; jumps to H129.t
+H123.t,Info Bar,31bbffd09a64,topic title; under H013.t > H023.t > H061.t
+H123.p0,"Shows or hides the info bar. The info bar shows your remaining budget, the date, and the weather. Its parts are explained below.",ba4d0abbb701,
+H124.p0,Shows your remaining budget.,90afdddcd72d,popup for a part of the picture in H123
+H125.p0,Shows the date.,d2aee2e6d770,popup for a part of the picture in H123
+H126.p0,Shows the weather.,950dcdd38aad,popup for a part of the picture in H123
+H127.t,Status Bar,d0cfd152f86e,topic title; under H013.t > H023.t > H061.t
+H127.p0,"Shows or hides the status bar. The status bar shows the state of the game, the command being carried out, and other information.",5d7045759ff4,
+H127.p2,(Picture: The status bar),2aacbb6833a5,follows a screenshot (dropped); bullet item
+H128.t,Settings Menu,5ffa01e5f894,topic title; under H013.t
+H128.p0,**Music**,1eb11496e896,bullet item
+H128.p1,The submenu offers **Off** and **Track 1** to **Track 4**. Click **Off** to turn off the background music. Choose a track to play that piece of background music.,5b62e89c4c5d,
+H128.p2,**Sound Effects**,9836002e03ac,bullet item
+H128.p3,"The submenu offers **On** and **Off**. Click **On** to play sound effects during the game, or **Off** to turn them off.",8261811b73a3,
+H128.p4,Note: Sound effects cannot be played unless DirectX is installed. [English edition note: The English edition does not need DirectX.],a1929610944c,note (*); EN edition note
+H128.p5,**Background**,a1b9ed08f855,bullet item
+H128.p6,The submenu offers **None** and **Type A** to **Type D**. Choose **None** to show no background picture. Choose one of **Type A** to **Type D** to show that background picture behind the windows in the application window.,465b7df1ade8,"JP help says Type 1-4; the menu (M100.2.0.x) says Type A-D, so the UI labels are used"
+H129.t,Help Menu,7bab7173f44a,topic title; under H013.t
+H129.p0,**Help Topics**,e9468525f2fc,bullet item
+H129.p1,"Shows the contents of the help for this game. For how to use Help, see Windows 95 Help. [English edition note: In the English edition, this help opens in your web browser.]",6db8f6007362,EN edition note
+H129.p2,"Note: If you press F1 when no application is running, Windows 95 Help appears. [English edition note: This applies to Windows 95 only.]",92bed02466a7,note (*)
+H129.p3,**About River-ty Town**,7cdf8be4521f,bullet item
+H129.p4,"Shows the version of the game, the staff credits, and other information.",6d063e41fd99,
+H130.t,Right-Click Menu,8558d1c6f6c7,topic title
+H130.p0,Right-click the background of the application window or inside a Map window to open a right-click menu. The right-click menu lets you quickly carry out several commands without moving the mouse up to the menu bar.,73d90dba1800,
+H130.p1,**Background of the application window**,d48e18ac25dd,bullet item
+H130.p2,While a game is in progress:,2f58e6bf1ba6,
+H130.p3,- **New Game** (File menu),3a31c1c34c9e,jumps to H025.t
+H130.p4,- **Save** (File menu),15a54ce44190,jumps to H025.t
+H130.p5,- **Open** (File menu),8c77c1d87eb8,jumps to H025.t
+H130.p6,- **Fill In Questionnaire** (File menu),efa1766d02cd,jumps to H025.t
+H130.p7,- **Exit** (File menu),3f7999f3b6dd,jumps to H025.t
+H130.p8,When no game is in progress:,a1c31eab9d78,
+H130.p9,- **New Game** (File menu),3a31c1c34c9e,jumps to H025.t
+H130.p10,- **Open** (File menu),8c77c1d87eb8,jumps to H025.t
+H130.p11,- **Exit** (File menu),3f7999f3b6dd,jumps to H025.t
+H130.p12,**Inside a Map window**,5aa5f3c461be,bullet item
+H130.p13,On anything other than a flood control or water supply facility:,f8fc8271221e,
+H130.p14,"- **Place Watch Pin Here**: Places watch pin 1, 2, 3, or 4 at the spot you right-clicked. See also the pin buttons described under Map Window.",80b1f04e27db,jumps to H062.t
+H130.p15,- **Center on Watch Pin**: Works like the Center buttons on the Map window toolbar.,a07294b3c816,jumps to H062.t
+H130.p16,- **New Game** (File menu),3a31c1c34c9e,jumps to H025.t
+H130.p17,- **Save** (File menu),15a54ce44190,jumps to H025.t
+H130.p18,- **Open** (File menu),8c77c1d87eb8,jumps to H025.t
+H130.p19,- **Exit** (File menu),3f7999f3b6dd,jumps to H025.t
+H130.p20,On a flood control or water supply facility:,4f84042f5038,
+H130.p21,- **Upgrade**: Upgrades the facility you right-clicked.,75636276dc07,jumps to H040.t
+H130.p22,- **Remove**: Removes the facility you right-clicked.,f60464d194b8,jumps to H043.t
+H130.p23,Note: Upgrade and Remove do not appear on the menu if you right-click a facility that cannot be upgraded or removed.,627a6b841e5d,note (*)
+H131.t,Customer Support,0dec3a2e451e,topic title
+H132.t,About Customer Support,e4cae4633d3e,topic title; under H131.t
+H132.p0,"To receive support by telephone or with the user support sheet, you need the serial number printed on your serial number card. Keep the card in a safe place so that you do not lose it. [English edition note: This section describes support for the original 1997 Japanese release. This unofficial English fan edition is not made or supported by Artdink.]",a5dde9f158b3,EN edition note
+H132.p1,"If the game does not work properly even though you have followed the instructions in the guidebook and online help, check the following points.",02d1b6ae1840,
+H133.t,Nothing Appears on the Screen,5e22aca785bc,topic title; under H131.t
+H133.p0,"- Did you remember to turn on your computer, monitor, and other peripherals?",09d3ebd5f7c6,bullet item
+H133.p1,- Are your computer and peripherals connected securely?,e90ca092ad49,bullet item
+H133.p2,- Is Windows 95 set up correctly?,1557e0587798,bullet item
+H134.t,The Game Will Not Install,86975dc861d8,topic title; under H131.t
+H134.p0,- Does your computer meet the System Requirements for River-ty Town?,3b61145ffb8c,bullet item; jumps to H003.t
+H134.p1,- Is your CD-ROM drive set up correctly?,147e1956b658,bullet item
+H134.p2,- Are you installing the game by following the steps in the guidebook and online help?,e3062069e6bd,bullet item
+H134.p3,- Is there enough free space on your hard disk?,299a5f22236c,bullet item
+H134.p4,- Are you using the startup program supplied with River-ty Town? The game cannot be installed correctly without it.,059ccbc3a4d9,bullet item
+H135.t,The Game Screen Does Not Display Correctly,72b711587b99,topic title; under H131.t
+H135.p0,- Are your display adapter and other hardware set up correctly?,8720c32e55da,bullet item
+H135.p1,- Do your computer's graphics capabilities meet the System Requirements for River-ty Town?,df622ce0eca6,bullet item; jumps to H003.t
+H135.p2,- Is your display set to a graphics mode that is unsuitable for River-ty Town? The game needs a resolution of at least 800 x 600 together with at least 256 colors.,ed55f07c6a8b,bullet item
+H135.p3,"- Could another application running at the same time be causing the problem? Other applications may use a different color palette from River-ty Town, which can make the game's colors look wrong. Close any other programs before you start River-ty Town.",e0fde3f218a4,bullet item
+H135.p4,"- Is your font size set to a standard value? In low-resolution screen modes, some font sizes make windows too large to fit on the screen, so they cannot be displayed properly. You can change the font setting by opening **Display** in **Control Panel** and choosing the advanced display settings. For details, see your Windows 95 manual.",d27ec9dcb2ce,bullet item
+H136.t,The Game Will Not Start,c2a446ce23cf,topic title; under H131.t
+H136.p0,- Does your computer meet the System Requirements for River-ty Town?,3b61145ffb8c,bullet item; jumps to H003.t
+H136.p1,- Was the game installed correctly? We cannot guarantee that the game will work if it was not installed as described in the included guidebook.,67d4e63597ec,bullet item
+H137.t,The Game Worked at First but Suddenly Stopped,4607233eb005,topic title; under H131.t
+H137.p0,- Have you deleted any of River-ty Town's files?,a10c107b071a,bullet item
+H137.p1,- Have you changed your Windows 95 settings to ones that are unsuitable for River-ty Town?,7c11cb6bf509,bullet item
+H137.p2,"- Could another application running at the same time be causing the problem? Another application may monopolize the processor, making River-ty Town stop responding.",ea2c9de7d131,bullet item
+H137.p3,"- Did you do something that takes a long time to process? On slower computers, redrawing the screen can take a very long time, for example when several Map windows are open or a Map window has been enlarged.",647f3bc19a52,bullet item
+H138.t,Music or Sound Effects Do Not Play Correctly,5125f42e8961,topic title; under H131.t
+H138.p0,- Are your sound card and other hardware installed correctly?,24e0e2f248a7,bullet item
+H138.p1,"- Can you play music CDs in your CD-ROM drive? The game plays its background music as CD audio, so it cannot play the music unless your CD-ROM drive can play music CDs. Set up your CD-ROM drive, sound card, and other hardware correctly. [English edition note: The English edition plays its music from files on your hard disk; no CD audio is needed.]",2eac0510ca00,bullet item; EN edition note
+H138.p2,"- Does your computer support DirectX 3? The game uses DirectX 3 to play sound effects. To find out whether your computer supports DirectX 3, contact its manufacturer. [English edition note: The English edition does not need DirectX.]",792b8d4d1b7e,bullet item; EN edition note
+H138.p3,"Note: For how to set up your hardware, see your Windows 95 manual or contact the hardware manufacturer.",469e72cc8720,note (*)
+H139.t,Contacting Support,633a9e102190,topic title; under H131.t
+H139.p0,"If you have checked all of the above points and the game still does not work properly, contact us by telephone or with the user support sheet. [English edition note: This section describes support for the original 1997 Japanese release; its address and telephone number are left out of this edition. This unofficial English fan edition is not made or supported by Artdink, so please do not contact Artdink about it.]",244c3ea2421e,EN edition note
+H139.p1,"Telephone inquiries are accepted from 1:00 p.m. to 5:00 p.m., except on Saturdays, Sundays, and national holidays.",1bd184a97782,
+H139.p2,Artdink User Support (contact details for the original 1997 release are omitted from this edition),fc31d8705165,EN edition: address and phone omitted
+H139.p3,(omit),0541c73023a5,EN edition: original 1997 postal address omitted
+H139.p4,(omit),3e4afa90dcea,EN edition: original 1997 phone number omitted
+H139.p5,- Please note that we cannot answer questions about game content or strategy.,339b4387eebc,bullet item
+H139.p6,"- We cannot guarantee that the game will work if you install or start it by any method other than the ones we recommend, and we accept no responsibility for any malfunction or damage that results.",b51aedbbadf2,bullet item
+H139.p7,- We do not support products bought secondhand or received from another owner.,cbc0cbbcbbe9,bullet item
+H139.p8,"- The included guidebook cannot be replaced under any circumstances, so please keep it in a safe place.",56ec4792f283,bullet item
+H139.p9,"Note: The story, place names, and names of people in this software are entirely fictitious and have no connection with any real persons or organizations.",60874033eabc,note (*)
+H140.p0,"**Add Fish Ladder**: If the dam has no fish ladder yet, click to add one.",3cfa10de6570,popup for a part of the picture in H045
+H141.p0,Shows the current water level.,466cf69f5c04,popup for a part of the picture in H045
+H142.p0,Drag to set the water level for each month.,e2d52fd7bfc1,popup for a part of the picture in H045
+H143.p0,**Default Levels**: Resets the water levels to their original settings.,7ba9908e11b2,popup for a part of the picture in H045
+H144.p0,**Save Levels**: Applies the water levels you have set.,2e28bba80da5,popup for a part of the picture in H045
+H145.p0,**Close**: Closes the Water Volume Control window.,5b9371530528,popup for a part of the picture in H045
